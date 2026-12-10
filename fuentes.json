@@ -1,11 +1,15 @@
 {
   "Juegos y Ofertas": [
     "https://www.reddit.com/r/FreeGameFindings/new/.rss",
-    "https://www.reddit.com/r/GameDeals/new/.rss"
+    "https://www.reddit.com/r/GameDeals/new/.rss",
+    "https://gg.deals/freebies/feed/"
   ],
   "Cursos y Software Gratis": [
+    "https://www.reddit.com/r/udemyfreeebies/new/.rss",
     "https://www.reddit.com/r/eFreebies/new/.rss",
-    "https://www.reddit.com/r/udemyfreebies/new/.rss"
+    "https://feeds.feedburner.com/giveawayoftheday",
+    "https://sharewareonsale.com/feed",
+    "https://news.google.com/rss/search?q=curso+gratis+certificado+OR+software+gratis+tiempo+limitado&hl=es-419&gl=MX&ceid=MX:es-419"
   ],
   "NASA y Espacio": [
     "https://www.nasa.gov/rss/dyn/breaking_news.rss",
@@ -13,14 +17,12 @@
   ],
   "Libros y Juguetes": [
     "https://www.reddit.com/r/FreeEBOOKS/new/.rss",
-    "https://www.reddit.com/r/legodeal/new/.rss"
+    "https://www.reddit.com/r/legodeal/new/.rss",
+    "https://news.google.com/rss/search?q=ebook+gratis+OR+descuento+lego+juguetes&hl=es-419&gl=MX&ceid=MX:es-419"
   ],
   "Ingenieria y Robotica": [
     "https://spectrum.ieee.org/feeds/feed.rss",
-    "https://news.mit.edu/rss/topic/robotics"
-  ],
-  "Anime y mangas": [
-    "https://news.google.com/rss/search?q=Anime%2C%20nuevo%20animes%2C%20nuevas%20temporadas%2C%20mangas%20nuevos%20mangas%2C&hl=es-419&gl=MX&ceid=MX:es-419",
-    "https://www.reddit.com/search.rss?q=Anime%2C%20nuevo%20animes%2C%20nuevas%20temporadas%2C%20mangas%20nuevos%20mangas%2C&sort=new"
+    "https://news.mit.edu/rss/topic/robotics",
+    "https://news.mit.edu/rss/topic/engineering"
   ]
 }
