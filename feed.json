@@ -1,0 +1,200 @@
+[
+  {
+    "id": "item_1796933349_17",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Viendo sonidos: IA para visualizar y expresar música",
+    "resumen": "Investigador del MIT desarrolla un modelo de inteligencia artificial para convertir composiciones musicales y sonidos en expresiones visuales.",
+    "enlace": "https://news.mit.edu/2026/seeing-sounds-mariano-salcedo-0326",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_16",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Claude de Anthropic continúa siendo vulnerable a viejos exploits de 'jailbreak'",
+    "resumen": "Investigadores identifican vulnerabilidades persistentes en los mecanismos de seguridad y alineación del modelo de inteligencia artificial de Anthropic.",
+    "enlace": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_15",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Los altibajos del sonido en la interacción robótica",
+    "resumen": "Estudio sobre el impacto psicológico y comunicativo del diseño acústico en robots de servicio y su aceptación por parte de los humanos.",
+    "enlace": "https://spectrum.ieee.org/robot-sounds",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_14",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Conoce a los ganadores del desafío IEEE GenAI for Good",
+    "resumen": "Proyectos destacados demuestran aplicaciones prácticas de la inteligencia artificial generativa orientadas al beneficio social y humanitario.",
+    "enlace": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_13",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Nuevo centro de datos demuestra un modo avanzado de ahorro energético",
+    "resumen": "Instalaciones pioneras exhiben flexibilidad energética reduciendo de forma significativa el consumo y la huella de carbono industrial.",
+    "enlace": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_12",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Cómo preparar carreras profesionales para el futuro ante la era de la IA",
+    "resumen": "Análisis de IEEE Spectrum sobre las habilidades y adaptaciones necesarias para que estudiantes y profesionales prosperen junto a la inteligencia artificial.",
+    "enlace": "https://spectrum.ieee.org/future-proof-careers-ai",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_11",
+    "apartado": "NASA y Espacio",
+    "titulo": "Giro lluvioso alivia la sequía en la región de Four Corners",
+    "resumen": "Mapas satelitales revelan la rápida recuperación de aguas subterráneas tras intensas precipitaciones de otoño en el suroeste de EE. UU.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_10",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen astronómica del día: Hacia el centro galáctico con el telescopio Roman",
+    "resumen": "La NASA presenta una detallada vista astronómica orientada al núcleo de la Vía Láctea como parte de su catálogo educativo diario APOD.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_9",
+    "apartado": "NASA y Espacio",
+    "titulo": "El proyecto HiCAM de la NASA avanza en la manufactura de aeronaves",
+    "resumen": "Se definieron nuevos diseños para acelerar la producción a gran escala de alas y fuselajes con materiales compuestos para futuras aeronaves.",
+    "enlace": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_8",
+    "apartado": "NASA y Espacio",
+    "titulo": "Réplica de traje espacial exhibida en la Embajada de Italia",
+    "resumen": "La NASA y la Agencia Espacial Italiana consolidan acuerdos de colaboración durante el Día del Espacio Italiano con exhibición de equipamiento espacial.",
+    "enlace": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_7",
+    "apartado": "NASA y Espacio",
+    "titulo": "Investigaciones de la ISS impulsan la futura infraestructura en la Luna y Marte",
+    "resumen": "La NASA utiliza la Estación Espacial Internacional para probar tecnologías de construcción, manufactura y reparación necesarias para vivir fuera de la Tierra.",
+    "enlace": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_6",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Skull and Bones Deluxe Edition GRATIS en Epic Games Store",
+    "resumen": "Juego de rol y acción naval pirata en mundo abierto desarrollado por Ubisoft. Reclama tu copia gratuita directamente desde Epic Games Store.",
+    "enlace": "https://store.epicgames.com/es-MX/p/skull-and-bones--deluxe-edition",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-17T16:00:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_5",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "TerraScape GRATIS en Epic Games Store",
+    "resumen": "Construye reinos sobre islas flotantes en este relajante juego de puzles y estrategia medieval. Disponible gratis por tiempo limitado en Epic Games.",
+    "enlace": "https://store.epicgames.com/es-MX/p/f229ed53ddba40788e0ab62978e9eaf9",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T16:00:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_4",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Monument Valley GRATIS en Epic Games Store",
+    "resumen": "Aclamado juego de puzles meditativo con arquitecturas imposibles y perspectivas ilusorias. Añádelo gratis a tu cuenta de Epic Games Store.",
+    "enlace": "https://store.epicgames.com/es-MX/p/monument-valley-02",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T16:00:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_3",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Castlevania Anniversary Collection GRATIS en Epic Games Store",
+    "resumen": "Recopilación con los títulos clásicos que dieron origen a la mítica saga de vampiros de Konami. Reclámalo gratis por tiempo limitado en Epic Games.",
+    "enlace": "https://store.epicgames.com/es-MX/p/32b3e0adbe0c4399be1874958194f97f",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T16:00:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "LISA: Definitive Edition GRATIS en Epic Games Store",
+    "resumen": "Colección que incluye los aclamados RPG de culto LISA: The Painful y The Joyful. Consíguelo sin coste desde la tienda de Epic Games.",
+    "enlace": "https://store.epicgames.com/es-MX/p/lisa-the-definitive-edition",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T16:00:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933349_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Ghostrunner 2 GRATIS en Epic Games Store",
+    "resumen": "Intensa acción cyberpunk en primera persona con katanas y combates frenéticos. Añádelo gratis a tu biblioteca de Epic Games por tiempo limitado.",
+    "enlace": "https://store.epicgames.com/es-MX/p/ghostrunner-2",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T23:59:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  },
+  {
+    "id": "item_1796933348_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Eternal Threads GRATIS en Epic Games Store",
+    "resumen": "Aventura narrativa en primera persona sobre manipulación temporal y elecciones. Reclámalo gratis en Epic Games Store antes de que expire la promoción.",
+    "enlace": "https://store.epicgames.com/es-MX/p/a9152a8924cc4e438f0e61106ec02f7d",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T16:00:00.000Z",
+    "fecha": "2026-12-10T20:09:08.764596+00:00"
+  }
+]
