@@ -17,7 +17,10 @@
   ],
   "Ingenieria y Robotica": [
     "https://spectrum.ieee.org/feeds/feed.rss",
-    "https://news.mit.edu/rss/topic/robotics",
-    "https://news.mit.edu/rss/topic/engineering"
+    "https://news.mit.edu/rss/topic/robotics"
+  ],
+  "Anime y mangas": [
+    "https://news.google.com/rss/search?q=Anime%2C%20nuevo%20animes%2C%20nuevas%20temporadas%2C%20mangas%20nuevos%20mangas%2C&hl=es-419&gl=MX&ceid=MX:es-419",
+    "https://www.reddit.com/search.rss?q=Anime%2C%20nuevo%20animes%2C%20nuevas%20temporadas%2C%20mangas%20nuevos%20mangas%2C&sort=new"
   ]
 }
