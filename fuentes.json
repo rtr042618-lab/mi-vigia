@@ -1,12 +1,9 @@
 {
   "Juegos y Ofertas": [
-    "https://www.reddit.com/r/FreeGameFindings/new/.rss",
-    "https://www.reddit.com/r/GameDeals/new/.rss",
-    "https://gg.deals/freebies/feed/"
+    "https://gg.deals/freebies/feed/",
+    "https://news.google.com/rss/search?q=juego+gratis+steam+OR+epic+games+gratis+OR+gog+gratis&hl=es-419&gl=MX&ceid=MX:es-419"
   ],
   "Cursos y Software Gratis": [
-    "https://www.reddit.com/r/udemyfreeebies/new/.rss",
-    "https://www.reddit.com/r/eFreebies/new/.rss",
     "https://feeds.feedburner.com/giveawayoftheday",
     "https://sharewareonsale.com/feed",
     "https://news.google.com/rss/search?q=curso+gratis+certificado+OR+software+gratis+tiempo+limitado&hl=es-419&gl=MX&ceid=MX:es-419"
@@ -16,13 +13,17 @@
     "https://science.nasa.gov/feed/"
   ],
   "Libros y Juguetes": [
-    "https://www.reddit.com/r/FreeEBOOKS/new/.rss",
-    "https://www.reddit.com/r/legodeal/new/.rss",
-    "https://news.google.com/rss/search?q=ebook+gratis+OR+descuento+lego+juguetes&hl=es-419&gl=MX&ceid=MX:es-419"
+    "https://www.thebrickfan.com/feed/",
+    "https://news.google.com/rss/search?q=libro+gratis+ebook+OR+oferta+juguetes+lego+coleccionables&hl=es-419&gl=MX&ceid=MX:es-419"
   ],
   "Ingenieria y Robotica": [
     "https://spectrum.ieee.org/feeds/feed.rss",
     "https://news.mit.edu/rss/topic/robotics",
     "https://news.mit.edu/rss/topic/engineering"
+  ],
+  "Anime y mangas": [
+    "https://www.animenewsnetwork.com/all/rss.xml",
+    "https://somoskudasai.com/feed/",
+    "https://news.google.com/rss/search?q=anime+nueva+temporada+OR+manga+estreno+OR+figura+anime+oferta&hl=es-419&gl=MX&ceid=MX:es-419"
   ]
 }
