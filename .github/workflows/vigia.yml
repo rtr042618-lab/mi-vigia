@@ -1,0 +1,29 @@
+name: Vigia de Oportunidades
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+jobs:
+  ejecutar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install google-genai requests feedparser
+      - name: Ejecutar Vigia
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python vigia.py
+      - name: Guardar datos
+        run: |
+          git config user.name "Vigia Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add vistos.json feed.json || true
+          git commit -m "Actualizar noticias y ofertas" || exit 0
+          git push
