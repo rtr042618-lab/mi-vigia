@@ -1,0 +1,23 @@
+{
+  "Juegos y Ofertas": [
+    "https://www.reddit.com/r/FreeGameFindings/new/.rss",
+    "https://www.reddit.com/r/GameDeals/new/.rss"
+  ],
+  "Cursos y Software Gratis": [
+    "https://www.reddit.com/r/eFreebies/new/.rss",
+    "https://www.reddit.com/r/udemyfreebies/new/.rss"
+  ],
+  "NASA y Espacio": [
+    "https://www.nasa.gov/rss/dyn/breaking_news.rss",
+    "https://science.nasa.gov/feed/"
+  ],
+  "Libros y Juguetes": [
+    "https://www.reddit.com/r/FreeEBOOKS/new/.rss",
+    "https://www.reddit.com/r/legodeal/new/.rss"
+  ],
+  "Ingenieria y Robotica": [
+    "https://spectrum.ieee.org/feeds/feed.rss",
+    "https://news.mit.edu/rss/topic/robotics",
+    "https://news.mit.edu/rss/topic/engineering"
+  ]
+}
