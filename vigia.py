@@ -79,8 +79,8 @@ def analizar_con_gemini(items):
     Fecha actual UTC: {ahora_iso}.
     Analiza esta lista de novedades.
     REGLA DE URGENCIA:
-    - "urgente": true SOLO si es algo gratis o con descuento fuerte por TIEMPO LIMITADO o cupo corto (juegos gratis Epic/Steam/GOG, cursos gratis temporales, software de pago gratis temporalmente, campañas NASA como enviar tu nombre, ebooks gratis, ofertas flash).
-    - "urgente": false si es solo una noticia general (ingeniería, robótica, tecnología, juegos de moda) sin regalo ni límite corto.
+ - "urgente": true SOLO si es algo gratis o con descuento fuerte por TIEMPO LIMITADO o cupo corto (juegos gratis Epic/Steam/GOG/Prime, cursos gratis temporales, software de pago gratis temporalmente, campañas espaciales participativas gratis como enviar tu nombre, foto o un píxel al espacio, pases de abordaje de misiones o ciencia ciudadana, ebooks gratis, ofertas flash).
+- "urgente": false si es solo una noticia general (ingeniería, robótica, tecnología, juegos de moda, avances científicos sin registro público) sin regalo ni límite corto.
 
     Devuelve ÚNICAMENTE un arreglo JSON válido con objetos que tengan:
     - "apartado": string
