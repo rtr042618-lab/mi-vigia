@@ -1,5 +1,115 @@
 [
   {
+    "id": "item_1796977732_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Lost Order de Cygames saldrá en iOS, Android y PC en 2027",
+    "resumen": "El esperado título de rol táctico de Cygames finalmente fija su fecha de lanzamiento tras varios años de desarrollo.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/cygames-lost-order-game-launches-for-ios-android-pc-via-steam-in-2027/.244677",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_8",
+    "apartado": "Anime y mangas",
+    "titulo": "Guilty Gear -Strive- añadirá a Ragna the Bloodedge como personaje DLC",
+    "resumen": "El emblemático protagonista de la franquicia BlazBlue se une al elenco de luchadores como parte del pase de temporada 5.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/guilty-gear-strive-game-reveals-ragna-the-bloodedge-dlc-character/.244683",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Unbound Studio de Shinji Mikami revela Project Sanguis y dos juegos más",
+    "resumen": "El nuevo estudio del creador de Resident Evil presentó múltiples proyectos en desarrollo, incluido el juego de acción y puzles en 3D LUFONA.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_6",
+    "apartado": "Anime y mangas",
+    "titulo": "The Legend of Zelda: Ocarina of Time gana Mejor Dirección de Arte en The Game Awards 2026",
+    "resumen": "El clásico de Nintendo fue galardonado en The Game Awards, evento donde Pokémon Pokopia y Marvel Tōkon también se llevaron importantes premios.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Cyberpunk 2077 tendrá serie antológica animada en Netflix en 2027",
+    "resumen": "Netflix y CD Projekt Red anunciaron una serie antológica de 8 historias independientes desarrolladas por diferentes estudios de animación globales.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Clario App de Privacidad y Seguridad: Plan de 1 año (45% de descuento)",
+    "resumen": "Suite completa de ciberseguridad con VPN, bloqueo de anuncios y antimalware con descuento para nuevos usuarios. Actívalo visitando la página de la oferta.",
+    "enlace": "https://sharewareonsale.com/s/clario-all-in-one-privacy-security-app-1-yr-subscription-45-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T08:28:33Z",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "GeoZilla Rastreador GPS Familiar: Suscripción Premium de por vida (55% de descuento)",
+    "resumen": "Monitorea la ubicación de tu familia y recibe alertas de emergencia de por vida con tarifa rebajada. Aprovecha la promoción ingresando al enlace.",
+    "enlace": "https://sharewareonsale.com/s/geozilla-phone-gps-locator-tracker-app-premium-lifetime-subscription-90-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T08:28:33Z",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977732_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "G Cloud Mobile Backup: Almacenamiento Ilimitado por 3 años (53% de descuento)",
+    "resumen": "Respalda y asegura todos tus archivos móviles con almacenamiento ilimitado en la nube con más de la mitad de descuento. Adquiérelo en el enlace promocional.",
+    "enlace": "https://sharewareonsale.com/s/g-cloud-mobile-backup-unlimited-storage-plan-3-yr-subscription-53-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T08:28:33Z",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977731_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Microsoft Office Home & Business para Mac 2021: Licencia de por vida (54% de descuento)",
+    "resumen": "Consigue las herramientas clásicas de Office (Word, Excel, Outlook y más) con licencia vitalicia y descuento especial. Disponible directamente a través de la tienda de la oferta.",
+    "enlace": "https://sharewareonsale.com/s/microsoft-office-home-business-for-mac-2021-lifetime-license-72-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T08:28:33Z",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
+    "id": "item_1796977731_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Licencia de Microsoft Windows 11 Home con 92% de descuento",
+    "resumen": "Actualiza tu sistema operativo a Windows 11 Home con un enorme descuento por tiempo limitado. Accede a la oferta desde el enlace para adquirir la clave de activación.",
+    "enlace": "https://sharewareonsale.com/s/microsoft-windows-11-home-92-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T08:28:33Z",
+    "fecha": "2026-12-11T08:28:51.495556+00:00"
+  },
+  {
     "id": "item_1796970533_0",
     "apartado": "NASA y Espacio",
     "titulo": "Envía tu nombre al espacio a bordo de la misión Artemis II de la NASA",
@@ -768,115 +878,5 @@
     "cupon": "",
     "expira": "2026-12-11T20:38:54Z",
     "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935265_6",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "ExplorerFocus 2.2.9 gratis para organizar archivos en Windows",
-    "resumen": "Organizador de archivos y carpetas que optimiza el acceso y reduce el desorden en tu escritorio. Consigue tu licencia gratuita descargándolo desde Giveaway of the Day hoy mismo.",
-    "enlace": "https://www.giveawayoftheday.com/explorerfocus-2/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-11T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935265_5",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Geekersoft Watermark Remover 3.12.20 gratis para Windows",
-    "resumen": "Herramienta para eliminar marcas de agua de fotos y vídeos por lotes. Descarga e instala el instalador promocional antes de que finalice la oferta de 24 horas.",
-    "enlace": "https://www.giveawayoftheday.com/geekersoft-watermark-remover-2/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-11T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935265_4",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Calendario de juegos gratis de Epic Games para diciembre y enero",
-    "resumen": "Detalles y fechas de la campaña navideña de regalos en Epic Games Store para despedir el año y recibir el 2027. Revisa los días clave para conectar tu cuenta y reclamar cada entrega.",
-    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3NGR1VGT3A1SHV2TXB4dE0xYktyNFYtTU9STE5vMjlvRXJOVHV3LW5GcHQySV8tX0hWT1NhRzhJRmJBRnlaZFIwSFVxV1lsZUlLdVMyNDlSb29tdWxQb1Z1SEtua3pmREVIdDNfMFpkWGpxeXJEa2VmMHh1NzR4VlRTM3IxYXBLeXh1QWZYS2ZRMVA2aTNuNFNwUzJiMUQ4VWk2bVlKc2lLT3NMZGRIbtIBywFBVV95cUxPWmlmRTdXQnV2MG53c1BiZGJ0QXNUODF5ejJsSWZ3Zm13T3JoeXYyRF9hWWt3ZVR0RndKTW5kZ2hPcjVTS28wX0ctY040dDhmeFZIV094TzRPRTdPTGVEbGNsQWNqRm9JWllsYlVPYUhyd25ULWpsc3UzOWVjRXpOSTFqS2NUa19QYVZqQVQ5aWVvZTgxaDFMWW15UGpPUEVBbWxRUzk5NTU5dWEtcTA2LTVGa1FBcUU0Wm9KNDNHU3h4dk9iRllXZ1pqVQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935265_3",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games regala el famoso título 'AAAA' de Ubisoft por Navidad",
-    "resumen": "Comienza la temporada navideña en Epic Games Store con el regalo del gran proyecto de Ubisoft. Accede a tu cuenta de Epic Games y pulsa en 'Obtener' para agregarlo a tu catálogo de forma permanente.",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTVJ6OFBzOTk3Y2FuVnFSYWhxNmlqNWV5dTdHYldZTGI2MTNEQmRyYWNxVkNtMmtMY3ZzUVhmSVdGbWFiUUYwNkQ2Q0VDZ1d1R0FPdVR6dVdDWGtUOVFwRkhyWnJna1JSMjlhbDJCRWpEUWlzNXR6dnIxR2VJLTVhWFlqUnI0bnhON2lYZWpTd3l0enZLaGxKSWI3WjNieXpITEt4S1ZJZ2RKcThYNEVQeWFhc1NhYVprYk9fMGhYOHFKMkw5VTdyYnE0dDJBQWg0ajFlZlozbWlTNzlYYk41QXJ1aHZobzTSAewBQVVfeXFMUFRVQS0xUDZkalN2b0pBRjc5Y0JIdF9Nek9aUEVXaGEzaG5KOTBURm9oNTFIaEN0NTNEcDYwZmsxX2JXRF80d2VxcmdnYlpiX0JlT19UUDBGUTRFWEl2aExpTTRjZHdFUnVMY1ktTzdQaDB1ZGZCY0QzQVNrU2JPMDhYZ0VnMG1nQVhqaXQzLXhhM0g4MzdMYnhEUmZGbTJMZWpWUUl3VGtMbnAxOUFidldDcThOdGNyOURHb3VDZTd1cmZ4OFY5TUtDckJ1VEc0QURnYnI3eGM1VUZONTYwcm5sS2FnSkFpTkZnMTI?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-17T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935265_2",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Juego AAAA con 100% de descuento disponible gratis en PC",
-    "resumen": "Aprovecha la promoción especial para conseguir un costoso lanzamiento de PC completamente gratis. Reclámalo desde su página oficial antes de que expire la oferta y quédatelo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOUENMNVVjeUpxRjBRb0dVSDNkWWRBMjVrR0dnMjZCRlJ3NE1rclRUZldqVjlNa2xxaXdGdGZ5LTFwM3FKTmNPY1REOXNRMkQ4RGtKQTRMYU5aVnNuWkd2SlcwQzNMcEJ1YXFsaXMzaDJqSUN5d18zVVplVTZkM0lCQXlnMkV0WFQxNDZYckJxQVF6c1VzRjVGejd6bVgzUXpwX2tBREVxb3pzNTFVS3JPTVdyajZyMU40UDYtbmZEeDJCM1ZxY3hQRkVWZEJrTEZiT0Q3aVlzb1B1SUdQQ2xYd0ItdjVzbEpGODI0TGtJVzcwZFZJY3NWN3dZTmN4VzBic0I1RWsySk9jUEU?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-17T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935264_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Reclama gratis el juego 'AAAA' de Ubisoft en Epic Games Store",
-    "resumen": "El ambicioso título de Ubisoft se puede reclamar a coste cero por tiempo limitado en PC. Inicia sesión en la Epic Games Store y añádelo a tu biblioteca para conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNUFRaZjlKdHpGWVQ1NjdYLWtQTENySDkzLTBteDRqS2NJUjl0Q2JnT1lNeXRqdHItR0JPejBYZlNxQzZoZUt5NUkydkI3YzUzekRmY2FWX0tHM0dQUTdaQzJBY0V2dDZsRXF0Y1JILUtVM1MzaDhWSDhXNWh1WC1kbnp6a2ZORmg1dlZLb25hUEdSTGNYQkpHcjJ6R3NYVTgwNlZlc3lvSEY4UmdIMnRTQUltOEl6YTA1dUlubFp4OTJjd00tRTdTMTJvZFZoX3ZZUnp2M2o2RGtQVmNTcjhHMllOVUVNRlZ0S2hJN29VTkXSAfYBQVVfeXFMTk9FTExzcXFJcFh2ZzB1RnhhTHZtU0YybjJEUUxBb0tWcmh5bEdoajlCclJQTXBIUThYVGRoSkdGbFhRVFlpUHNlbTFoUzJyX2NhMFV3YVd1MnFmekpnV2dZalpkU0lrZUtMOWNicUZwcFVtNDc2MTNaR3hMc1d4TE1iOXRvSTlFNmZaUUs3UDdPbjM0MWprazNncmdUSWtzYU5RSE9WN19QcXJ5Q0tGOTdwM1Jhd3lEeVBRUDhyY2FZSFNwMnNDcjByU3NVM2Y3VWhmYmY0XzVHdXVHdTQzcXZYc1owbm1WQWRmTWdyWFFXN3ZiR05n?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-17T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935264_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Calendario de juegos gratis de Epic Games para Navidad",
-    "resumen": "Repaso de las fechas y títulos filtrados que Epic Games Store regalará diariamente durante las fiestas navideñas. Consulta el calendario para no perderte ningún reclamo.",
-    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGw2OWdqTlh0MnlJd3NKWnNDZG5yLWpsV2NCSWE2OFMtcXB3YzVlN0FoUURZa3JwWGpFaGZ3TjFsc0RWU0V3T01tY0VreFoxVUZMRk12RjV0R2g5Q25SQVNZSnJVSzdNdEFIUmtIVFd4aW1rejlwaEl4WFlGWWg3dmRITVJVWHc?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796933349_17",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Viendo sonidos: IA para visualizar y expresar música",
-    "resumen": "Investigador del MIT desarrolla un modelo de inteligencia artificial para convertir composiciones musicales y sonidos en expresiones visuales.",
-    "enlace": "https://news.mit.edu/2026/seeing-sounds-mariano-salcedo-0326",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
-  },
-  {
-    "id": "item_1796933349_16",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Claude de Anthropic continúa siendo vulnerable a viejos exploits de 'jailbreak'",
-    "resumen": "Investigadores identifican vulnerabilidades persistentes en los mecanismos de seguridad y alineación del modelo de inteligencia artificial de Anthropic.",
-    "enlace": "https://spectrum.ieee.org/anthropic-ipo-security",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
-  },
-  {
-    "id": "item_1796933349_15",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Los altibajos del sonido en la interacción robótica",
-    "resumen": "Estudio sobre el impacto psicológico y comunicativo del diseño acústico en robots de servicio y su aceptación por parte de los humanos.",
-    "enlace": "https://spectrum.ieee.org/robot-sounds",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
   }
 ]
