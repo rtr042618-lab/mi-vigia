@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1796970533_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Envía tu nombre al espacio a bordo de la misión Artemis II de la NASA",
+    "resumen": "La NASA abrió el registro gratuito para incluir tu nombre en la misión tripulada Artemis II alrededor de la Luna; ingresa al sitio oficial para generar tu pase de abordar conmemorativo.",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQa05hVU9PNHVyV1lmU0pZblBsWW1VS01vUlhSVWJfQWRUMzhzUmVva1hwRFRac2hIcEJidEVuNnV4UW5mOGcxM2IwZWluWDJ3WmlFN1BWcEh5SXRfYldIZWg1cWR3QjM5UENoYjNnVGVPOEdTck9JcUZHT1lVdkl1amNSNE1ibFdteEViZWJyVUxKNmt1R3NSejI1cVkxVWlhN3B2TVZNZ0p5UktmSFNSdkJXSE02MnJjT1pxd0hMMlNROFRwQUlyYl8wbmxIV0NEWTk2ektLdmZzZXZxaFIzY0RLTk4?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T06:28:43Z",
+    "fecha": "2026-12-11T06:28:53.039071+00:00"
+  },
+  {
     "id": "item_1796969270_2",
     "apartado": "Anime y mangas",
     "titulo": "JoJo's Bizarre Adventure anuncia una nueva colaboración con Round1 USA",
@@ -863,17 +874,6 @@
     "titulo": "Los altibajos del sonido en la interacción robótica",
     "resumen": "Estudio sobre el impacto psicológico y comunicativo del diseño acústico en robots de servicio y su aceptación por parte de los humanos.",
     "enlace": "https://spectrum.ieee.org/robot-sounds",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
-  },
-  {
-    "id": "item_1796933349_14",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Conoce a los ganadores del desafío IEEE GenAI for Good",
-    "resumen": "Proyectos destacados demuestran aplicaciones prácticas de la inteligencia artificial generativa orientadas al beneficio social y humanitario.",
-    "enlace": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
     "urgente": false,
     "cupon": "",
     "expira": "",
