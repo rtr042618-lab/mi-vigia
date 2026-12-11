@@ -10,7 +10,10 @@
   ],
   "NASA y Espacio": [
     "https://www.nasa.gov/rss/dyn/breaking_news.rss",
-    "https://science.nasa.gov/feed/"
+    "https://science.nasa.gov/feed/",
+    "https://news.google.com/rss/search?q=NASA+%22send+your+name%22+OR+%22boarding+pass%22+OR+%22pixel%22+space+OR+citizen+science&hl=en-US&gl=US&ceid=US:en",
+    "https://news.google.com/rss/search?q=NASA+envia+tu+nombre+OR+pase+de+abordar+OR+espacio+gratis+participa&hl=es-419&gl=MX&ceid=MX:es-419"
+  ],
   ],
   "Libros y Juguetes": [
     "https://www.thebrickfan.com/feed/",
