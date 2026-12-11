@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797029248_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Lanzamientos de anime y manga en Norteamérica (6 al 12 de diciembre)",
+    "resumen": "Repaso semanal de los nuevos lanzamientos físicos y digitales, incluyendo novedades de anime como Campfire Cooking Season 2 y diversos títulos de manga.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T22:47:28.073852+00:00"
+  },
+  {
     "id": "item_1797025533_6",
     "apartado": "Anime y mangas",
     "titulo": "Reseña de Magic Knight Rayearth: Episodio 10",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-11T03:12:57.902308+00:00"
-  },
-  {
-    "id": "item_1796958778_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala 14 juegos y recompensas por Navidad",
-    "resumen": "Consigue hasta 14 regalos y juegos gratuitos iniciando sesión en la Epic Games Store y reclamándolos durante la campaña navideña.",
-    "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOc3JaVGoyaHlmdWNpLUV0VHhSR2s4UjdCU2NHSHJNdElvSEh4Tmw1UGE1TTM1a2k1UGhCT2hRTnE4eHhjZmM2NHhCZWlONUJXN1BuQkxlZUFpbFRwVEpxUl9NY3RWVzNrbWZ0cXhJdGdTcnZnR1Z4ZWlqYTdmTTkyN0NvVzRsZTZlUGhxM1ViTms2WnVhM1BSRnJNSFh5UzBxWVpVRS15SkI0cFFCdUpBeW1xNWluU2FtaEV4d2NscmZrZWRJUzNkZWN0Zm1UTTFlUWtndkI2SXJjOEhLb2xkeG03Nnl1SzZXckNxRjdYcEFBcFUyQmRFcmZFTXBDbUZYZXRfOWw1aGZDNDNObG9ETg?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T03:11:12Z",
     "fecha": "2026-12-11T03:12:57.902308+00:00"
   }
 ]
