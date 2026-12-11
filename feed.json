@@ -1,5 +1,82 @@
 [
   {
+    "id": "item_1797025533_6",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de Magic Knight Rayearth: Episodio 10",
+    "resumen": "Análisis del décimo capítulo del clásico anime, explorando el viaje y desconcierto de las protagonistas en Céfiro.",
+    "enlace": "https://www.animenewsnetwork.com/review/magic-knight-rayearth/episode-10/.244708",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
+    "id": "item_1797025533_5",
+    "apartado": "NASA y Espacio",
+    "titulo": "Procesando una imagen de 10.000 millones de píxeles: El Telescopio Espacial Roman",
+    "resumen": "Descubre cómo se componen y procesan las impresionantes imágenes de ultra alta resolución del nuevo Telescopio Espacial Nancy Grace Roman.",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTjRCTmVsQ2Zhd1BnSi1VZ3MtWXMzUVg4cDF6SzFhTTRiUmpDZldlR3VZLUh3c2ZSV1JEU3djeXBZYU5zcGF0XzhNZVFJWUFrd0p6LWVyZVg5TTlnZTdxb3B5ekY3UldXMXZCdkFZQlFBZS1MSXZXMFVKa0xXVVh6V3JrbExCVHN4MmZ4bkRNUmFGMW5lTTVrdkdyRGRkeEdvcXB0Y3IzWDhkQm1TQ2JveDY1bjJtWVd4LTc3Wno5YWd1bDg?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
+    "id": "item_1797025533_4",
+    "apartado": "NASA y Espacio",
+    "titulo": "Caída de objetos con resistencia del aire",
+    "resumen": "Lección didáctica que detalla cómo influyen conjuntamente la gravedad y la resistencia atmosférica en los objetos en caída.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
+    "id": "item_1797025533_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "Caída libre sin resistencia del aire",
+    "resumen": "Explicación física y fórmulas del comportamiento de los objetos al caer en el vacío sin la oposición del aire.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
+    "id": "item_1797025533_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "Movimiento de un objeto en caída libre",
+    "resumen": "Artículo divulgativo sobre las fuerzas gravitacionales que actúan sobre un cuerpo en caída libre dentro del vacío.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
+    "id": "item_1797025533_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Movimiento básico de objetos: Guía de aeronáutica de la NASA",
+    "resumen": "Recurso educativo que explica cómo se desplazan y rotan los objetos a través de las dimensiones del espacio y el tiempo.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
+    "id": "item_1797025533_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Galería histórica de túneles de viento de la NASA",
+    "resumen": "Una colección de fotografías históricas de los túneles de viento utilizados por la NASA, parte de su guía para principiantes en aeronáutica.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T21:45:33.059910+00:00"
+  },
+  {
     "id": "item_1797021582_9",
     "apartado": "Anime y mangas",
     "titulo": "'Ore to Yu Nii!!' estrena tráiler principal y confirma emisión para el 10 de enero",
@@ -801,82 +878,5 @@
     "cupon": "",
     "expira": "2026-12-18T03:11:12Z",
     "fecha": "2026-12-11T03:12:57.902308+00:00"
-  },
-  {
-    "id": "item_1796958778_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Steam regala 10 juegos gratis para PC por tiempo limitado",
-    "resumen": "Reclama una selección de 10 títulos gratuitos directamente en la tienda de Steam para añadirlos a tu biblioteca para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOU4tVXNnbWZsWXZGcUpNS3Ezcm9LaXBibEY3bFFfakZYQWhVdGt5eTJWUXFiX0llQjZ6ckZUeVlIWEhldUJuNFVoZmh4ZzMyOWV6d3NPbXRkbEt2cHVlYVFqMkdaWVVWOV9ZeTdDV2RhNzM5b2hPX0tGTzBveW02R3B5VW90N2RQLUdIVkx5Y2lGR2FlYnVoTHpJd3Z2MTZZUnNOTG12RWNKa3VfNTl3Zkp1LTh0MTYxVlk5N0NNSGNJNE1oT25IdjZxdTV2Z9IB6AFBVV95cUxOTUV4eVBKMnMtYjlhcEV5QW9WbjItRmtqR3FaNmlMdGl5cVlNZjYza0ZGQ0tLWWVTc0N5WndrcXNkSU5DNFp3dmtNZl9FZEFmbWNIVlpjYzduNXFONGpBSnY0S0hNRmEyY1BON3NCQ3ktRHRZYnZvd09QRmUyTmhaTWRPOUR4LVhHNklhSDhUYm9HY0RhUm0zOWE4eG1vVUUzYUR6LWZQQWxiNTFLQ0hUV0FZMFptamJiN21HbjBDamtpN0wzUEJ3MEFKVGYxRF9aOGhPdXdsMnVTZk5jRFdOX0N0R1ZIZk93?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T03:11:12Z",
-    "fecha": "2026-12-11T03:12:57.902308+00:00"
-  },
-  {
-    "id": "item_1796947190_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Detalles del estreno en dos partes de 'Los diarios de la boticaria' en Crunchyroll",
-    "resumen": "Conoce el formato de emisión y el calendario programado para la transmisión de 'Los diarios de la boticaria' a través de Crunchyroll.",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcmZPam96TFdUcWZDalg3NnZSakdaQnJBaTRyWTgzenJxTUVOOXh3SGY4Qy1oMi1ucm9INkNGYWcwRU1BcEZCR3d6bVJzb2hyMXZlbzJBZ0xYS2hJRUY5RWVsNExoSmJOcllXY01wZUxrTUhSQVo1VC1vZEJqcEV6c3Q4VjZCaVJOX1hCdmhuSUJIY0lESkFmNHdOX08zRVJIc01TS28xUTNNX0NLSVlMb3ZRVE83MHAtUkNvajlTUk1jdGdlU01DTmtVOEdLU1lJTjQ2TmM2WEw4US1DazZpeXhvUHViVlBIOWNnc3FGbjDSAfYBQVVfeXFMTTRnTm02M2NFRFJ0M1pPSnBRZkhEY0p5V25DVGdRNG00WFdWbVd1bC1pVENvN1lDdUFNSFNrY1U5VVYwWkJ0QnFKMWRzS3hlNDl6Y1h5M2k4M3lUZUNWNHhhQnR6THc4bXhYMFQwQjVyOTdyWmpYQy1VcVZ4SXNpN1lOWGYxQVdoRllwVnRRdzcxN09IYWZ3T0dzRTZGQ0ZoSERac18wX0tVTjA4ZkVlT1dxOFhJZzFqbHNzcTVnSHFsd0dwWWNQU1NtclBQLWVmdEt4MVNlQWNqYzFGUnQ3TUpUaFppVVh3Y3h3VmYtWmlhOGk5OXVB?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T23:59:50.712447+00:00"
-  },
-  {
-    "id": "item_1796942884_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Cómo obtener un certificado SSL gratis en 2026",
-    "resumen": "Tutorial paso a paso para proteger tu página web mediante certificados de seguridad SSL gratuitos como Let's Encrypt.",
-    "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81SHk0TUJCR3lTOUJNWnRsdnNVOXd6bTVtTWtXcnhhTnlFYTJFNXI5U1VNbE1kMjdJZEE5MHV5djFmVk5HUnB0M2xQRDMzeDVJR1ZmVnJpc1RJckVhT3IwZTlBWk1pMDhqbEpqY2w4cWJhSGVkcklJeEd1NDU?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T22:48:03.887139+00:00"
-  },
-  {
-    "id": "item_1796942884_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "20 excelentes recursos para aprender WordPress desde cero",
-    "resumen": "Guía completa que recopila los mejores cursos, tutoriales y herramientas gratuitas para dominar WordPress como principiante.",
-    "enlace": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FT3M4a3NUdlZHMEZTOTcwTGhXdjlsMWktWnpWMGpQUHJ3YUdGZFpybVM1NXlabnRJV3RrUDRJeE13TEwxSzBwanVvLWw2bTNGbkRfS25mYi1RMGdNcmUyWi1WOW9tUkRIX0FR?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T22:48:03.887139+00:00"
-  },
-  {
-    "id": "item_1796942884_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store arranca su campaña navideña con Skull and Bones gratis",
-    "resumen": "Ubisoft y Epic Games regalan el juego de piratas Skull and Bones por tiempo limitado. Reclámalo directamente desde la tienda de Epic Games Store para conservarlo.",
-    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZ0pkdk8tLWU5Q0JKQlRSUjFXeG5LNm5aTmY2dWt3enNHSmVTSWlHQURrcjFyXzVydF9iQW8xUkFiVmhYdVBLZzgwTDJkMF9Ga2ctSzFIei0xZXJpZHBGcVNUOGg1Mnl2UW5vUWp1dUk0TTl3M0x5cFhmZk1TZFBBTlczOTdlNG1wUG1XTmNrLWhhNGZIWHJGRi1zMzJacTlsZVROby1NQm0zYldaVGtMUFVGRUtHbXprTzAxVEltaVBRTFZKcHAxYnpzQVJXMG9hQWNVcENzeWR2LVVUd3BrejRpNGNoMW40cHJr?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-11T22:47:27Z",
-    "fecha": "2026-12-10T22:48:03.887139+00:00"
-  },
-  {
-    "id": "item_1796935267_39",
-    "apartado": "Anime y mangas",
-    "titulo": "Guía de lanzamientos de verano 2026 en Crunchyroll",
-    "resumen": "Repaso completo de los animes que compondrán la parrilla televisiva veraniega en Crunchyroll. Conoce las fechas para planificar tus maratones.",
-    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE96T0lNR1Y5MGNPZHduMzEwbnRqMzI5WXZmbE9TMUxkbVBYRkRYQ0sxVWpDOG1tR1hsQ1FvNEh6X2RIVDVJbW5YRzdUZElDZkxZYUMtbElBQWU5d2lJZXI0Y0tjUnhfYl9UMHA3TW9nZw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_38",
-    "apartado": "Anime y mangas",
-    "titulo": "Witch Watch: La temporada 2 ya cuenta con ventana de estreno",
-    "resumen": "La divertida serie mágica confirma su retorno a las pantallas en próximos meses. Consulta los detalles de producción y fecha estimada en la noticia.",
-    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbjZ2cXVIMmJUcFprd3N4bHUwYW1hUmJ3OXdjN1dsV05RUExKTTF5a3YxRlg3b3VkZHYtUmdEWDBCTVJ0WFZRZE83UmtKNzNDZzJGMWJORGRkVHNFMmJWZm5pY2NhLVlrdHlOTW1jaVBaZnRSV3d0Z0phbmcwbGotbHgwbFBkXzM1Wld3Tl9CbjE2QUxi?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
   }
 ]
