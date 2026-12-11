@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1796989930_5",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'A Reincarnated Witch Spells Doom' será adaptado al anime en 2027",
+    "resumen": "El estudio Atelier Peuplier adaptará la historia de fantasía sobre una chica reencarnada con habilidades mágicas exclusivamente destructivas.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T11:52:10.128088+00:00"
+  },
+  {
+    "id": "item_1796989930_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Anunciado el DLC 'Echoes of Spencer' para Resident Evil Requiem con estreno el 19 de marzo",
+    "resumen": "La Anniversary Edition incluirá esta nueva expansión de historia, trajes temáticos en colaboración y material extra.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-for-release-on-march-19/.244682",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T11:52:10.128088+00:00"
+  },
+  {
+    "id": "item_1796989930_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'Black Night Parade' de Hikaru Nakamura tendrá adaptación al anime en 2027",
+    "resumen": "Liden Films estará a cargo de animar esta comedia sobre el Papá Noel para niños traviesos, con Kazuki Ura y Yuichi Nakamura en el reparto principal.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T11:52:10.128088+00:00"
+  },
+  {
+    "id": "item_1796989930_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime de televisión 'Gacha Girls Corps' presenta nuevo avance y tema de cierre",
+    "resumen": "La producción reveló el segundo video promocional de la serie junto con las artistas que interpretarán el tema final del anime.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T11:52:10.128088+00:00"
+  },
+  {
+    "id": "item_1796989930_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 2 de 'I Got a Cheat Skill in Another World' estrena tráiler y fecha su estreno para el 12 de enero",
+    "resumen": "Se ha publicado el segundo video promocional junto a los temas de apertura y cierre de la nueva temporada que llegará a inicios de 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T11:52:10.128088+00:00"
+  },
+  {
+    "id": "item_1796989930_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Mega Regalo Navideño 2026: Más de 26 programas y licencias gratis",
+    "resumen": "Digiarty y diversas marcas aliadas regalan más de 26 utilidades y softwares completos por Navidad. Ingresa al enlace de la promoción para reclamar las licencias gratuitas.",
+    "enlace": "https://www.giveawayoftheday.com/videoproc-christmas-advent-calendar/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T11:47:47Z",
+    "fecha": "2026-12-11T11:52:10.128088+00:00"
+  },
+  {
     "id": "item_1796977732_9",
     "apartado": "Anime y mangas",
     "titulo": "Lost Order de Cygames saldrá en iOS, Android y PC en 2027",
@@ -811,72 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-13T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935266_12",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Suscripción de por vida a RealVPN con 83% de descuento",
-    "resumen": "Servicio de red privada virtual con cifrado total y acceso multidispositivo ilimitado de por vida. Adquiérelo a precio mínimo temporal en la plataforma de ofertas.",
-    "enlace": "https://sharewareonsale.com/s/realvpn-lifetime-subscription-92-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935266_11",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "NordPass Password Manager: Suscripción de 2 años con 49% de descuento",
-    "resumen": "Gestor seguro y cifrado de contraseñas para nuevos usuarios. Aplica la rebaja directamente desde la tienda para proteger tus credenciales.",
-    "enlace": "https://sharewareonsale.com/s/nordpass-password-manager-2-yr-subscription-49-discount",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935266_10",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Hasleo Disk Clone Professional 100% de descuento",
-    "resumen": "Potente software para clonar discos, migrar Windows o crear respaldos completos de unidades. Regístrate en SharewareOnSale para descargar la clave de activación gratuita.",
-    "enlace": "https://sharewareonsale.com/s/free-hasleo-disk-clone-professional-100-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935266_9",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Sorteo de 200 licencias de piDock AI Organizer",
-    "resumen": "Organizador con IA que categoriza automáticamente el desorden de tu escritorio. Participa en la promoción para obtener una de las 200 licencias gratuitas disponibles.",
-    "enlace": "https://www.giveawayoftheday.com/pidock/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-11T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935266_8",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "MiniTool Video Converter 6.1 gratis",
-    "resumen": "Conversor rápido compatible con más de 1.000 formatos de audio y vídeo. Obtén la versión completa sin coste descargando la promoción del día.",
-    "enlace": "https://www.giveawayoftheday.com/minitool-video-converter-6-1/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-11T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935265_7",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Coolmuster PDF to Word Converter 2.3.3 gratis",
-    "resumen": "Software para convertir múltiples archivos PDF a documentos Word manteniendo el formato y diseño. Descárgalo y actívalo gratuitamente durante el periodo de giveaway.",
-    "enlace": "https://www.giveawayoftheday.com/coolmuster-pdf-to-word-converter-2-3-3-3/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-11T20:38:54Z",
     "fecha": "2026-12-10T20:41:04.407164+00:00"
   }
 ]
