@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1796969270_2",
+    "apartado": "Anime y mangas",
+    "titulo": "JoJo's Bizarre Adventure anuncia una nueva colaboración con Round1 USA",
+    "resumen": "La popular franquicia se asocia con los centros de entretenimiento Round1 en Estados Unidos para ofrecer dinámicas y mercancía temática.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-10/jojo-bizarre-adventure-joins-round1-usa-in-new-collaboration/.244680",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T06:07:50.687710+00:00"
+  },
+  {
+    "id": "item_1796969270_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El remake de Resident Evil Code: Veronica presenta su segundo tráiler",
+    "resumen": "Capcom desvela nuevas imágenes del esperado remake de Resident Evil Veronica, previsto para finales de 2027 en consolas y PC.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-veronica-remake-game-reveals-2nd-trailer/.244667",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T06:07:50.687710+00:00"
+  },
+  {
+    "id": "item_1796969270_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Persona 6 muestra el primer vistazo a sus personajes en un breve video",
+    "resumen": "Atlus ha revelado el primer avance en video de Persona 6, confirmando su lanzamiento en PS5, Xbox Series, Switch 2 y PC.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/persona-6-game-gives-1st-look-at-character-in-short-video/.244684",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T06:07:50.687710+00:00"
+  },
+  {
     "id": "item_1796969004_14",
     "apartado": "Anime y mangas",
     "titulo": "FromSoftware presenta 'Armored Core Prisoner's Vigil' para 2027",
@@ -841,39 +874,6 @@
     "titulo": "Conoce a los ganadores del desafío IEEE GenAI for Good",
     "resumen": "Proyectos destacados demuestran aplicaciones prácticas de la inteligencia artificial generativa orientadas al beneficio social y humanitario.",
     "enlace": "https://spectrum.ieee.org/2026-ieee-genai-for-good",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
-  },
-  {
-    "id": "item_1796933349_13",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Nuevo centro de datos demuestra un modo avanzado de ahorro energético",
-    "resumen": "Instalaciones pioneras exhiben flexibilidad energética reduciendo de forma significativa el consumo y la huella de carbono industrial.",
-    "enlace": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
-  },
-  {
-    "id": "item_1796933349_12",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Cómo preparar carreras profesionales para el futuro ante la era de la IA",
-    "resumen": "Análisis de IEEE Spectrum sobre las habilidades y adaptaciones necesarias para que estudiantes y profesionales prosperen junto a la inteligencia artificial.",
-    "enlace": "https://spectrum.ieee.org/future-proof-careers-ai",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:09:08.764596+00:00"
-  },
-  {
-    "id": "item_1796933349_11",
-    "apartado": "NASA y Espacio",
-    "titulo": "Giro lluvioso alivia la sequía en la región de Four Corners",
-    "resumen": "Mapas satelitales revelan la rápida recuperación de aguas subterráneas tras intensas precipitaciones de otoño en el suroeste de EE. UU.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
     "urgente": false,
     "cupon": "",
     "expira": "",
