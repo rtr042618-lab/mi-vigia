@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1796994919_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de FX Fighter Kurumi-chan – Episodio 11",
+    "resumen": "Análisis y crítica del episodio 11 de la serie FX Fighter Kurumi-chan centrado en el desarrollo de sus personajes. Disponible para leer en Anime News Network.",
+    "enlace": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-11/.244674",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T13:15:19.224056+00:00"
+  },
+  {
+    "id": "item_1796994919_4",
+    "apartado": "NASA y Espacio",
+    "titulo": "Flujo ideal alrededor de una esfera en rotación: Efecto de sustentación",
+    "resumen": "Guía conceptual de la NASA que detalla cómo el giro de una pelota genera sustentación al desviar el flujo de aire. Consulta gratuita en línea.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T13:15:19.224056+00:00"
+  },
+  {
+    "id": "item_1796994919_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "Fuerzas físicas en un balón de fútbol (Guía de Aeronáutica de la NASA)",
+    "resumen": "Recurso educativo que explica cómo actúan las leyes de Newton y la aerodinámica al chutar un balón de fútbol. De lectura libre en el portal de la NASA.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T13:15:19.224056+00:00"
+  },
+  {
+    "id": "item_1796994919_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "Simulador Hit Modeler: Impacto del clima en el vuelo de la pelota",
+    "resumen": "Comprueba cómo las condiciones meteorológicas alteran la trayectoria de una pelota en vuelo mediante este simulador interactivo gratuito de la NASA.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T13:15:19.224056+00:00"
+  },
+  {
+    "id": "item_1796994919_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Simulador interactivo Hit Modeler: Fuerzas aerodinámicas en béisbol",
+    "resumen": "Simulador educativo que permite analizar el vuelo de una pelota de béisbol modificando factores aerodinámicos. Acceso libre y directo desde la web de la NASA.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T13:15:19.224056+00:00"
+  },
+  {
+    "id": "item_1796994919_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Simulador interactivo del lanzamiento de bola curva (NASA STEM)",
+    "resumen": "Herramienta interactiva de la NASA para explorar cómo afectan las fuerzas aerodinámicas al lanzamiento de una bola curva. Disponible de forma gratuita en su portal educativo.",
+    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-11T13:15:19.224056+00:00"
+  },
+  {
     "id": "item_1796989930_5",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'A Reincarnated Witch Spells Doom' será adaptado al anime en 2027",
@@ -811,72 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_18",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "10 cursos gratuitos y online de Harvard para mejorar tu perfil laboral",
-    "resumen": "Selección de formaciones virtuales abiertas impartidas por la Universidad de Harvard en ciencia de datos, negocios y programación. Inscríbete gratis mediante edX.",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQmgxelMtc2tkZVUzbkF1OVRwN21YemUzN1E4Q29BQ0pOdzhYVFp0eUpfNlNVdHBOLTd1MmRLQVNRS2YwMWpRb3RVT0pORHhmNUsya0tmRVNOSDhtdEJwdURsYkdjUlZJb3FvUEV4VDk3b05BMVRmSzRjYmh4allRaGRfeWxka3lCSG0wR3BmalFocUhzUDVWMjBWZDBsZXVhUmRjN0xWazFrZ3hONy1fak5xaUNvS0JEWHZDZk1Ja3RldUVyY1dTMjBJVnNKUQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_17",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "4 aplicaciones de pago que puedes conseguir gratis si eres estudiante",
-    "resumen": "Guía práctica con herramientas premium de productividad y diseño que ofrecen licencias sin coste para alumnos. Verifica tu cuenta educativa (.edu) para activarlas.",
-    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUnppbVlCSHFWWUFJVjI4ekQyODU2UjBXRG9ENkJzRDdjNlhIcVEteWxOMjEzVWYzYkwzTkttYUM4ZHFRWVJ0T1kyc0ZPXzhtZWtUNmZ6dEZmRlBRNTk4bmZ0bGFxdXFaR09nLWRSTUdET0VNbTVsV24xZ1hKOW85Y2c4cmhaYWZOeTkzMg?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_16",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Cursos presenciales gratuitos de barbería, maquillaje e idiomas en Aguascalientes",
-    "resumen": "Talleres comunitarios sin coste para jóvenes impartidos por la Casa del Adolescente. Acude a las instalaciones gubernamentales locales para formalizar la inscripción.",
-    "enlace": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZVJrSFlhOGI0MEJrRjcyYWpqbWRBOVJUYlBjSnN5S2ZYUTVBdGNfTmI4bnhmMm9nVlE4NTE1dlVFSlNJdHJubDBxel9BNFBCeF93TU1IUm9xbTJ4bDlUOWxuMFF2VW9NeTB1MDZTWEt1cE9uNVF0WU5iS3RRZGRsQU1TOFM5a2VMTEdpdEpaQkU2djZ2aUM5bHpraVl5eU4xVFl1SmswbHMtVWxEVkJQV1RKbko5SzQ2SkZNMTMza3RHN0J0Rzc0ZnpNeXhEa0g1M2lGZVZ5UUQwQTJDQ3NReDVCaGtqWkRoSFktV3M5OVUtUnQxbGJtVXU5SlNicFphVXVHVDln?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_15",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "10 cursos de programación para potenciar tu carrera profesional",
-    "resumen": "Recopilatorio con las mejores opciones de formación online en desarrollo web, Python y tecnologías clave. Consulta la guía y elige el curso que mejor se adapte a tus metas.",
-    "enlace": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4ZnAyYlE0dFBsclMtYllMLWd3OVJtc3VaSEh5N3ZJcXNkSHMyUklYemhudG9zY1VFWUx6QXhlajBlTXhzNlluaC1xUUY4LWNadGZ0ejN3Tm1VQ1NfNDBNQnBpb1F6eXRXQWl6LUUzME8?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_14",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete de cursos Master Herbalist 2026 con 92% de descuento",
-    "resumen": "Formación integral en remedios naturales, fitoterapia y terapias holísticas compuesta por 4 cursos. Accede a la rebaja del 92% desde SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/the-2025-master-herbalist-course-bundle-92-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T20:38:54Z",
-    "fecha": "2026-12-10T20:41:04.407164+00:00"
-  },
-  {
-    "id": "item_1796935267_13",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Almacenamiento en la nube Polarbackup ilimitado (3 años) con 83% de descuento",
-    "resumen": "Copia de seguridad en la nube segura e ilimitada para proteger todos tus archivos durante 3 años. Aprovecha el descuento relámpago registrándote en la oferta.",
-    "enlace": "https://sharewareonsale.com/s/polarbackup-unlimited-cloud-backup-storage-3-yr-subscription-69-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T20:38:54Z",
     "fecha": "2026-12-10T20:41:04.407164+00:00"
   }
 ]
