@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797084196_1",
+    "apartado": "Anime y mangas",
+    "titulo": "'Black Clover' Temporada 2, Capítulo 11: Horario confirmado de estreno",
+    "resumen": "Detalles y horarios confirmados de emisión para ver el nuevo capítulo de la segunda temporada del popular anime.",
+    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQzhYQi1YWkpseE5zR2NXQktPelU5bGloclRIdEsyZGtRMWNHWVJRQWJsQlRsY2tQYWNKRkt0RTJpNmpYTEs5RE9TUl9OVFVjNkl2eW9TM0lqbjVRdGJ5ekNEdERVV1RneXpkVlo2TXJIMUJTbXgtdTZzazBtV0hYbGtLUXlDbFczWmw2Q3pfRVRiSkl6LWRIWl9mMm5YR2RQMk4yNFp0RWFxUHh2MVpGYTNfUnkydUFfUVRDSEhkRTdZZlItdDQweDROTnJVcWZhRUh0ZXJ30gHqAUFVX3lxTE9qOVpxOE5EQy1SOWk3NURmRGxHeHZOa3ktRGduOEtfeGRRYnMwbjJmQlMxbnltTloydnpMRHBtRVBQTVNHMlFqZEwwVE9JWXVFdjRNMkxEUldOaEpsUmRYTXZHNWx3ZXZ3aHJseVNFQjlsWnhvbDFGNFBVRkk4MWg5NFU1c2VOTU1VMEJyLTJPNHpSc3cyRDdhd3QteU05SGZHLVBNMW5neWRRa3JmUjI5QXRxVlBCQVR1eEIzZmFZVGdGUEFWX2VtVFktVXl5R0pVRnp5M25tNV9YQXRNQ09zNnprUkJ4N3daUQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T14:03:16.757148+00:00"
+  },
+  {
+    "id": "item_1797084196_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de la serie de anime 'Fool Night'",
+    "resumen": "Un análisis detallado sobre el anime Fool Night, destacando la excelente construcción de su oscuro y fascinante universo distópico.",
+    "enlace": "https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T14:03:16.757148+00:00"
+  },
+  {
     "id": "item_1797079084_1",
     "apartado": "Anime y mangas",
     "titulo": "The Cat and the Dragon Temporada 2 revela nuevo tráiler, miembros del elenco y fecha de estreno",
@@ -855,28 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-18T06:02:50Z",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969004_8",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Titán: regístrate gratis para viajar a la luna de Saturno con la NASA",
-    "resumen": "Campaña oficial para incluir tu nombre en la misión Dragonfly hacia Titán. Puedes inscribirte gratis desde el portal oficial de la NASA.",
-    "enlace": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWi1sRHp3RExPdTh4eTluWnhVWERzNGN0UGd1al9lRl93TDVvTWlFMnRJb05hV2dVbTFyNnFCUUZsUm8taGVhOWoyUkw4MG1QT1M3bkJmZVE2S3VZN0RzMlVPSVFUZV9XV1F5NFJsZmdLd3hwN2ZxSEIwYTZMWVRoZTRzVmY2X1dVMEVvRlJ6YnZtX251VGh2Yl9sMUwzX2g5LTAxT2VBX0tKNmNwYnIzYnkxNnQwWHd0UlNHaGk3NHJkOTdhWnpNMUtoZDhmZ9IB0wFBVV95cUxPbzVXZHRURTJyLXpJUEwzN2VZdzRMUC1aY1FhRVpSbnZkNkowbVN2dkNCQzRqTXhmanRhVzVzZDFjbGlRMWhTdm9HN1N3MmhNY1B6aDRXY19QUjBjTWRVU25FWkxCZVpqeFdJTVVxSkE3QzRsSUg3TEFZZDlxSTZWc2RQcjRvVFQ1OTNrWmxsTVRXd3p2M042MTZGWWlYaWhqUU80YmR0a1R1NVdHWHM5Y0xrUkliNlJWVFk2d21sVk9Db2xacm1kV2VZWmp1MjJvTlVn?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T06:02:50Z",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969003_7",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA presenta las asombrosas primeras fotografías del Telescopio Roman",
-    "resumen": "Reportaje sobre la claridad y el alcance que ofrecen las primeras fotografías científicas publicadas por el telescopio Roman.",
-    "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yd3paM3BtRWEza2V1UGhVTFlqUkt0QlpnNFNLSWVlZVVfUjFjTzJWMWlwanZueUluQnlXOVE2NGVXaGpqMnlza2h5Y0YtbkU0VmVqLUk0OUZyc211emNJSE1FMlFUamRLUVZORkV5Ukh3dE84?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
     "fecha": "2026-12-11T06:03:23.896311+00:00"
   }
 ]
