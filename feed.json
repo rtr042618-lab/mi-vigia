@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1797066438_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Yaiba: Samurai Legend Temporada 2 Revela Video Promocional y Tema de Cierre",
+    "resumen": "Se presenta el video promocional principal del anime y se confirma que HoneyWorks y Pekora Usada interpretarán el tema de cierre para su estreno en enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_6",
+    "apartado": "NASA y Espacio",
+    "titulo": "Foto Astronómica del Día de la NASA: La Prole de Faetón",
+    "resumen": "La NASA comparte su imagen diaria del cosmos mostrando los rastros de meteoros asociados con el asteroide Faetón en el cielo nocturno.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_5",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete de Cursos de Lectura Rápida y Memoria con 47% de Descuento",
+    "resumen": "Colección de 6 cursos para dominar técnicas de lectura veloz y retención de memoria basados en el método SuperLearner™.",
+    "enlace": "https://sharewareonsale.com/s/the-speed-reading-mastery-bundle-98-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T09:07:01Z",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "RoboKiller: Bloqueador de Spam y Llamadas con 49% de Descuento",
+    "resumen": "Aplicación para detener llamadas no deseadas y mensajes de texto fraudulentos con bots de respuesta automática a precio rebajado.",
+    "enlace": "https://sharewareonsale.com/s/robokiller-spam-call-text-blocker-1-year-subscription-24-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T09:07:01Z",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Surfshark One: VPN y Suite de Seguridad (2 Años) con 78% de Descuento",
+    "resumen": "Paquete integral de ciberseguridad que incluye VPN, antivirus y alertas de filtración de datos para navegar de forma protegida.",
+    "enlace": "https://sharewareonsale.com/s/surfshark-one-vpn-antivirus-search-alert-2-yr-subscription-74-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T09:07:01Z",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de por Vida a Password Boss Premium (5 Dispositivos) con 66% de Descuento",
+    "resumen": "Gestor de contraseñas para almacenar y autocompletar credenciales de forma segura en hasta 5 dispositivos con licencia vitalicia en oferta.",
+    "enlace": "https://sharewareonsale.com/s/password-boss-premium-lifetime-subscription-5-devices-90-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T09:07:01Z",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Licencia de Microsoft Windows 11 Pro con 94% de Descuento",
+    "resumen": "Actualiza tu sistema operativo a Windows 11 Pro con funciones avanzadas de seguridad y multitarea con una rebaja masiva en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/microsoft-windows-11-pro-69-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T09:07:01Z",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
+    "id": "item_1797066438_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Word Password Recovery 1.2 Gratis para PC",
+    "resumen": "Herramienta para recuperar contraseñas olvidadas y remover restricciones de edición en archivos de Word (.doc y .docx). Descárgalo gratis durante la promoción desde Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-13T09:07:01Z",
+    "fecha": "2026-12-12T09:07:18.095887+00:00"
+  },
+  {
     "id": "item_1797061448_0",
     "apartado": "Anime y mangas",
     "titulo": "La temporada 2 del aclamado anime chino de fantasía llega a Crunchyroll",
@@ -790,93 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969003_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Ciclones gemelos con giros opuestos sobre el océano Índico",
-    "resumen": "Imágenes satelitales de la NASA capturan los ciclones Kaani y Bertrand girando en direcciones inversas a ambos lados del ecuador.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969003_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Imagen astronómica del día: Galaxias en la constelación de Fornax",
-    "resumen": "La NASA comparte una espectacular captura que muestra el cúmulo de galaxias en Fornax revelando detalles cósmicos únicos.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969003_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Guía para configurar un servidor VPS en 6 sencillos pasos",
-    "resumen": "Tutorial práctico de Hostinger que explica paso a paso cómo poner en marcha y asegurar tu propio servidor VPS.",
-    "enlace": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IdVZ3cU5hSi1VNWdfbWY4QkRNdkItWDZ5TjJDQ01OdThtYkVvSnJ2VFVqWmJKTzFaWG1Bd0d3aEdUWkRIbVY3YzRRMEZEbmFyd3MtZnNYWVZBYko3ekpucVVxOU41SVA1b2RIbzk5YnFYUQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796964610_2",
-    "apartado": "Anime y mangas",
-    "titulo": "'Naruto' estrena 272 episodios en plataforma de streaming de anime",
-    "resumen": "La popular serie anime suma un gran lote de 272 episodios al catálogo de streaming para suscriptores de la plataforma.",
-    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZk5LRS0yNjd6SUhQU3lSa0F3QXlmQ3ozRVQwc1Z5TlI4djAxOXVnRU8xQlZqNGZJRHk0UElDX1VKUzlsSElwb052WUk1SHhROWlSV2xxMDBqYUFCV1k2VzVUQ01fTFdYVlJVNzZtaHZOaFV1RkFOdnQ5RW1adlJEU1N0eHQ3d28wRm14MDlpdnBTN3ZSNVZsdVVGMzl2LVp6bGFES29KTG1JeFFnYzRpdWZUNUNmcGJDcDZ5OEtpUm1rQ2pZampzZFVmUEpHTzRyVFN1NU9fT3BuTk16a3pCVGpMNEJDZ9IB6wFBVV95cUxPWjcxVUNEVVZwbTB2bVptWWhQaG9vdEF3ZmhsempxQmFtMldHZGlTNUhQRnJaSVhMWS1Ga2Jna19TQ1NodEpBOTFleGFLZFNFQlVVS0t2a2FBMmFmejV1QktoWk9mcFpNeVFmNXNfb2pianZSMFFsTXlqemxOWWJWVWtoYXpYQzFycVhtQW5zbERQWDlIMnRsZzkwS2pDajNvU2tTYWtFeGtGS0Z3c2FzUU5FajBoU3hzUFVVSEJGdkY4cXV6amlxRjJGM0Rhb3pqenhWTXRYd2k4YnM5NnZMOHdjSmZMNzFOYmgw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T04:50:10.322800+00:00"
-  },
-  {
-    "id": "item_1796964610_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Anuncian 'Resident Evil Fragments', antología animada producida por MAPPA, Wit Studio y Orange",
-    "resumen": "Se confirmó una serie antológica de 9 episodios inspirada en Resident Evil; sus primeros capítulos se incluirán con la edición de aniversario del juego.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T04:50:10.322800+00:00"
-  },
-  {
-    "id": "item_1796964610_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Eiichiro Oda, creador de One Piece, revela detalles sobre la abuela de Luffy",
-    "resumen": "Eiichiro Oda compartió información sobre la historia de trasfondo de la abuela de Luffy para los seguidores de la obra.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-10/one-piece-creator-eiichiro-oda-reveals-luffy-grandmother/.244591",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T04:50:10.322800+00:00"
-  },
-  {
-    "id": "item_1796958778_10",
-    "apartado": "Anime y mangas",
-    "titulo": "Black Clover: Pierrot confirma la fecha de regreso con su segunda temporada",
-    "resumen": "El estudio Pierrot revela la fecha definitiva para el retorno de Asta y los Caballeros Mágicos tras una larga pausa.",
-    "enlace": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZFNzUk9XOUNaN0xINmFFWTdNUzRIQXdicDQyVURiQkJBamxseEN3eDU4X1lHMHBSdlphVjJxdlFiQmloc0FxZTlxMzJsdXJKYmdwYnNGV3A5M3M3Y21XQWJETGxnSVpWN21yaXBaeXZ1TE5YaWJwSkxCTk1yY2pvTHhrZDFKaEVDbDN5bUlfeGxXRERSV01ORkd2VkoyOXJTYzlFNGpsSmtQalhTMlFCckxQNk1nMlEzZmhz?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T03:12:57.902308+00:00"
-  },
-  {
-    "id": "item_1796958778_9",
-    "apartado": "Anime y mangas",
-    "titulo": "'The One Piece': el remake confirma su fecha de estreno oficial en un nuevo tráiler",
-    "resumen": "El esperado remake animado de One Piece a cargo de Wit Studio y Netflix revela imágenes inéditas y su inminente ventana de estreno.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbnU0cXhHXzgyTHdlSDI5bE1val9ocTZRT1d4NG11UHplbmZyZkVtVlNOV2FJemt5c0UyTjZvdTdzS05ydFNoNVloUGtQVUZMSGFkTk1pRDBYZlJtSHZ3TU1mZkZxdWRMNkMwSGVlR19DLUdLdTYyd3JESXlxN0xweEdUSGJ3dUgxeWpTdDY4V1NNVHptRlcxQXVhUkFzTHc3TF9JZnE2VWZ1bDh1U2REQzBPRVJkaTVkaEltLWdVaGVMU3JTRXdtTTlyZEhaeGJLWVI5V3VXcE1LN2ppV1JDM2U3SdIB9wFBVV95cUxNd3hiVlZlMXdGLU5WVWF1cmpzaXRVRE5hbVF0SEFUQ1hfcUlfVnRtaWNzVTVJR0lCMEtkODRDNTF3WWhGZlhfeUxOQUFYUFlPOUVLSTZxV1l1RnJiWDNZOXZLUWF2WlVaV0ZkQ1VCSVk0M2hzZ2VVUHZ1SkdOODhzSWMxOENwa2Y1eUJqVnluRGlNSGxhOWlPS0M0Y2F3MnNadEtPUHlaYmw2dU9Hc2psVTBncThWTXMwMkhjVkFtSkNFVnlFeHYyZFA3LXZtVDNkMXhPbXoxY2RJOERnZEhDbXlSRFc1S1JyOHd3ZzFid3NnLUtyWHVn?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T03:12:57.902308+00:00"
   }
 ]
