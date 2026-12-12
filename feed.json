@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797096711_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de los capítulos 1 al 8 del manga 'In a World Full of Zombies'",
+    "resumen": "Análisis crítico de los primeros tomos de esta peculiar historia de supervivencia zombi que mezcla drama y situaciones controversiales.",
+    "enlace": "https://www.animenewsnetwork.com/review/in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked/chapters-1-8/.244565",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T17:31:51.689348+00:00"
+  },
+  {
+    "id": "item_1797096711_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "El telescopio Roman de la NASA captura 2 millones de estrellas en una imagen de mil millones de píxeles",
+    "resumen": "Impresionante avance de observación cósmica que demuestra la capacidad panorámica y de alta resolución del próximo telescopio espacial de la NASA.",
+    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xb1NadUl0TWxFclBmdFlOQ1p0MDBIbHNJbDUtZy1mN1BQa2tTbzJWVVVLWmVLaGNEZVduOXU3UXNPQzBsbEdNWXdoN1ZrZ0xSV2c4RFRkOW9yS0xaYWJ4MTNsdUtGNHpwYWZCV3piSQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T17:31:51.689348+00:00"
+  },
+  {
+    "id": "item_1797096711_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games celebra la Navidad regalando juegos durante 17 días",
+    "resumen": "Epic Games Store inicia su campaña navideña con un juego gratis cada día. Entra a su tienda digital para reclamar el título activo antes de que expire su turno.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNXpSNEJ0SDNkN1JYVG51aldkR3I4ZndzQmJtVWhzVEtDYXdNVjEyaVBSVllwNlJtNThzeWxWZDZPdjNLSnZuVmo2VHJsczVucE9xTkdWTFVweUtfbXZ2VDlxay1Oc1dnbkRBNXlQOXFYX2VqSEppVE1fQjJBck14MTBWR0dNSXRMRmJwMHg0d1hKNEZoTS1UbjBVRGVEWVhpUHlEZmRGMC1veEIwaWx4TUZYc3JYVVF1SVNHMGdoREJ1aUtNUG03bUhZX0tQeDhobVljRTU5RGE0Q2JucThYMtIB4AFBVV95cUxOY1hoQTB0dkJuMkFpQTc1MThZVVFqMVpfRTdDVVNWSVZwLTR6b0NBdERxandTbDc3anNuczRNVWVYQk1welptTTdDMTRzdUFfMGlsZXZVU3FkR3JxTWVzVVNaOVRuVmdPTE5rQXdleDZrb0NwYXMzOVNQVHFjRlBzSlhXbWNTcGEyM01XcjdWeFZVX0dsaHdkRUFPaE5IcURWS0pKYTFaTk93ZnFuQ3dEaEdYRXZwQ1NBNzBKWjJsWEF0LW9KSVNFZEpjSFkwVHN0S19SdGV5a3FTa2hwNFJmcA?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-13T17:30:50Z",
+    "fecha": "2026-12-12T17:31:51.689348+00:00"
+  },
+  {
     "id": "item_1797088490_3",
     "apartado": "Anime y mangas",
     "titulo": "Los diarios de la boticaria - Reseña del episodio 59 de la temporada 3",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-11T06:07:50.687710+00:00"
-  },
-  {
-    "id": "item_1796969270_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Persona 6 muestra el primer vistazo a sus personajes en un breve video",
-    "resumen": "Atlus ha revelado el primer avance en video de Persona 6, confirmando su lanzamiento en PS5, Xbox Series, Switch 2 y PC.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/persona-6-game-gives-1st-look-at-character-in-short-video/.244684",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T06:07:50.687710+00:00"
-  },
-  {
-    "id": "item_1796969004_14",
-    "apartado": "Anime y mangas",
-    "titulo": "FromSoftware presenta 'Armored Core Prisoner's Vigil' para 2027",
-    "resumen": "La compañía anuncia una nueva entrega de mechas que incluirá modo cooperativo con soporte completo para juego cruzado.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-reveals-armored-core-prisoner-vigil-game-for-2027/.244681",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969004_13",
-    "apartado": "Anime y mangas",
-    "titulo": "Capcom anuncia oficialmente 'Ace Attorney: Next Chapter'",
-    "resumen": "El creador original de la saga, Shu Takumi, dirigirá y escribirá una entrega totalmente nueva de Ace Attorney.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/capcom-reveals-ace-attorney-next-chapter-game/.244685",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
   }
 ]
