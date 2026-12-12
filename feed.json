@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797044248_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Primeras imágenes del Telescopio Espacial Nancy Grace Roman de la NASA",
+    "resumen": "La NASA presenta los primeros avances visuales y capacidades del telescopio Nancy Grace Roman, diseñado para estudiar la energía oscura y explorar exoplanetas.",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBETTdPcGh1N24zakcyZGZmbVBDV2kzMExsZzVWcUNONFRIaE9ZNzJ3cVk1bmtFQ0FGQ0FzUl9NLTNyak16X3pHdnNLdW9mMjduVlozbUl5cnhHLVJEbUtLa2ZvSFlhWVBfUmc2U2Vsd1praGU2ZS1J?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T02:57:28.721785+00:00"
+  },
+  {
     "id": "item_1797033415_2",
     "apartado": "Anime y mangas",
     "titulo": "Jujutsu Kaisen revelaría pronto la fecha de estreno de su Temporada 4",
@@ -863,17 +874,6 @@
     "titulo": "Capcom anuncia 'Dead Rising Wreckoning' para consolas y PC",
     "resumen": "La saga de acción zombi regresará en 2028 para PlayStation 5, Xbox Series X|S, Switch 2 y PC a través de Steam.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-10/capcom-reveals-dead-rising-wreckoning-game/.244670",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T03:12:57.902308+00:00"
-  },
-  {
-    "id": "item_1796958778_5",
-    "apartado": "Anime y mangas",
-    "titulo": "FromSoftware anuncia 'The Duskbloods' con fecha para marzo de 2027",
-    "resumen": "El nuevo título de FromSoftware debutará de forma exclusiva en la consola Nintendo Switch 2 el próximo 18 de marzo de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-the-duskbloods-game-reveals-march-18-2027-release/.244675",
     "urgente": false,
     "cupon": "",
     "expira": "",
