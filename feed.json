@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1797088490_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Los diarios de la boticaria - Reseña del episodio 59 de la temporada 3",
+    "resumen": "Crítica y análisis del episodio 59 que explora los nuevos dilemas e intrigas que enfrenta Maomao en el palacio.",
+    "enlace": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T15:14:49.964410+00:00"
+  },
+  {
+    "id": "item_1797088490_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'Girl Meets Rock!' tendrá adaptación al anime en julio de 2027",
+    "resumen": "A-1 Pictures y Psyde Kick Studio anunciaron la producción animada basada en el manga de Kuwahali y Tetsuo Ideuchi.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T15:14:49.964410+00:00"
+  },
+  {
+    "id": "item_1797088490_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Actualización de LEGO Ideas: Más de 80 proyectos en la ronda de revisión",
+    "resumen": "La última etapa de LEGO Ideas suma más de 80 propuestas de fanáticos que aspiran a convertirse en sets oficiales comerciales.",
+    "enlace": "https://www.thebrickfan.com/lego-ideas-december-12-update-over-80-for-round/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-12T15:14:49.964410+00:00"
+  },
+  {
+    "id": "item_1797088490_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Mensaje en una botella de Europa Clipper - Participa con la NASA",
+    "resumen": "Inscribe tu nombre gratis para que viaje grabado en la nave Europa Clipper hacia la luna helada de Júpiter a través del sitio web oficial de la NASA.",
+    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0VnRWSHZnOVZRNVE1UnpFeDdSeXgtUG1jbzRnbGpXYVFQb2thN1RjZnRlajZ1ZFlwd3VWYVp0aFB4OWx4Y3djM0g5UE9MWEVqQUFNaWswYTkxelJFalo4Q01lMVRIaEI4U3drWWdtczJWMW9ySGUw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T15:14:09Z",
+    "fecha": "2026-12-12T15:14:49.964410+00:00"
+  },
+  {
     "id": "item_1797084196_1",
     "apartado": "Anime y mangas",
     "titulo": "'Black Clover' Temporada 2, Capítulo 11: Horario confirmado de estreno",
@@ -833,50 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969004_12",
-    "apartado": "NASA y Espacio",
-    "titulo": "¡Próxima parada, Titán! Consigue tu pase para enviar tu nombre a Saturno",
-    "resumen": "Únete a la iniciativa gratuita de la NASA completando tu registro en línea para acompañar a la sonda espacial en su viaje a Titán.",
-    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdjZHMDZKdk44cVhPZDBqTXBMUDNlMFFfemtPMnM4cy11Q2piUXVha09tWmZqLVBSNVVOWUNpTW5WZzcyMXo3N0dPeS11YWZsQmtTT0VkYXdDMDd5eklkWWx1aHN0TlljSFRMZEhlRlpwRVItZWJud0FFSTJtTGpoVFJCLXFjRnl3MVhSNzhrQmZDREUyYi1KdkZBQXhjYnI1NUE?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T06:02:50Z",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969004_11",
-    "apartado": "NASA y Espacio",
-    "titulo": "Tu nombre en la luna de Saturno: participa en la misión espacial de la NASA",
-    "resumen": "Accede al formulario de la NASA antes del cierre de convocatoria para añadir tu nombre al microchip de la sonda Dragonfly.",
-    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYjhxdTI5SzVrTm9PM2dCXzNZQmwzbnJQNzJJQTRQU0NTVDMwRy11QnFZOGZRX0RvakhnODJnUUlqTVM5ZWhyNFJERldvUmNvamlQTmhXdmt3VEtpU1dmeXNxZGRYUU9yTWF3NkJjMmJBcXJzeTdfdXk0bGdwaWV1STl4TUtwZ0E?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T06:02:50Z",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969004_10",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA abre registro gratuito para mandar tu nombre a Titán",
-    "resumen": "Inscríbete en la iniciativa oficial de la NASA para obtener tu tarjeta de embarque virtual y viajar simbólicamente a Saturno.",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEJPU21kNmJ0UUN0aHFyNTJXcS0xYkFmZXJ6S3poSzFBOUJ3bTZ0dmRhMnNNd0xZRTdrTUI5dk81ckdZM3R3V2ZWTzFVY2dfdmViNFRvWFRmUjd2NFA5UXViSVRCdlZiekVtZ0pfSHNpWDB5R1ZpQnl3ZnF0Si1nbWdFX3dGaENpYWtRY0xHOG1yNkdvZW1fSEIxa090SUl5NVFLNDg1Ty1uUEU1Ym5oMHR2SEo?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T06:02:50Z",
-    "fecha": "2026-12-11T06:03:23.896311+00:00"
-  },
-  {
-    "id": "item_1796969004_9",
-    "apartado": "NASA y Espacio",
-    "titulo": "Vuela a Titán gratis con la NASA: envía tu nombre en la misión Dragonfly",
-    "resumen": "Registra tu nombre sin costo para que viaje grabado en un microchip rumbo a la misteriosa luna de Saturno.",
-    "enlace": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFgwdFIzdjREZjQ2UlhueXMxLUx5SHRpV2JZeXgwRnZQZVE5TktKb1JSM2ZlWmVZcWllUkJ6YW9KTE93VVROc2tkTFk2UkFQeWdfRjlndlAtWWVCV2tmWjR0NGhSTDM2T3Fkak14cDYyYlY5bjNzRk1HV0ZsaGRvM3JuOXd1N3FRSF9PLUlvbU9zTFlXbEHSAZYBQVVfeXFMTVMybXBiaGE0cUlfbW5uMWk4MmxFQlF5UWRJYkhSSi1FVGdvOW9iS3E5c3NXSlFRaUprY2FWNE5Ea3VBcVBRS3FhenhfT2E4ZlhaQzN6ck84S0NRMHJib0xWZUc0cXVkVUlYOFBuZzVkREtCLUNndUNLYjN5WVZEaEpKbjFNZkppZUJ2d01CVE9YenA1Ylp3?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T06:02:50Z",
     "fecha": "2026-12-11T06:03:23.896311+00:00"
   }
 ]
