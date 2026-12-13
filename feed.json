@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797147005_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Matsurika Kanriden' presenta nuevo elenco y fecha de estreno para el 5 de enero",
+    "resumen": "El segundo video promocional oficial reveló nuevos integrantes del reparto vocal, el artista del tema de cierre y una nueva ilustración promocional.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T07:30:05.728526+00:00"
+  },
+  {
+    "id": "item_1797147005_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Isshiki-san Wants to Know About Love' revela su tema de cierre y fecha de estreno",
+    "resumen": "Se confirmó que la cantante Asaka interpretará el ending de la serie animada, cuyo estreno está programado para el 7 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T07:30:05.728526+00:00"
+  },
+  {
+    "id": "item_1797147005_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: Meteoros de las Gemínidas sobre los telescopios MAGIC",
+    "resumen": "La NASA destaca en su imagen astronómica del día la espectacular lluvia de meteoros de las Gemínidas surcando el cielo sobre las instalaciones de los telescopios MAGIC.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T07:30:05.728526+00:00"
+  },
+  {
     "id": "item_1797140193_1",
     "apartado": "Anime y mangas",
     "titulo": "El sello Avocado House licencia cuatro nuevas novelas, incluidas 'Caring for a Corpse' y 'Laplace's Movement'",
@@ -841,39 +874,6 @@
     "titulo": "Guilty Gear -Strive- añadirá a Ragna the Bloodedge como personaje DLC",
     "resumen": "El emblemático protagonista de la franquicia BlazBlue se une al elenco de luchadores como parte del pase de temporada 5.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/guilty-gear-strive-game-reveals-ragna-the-bloodedge-dlc-character/.244683",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T08:28:51.495556+00:00"
-  },
-  {
-    "id": "item_1796977732_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Unbound Studio de Shinji Mikami revela Project Sanguis y dos juegos más",
-    "resumen": "El nuevo estudio del creador de Resident Evil presentó múltiples proyectos en desarrollo, incluido el juego de acción y puzles en 3D LUFONA.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T08:28:51.495556+00:00"
-  },
-  {
-    "id": "item_1796977732_6",
-    "apartado": "Anime y mangas",
-    "titulo": "The Legend of Zelda: Ocarina of Time gana Mejor Dirección de Arte en The Game Awards 2026",
-    "resumen": "El clásico de Nintendo fue galardonado en The Game Awards, evento donde Pokémon Pokopia y Marvel Tōkon también se llevaron importantes premios.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T08:28:51.495556+00:00"
-  },
-  {
-    "id": "item_1796977732_5",
-    "apartado": "Anime y mangas",
-    "titulo": "Cyberpunk 2077 tendrá serie antológica animada en Netflix en 2027",
-    "resumen": "Netflix y CD Projekt Red anunciaron una serie antológica de 8 historias independientes desarrolladas por diferentes estudios de animación globales.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-11/cyberpunk-2077-game-gets-animated-anthology-series-on-netflix-in-2027/.244686",
     "urgente": false,
     "cupon": "",
     "expira": "",
