@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797188437_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Confirmada la temporada 2 de exitoso anime con nuevo tráiler y estreno previsto para 2027",
+    "resumen": "Presentan el primer tráiler oficial y confirman el regreso de una de las producciones más destacadas de los últimos años para 2027.",
+    "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSUREZm92ODFCV0RpSDlsNG50UkNKZklJQ254TVhUS25rVFpCTzNHanRJb0w4WFhtemt4dVJvMGpvRXgyWkk3ZGRiUW9LMFN0cEJGUGFscGZReFlDU2tCX19yUGp1eU9hTUwxdzk0b0dNeFJ6TE1oUU5TdGQyRkFqRG4wd1UzWGFWajVKTUU3bERFdmlfVnUwaFlxb0Q2MjhBUl9wWk1yU3lDMDFUdGlLUU9fZ3hra0hoc2hhR29OQkd5VkhJMGNMbVgzbUhlOVVCS1VReS0yTEVLdTdSSFNqXzlkMVc2MWhna085VUk0UEJQTEZ6b1HSAfsBQVVfeXFMT0dkSy1KNF92S1AxLWRmVm8xZWpTeVNXUUpyejZ5eU1SRUNRdDVQQVJLdlBoNTVvR1I5ZFJRVnJCRFZYSUZ6akNweDJfb04yNE5NUkljUGZvZGkxRl9UMU5fWGJfaDZjSE9hVFBPaGlMZ2RkVDg3R3RGWkJGekdFa0RSOUhCZ2tHcFBhelhtQnk3VEctX21VcExFVnA3OThLakdwUXc4WnBZUE5LS1pybHZaN3NtY2Z1NHh4UUpTR1BkZHBUQmFzN0ZNZjd2Y2k0MHdyN05fLUZSS1kyQWxGV3FtSGpTU2xvWFp5Wk9fZmFVYU0wSm5pdXdSME0?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T19:00:37.129540+00:00"
+  },
+  {
+    "id": "item_1797188437_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Path of Exile 2 ya está disponible gratis y arrasa en su estreno en Steam",
+    "resumen": "El esperado ARPG y competidor de Diablo 4 debuta con cifras récord. Puedes descargarlo y jugarlo de forma gratuita directamente desde Steam.",
+    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRVpSdXpIaENZMVZSTUVqSDhDd1VFVVA0LXhKWXFWNmVtdlQ0WjBUSGJSNDZWSVdhaE1LeU9ZSW91UC00QVRENE9SaFNfUktJU1JuZjNHV0hTMjFVNm92QnFKcjdMX3VPdTBNUDJLY1RCWno5M3lpTUNPTFI4czZ2d21JQ1M2NEkzdGN4YnFyLW5WQVB3ZWVKZEpjQkhwQV96ZXNVcG1mYU90SWZmc3VOZExhV2xzSUxlcGZlVmc2WThmZWdqeW1wc1VLT2VaR19HN0ZnSGw0MmZSNUQtZjc3TXVHYVnSAeoBQVVfeXFMTVBKemtwbmMzejVGR0RIUk5GTlhWb3VVX3ZEVGRMSHAxLUVjYnRDeXZiUDdGLTd0eGZMQkxKREdOcW9NYmV3bnJfMG5KZG9FZWRXMjVBVDIyNjk5bG5WTENiRTVpVzJseEdxQlE3TzkxbjFGQkRwenF3QUhZcmRDM1FEeVBOSEN4ODB2Vmp0V19wYXlqVGxjMnVOakllZUd3RnFHQksyaVNrc1ZoR1lwaGpSajBKWFE2N2Y0VGFNam1uTjZ5c1E3R05rV0lSbFBvQjEzMjVsYU5MY2k3Y0lzSmVHQ2pRSlhWNVNB?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T19:00:37.129540+00:00"
+  },
+  {
     "id": "item_1797184741_2",
     "apartado": "Anime y mangas",
     "titulo": "Reseña del manga: Aoashi Omnibus Volumen 2",
@@ -852,28 +874,6 @@
     "titulo": "Los humanos tienen derechos; las máquinas, no",
     "resumen": "Artículo de análisis en IEEE Spectrum sobre el debate ético y legal respecto a la inteligencia artificial frente a la condición humana.",
     "enlace": "https://spectrum.ieee.org/human-vs-machine-rights",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "Teoría cinética de los gases según la NASA",
-    "resumen": "Artículo introductorio que analiza la acción de las moléculas de gas a escala molecular y su impacto a gran escala.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/kinetic-theory-of-gases/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "Volumen específico: Conceptos termodinámicos de la NASA",
-    "resumen": "Material educativo sobre las propiedades de estado de los gases, incluyendo presión, temperatura y masa.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-volume/",
     "urgente": false,
     "cupon": "",
     "expira": "",
