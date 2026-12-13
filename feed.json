@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797176807_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga Ultimate Exorcist Kiyoshi de Shoichi Usui tendrá adaptación al anime",
+    "resumen": "La obra sobre el exorcista más poderoso que teme a los demonios dará el salto a la televisión con su propia serie animada.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T15:46:47.773447+00:00"
+  },
+  {
+    "id": "item_1797176807_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 2 del anime Red Cat Ramen confirma nuevas incorporaciones a su elenco",
+    "resumen": "Show Hayami y Shiori Izawa darán voz a Ushimitsumaru y Tetra en la nueva temporada que se estrena el 10 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T15:46:47.773447+00:00"
+  },
+  {
+    "id": "item_1797176807_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Ofertas destacadas de sets LEGO en Amazon - Diciembre 2026",
+    "resumen": "Aprovecha descuentos temporales en una selección de sets de LEGO en Amazon antes de que se agoten las existencias.",
+    "enlace": "https://www.thebrickfan.com/lego-amazon-deals-december-2026/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-20T15:45:34Z",
+    "fecha": "2026-12-13T15:46:47.773447+00:00"
+  },
+  {
     "id": "item_1797172513_1",
     "apartado": "Juegos y Ofertas",
     "titulo": "Free Game Claimer: la utilidad para añadir juegos gratis de Steam y Epic a tu biblioteca sin esfuerzo",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "iFinD Data Recovery (Gratis con 100% de descuento)",
-    "resumen": "Software para Windows que recupera archivos borrados o formateados de discos duros, SSDs y tarjetas SD. Descárgalo gratis desde la página de SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/free-ifind-data-recovery-100-discount-2",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-14T14:58:35Z",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1796994919_5",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de FX Fighter Kurumi-chan – Episodio 11",
-    "resumen": "Análisis y crítica del episodio 11 de la serie FX Fighter Kurumi-chan centrado en el desarrollo de sus personajes. Disponible para leer en Anime News Network.",
-    "enlace": "https://www.animenewsnetwork.com/review/fx-fighter-kurumi-chan/episode-11/.244674",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T13:15:19.224056+00:00"
-  },
-  {
-    "id": "item_1796994919_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "Flujo ideal alrededor de una esfera en rotación: Efecto de sustentación",
-    "resumen": "Guía conceptual de la NASA que detalla cómo el giro de una pelota genera sustentación al desviar el flujo de aire. Consulta gratuita en línea.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T13:15:19.224056+00:00"
   }
 ]
