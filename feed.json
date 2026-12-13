@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797163145_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'A Girl & Her Guard Dog' reanudará su publicación el 13 de enero",
+    "resumen": "Tras permanecer en pausa desde diciembre de 2023, la serie retomará su publicación oficial el próximo 13 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T11:59:05.899445+00:00"
+  },
+  {
+    "id": "item_1797163145_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Las novelas 'Yaebuki Kikan' de Asato Asato tendrán adaptación al manga",
+    "resumen": "La obra de la autora de '86' será adaptada al formato manga ilustrado por Monaga Iwazu, con estreno previsto para el 25 de diciembre.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T11:59:05.899445+00:00"
+  },
+  {
+    "id": "item_1797163145_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Herramienta para canjear automáticamente juegos gratis de Epic Games y Steam",
+    "resumen": "Descubre una herramienta diseñada para reclamar de forma automática las promociones y títulos gratuitos de tiendas como Epic Games o Steam sin perderte ninguna oferta.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN05tOFNVbE1zM1dWanhzalZ2WDNQSGhUTnFROWhiRkFQTDdneUJDeFJOMXBmelJ1dF9JR0Y2aHpXdHhtQ1g0cmxBM1RCM2J6ODhpZjMzYkJ6ZFlGWm9VQlhZeWRlZHVvV0ZxcUVwMDdmb3h4ZkMxN2EwWWNCbThHbEtmc2tTZUVQbmxZci1OUV9uM01PMTQ1WXFzeGpLbEM1dWJRSm02Uk1YUTZqS0VxenhCQWxZaWdsc3VYRWJoUnpoUV9tc0llVjNKUkR6dkhEOTI1c3J6OGN4anNBYThRU01R0gH2AUFVX3lxTFBiODFPVlR3Qk5XSE81a1Vrdl9xOXJLQjFtNVRrSmJ2SVV5V3NBSklxZUdIWnVjb3YyRkN6MG96TS1SakE3Z0NJNGtWRFRvSjUxbE9ORXdCY2F1LUw2dlVMVU9UTURZZWwxODQ0Q1prd01rNU1qNl9EeHE3X09mZWU5RDJhVV9HUmVKVllmb3pPLVdURmFnN05CV1JfZEk0MHQzSEp2Q1BocWdkLVczWDBxUUJNbmVhTjNFWHBxOTJZMm93ZTFRVi1uN0M0U2hyYmhuci1oV1hyQ3JHRno5SFozZ1FXMGl5OFRFZGZlT1l5ZW9kcHFVZw?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T11:59:05.899445+00:00"
+  },
+  {
     "id": "item_1797153574_6",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Cursos y simuladores de examen de certificación Oracle Java con 75% de descuento",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-11T13:15:19.224056+00:00"
-  },
-  {
-    "id": "item_1796994919_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Simulador interactivo Hit Modeler: Fuerzas aerodinámicas en béisbol",
-    "resumen": "Simulador educativo que permite analizar el vuelo de una pelota de béisbol modificando factores aerodinámicos. Acceso libre y directo desde la web de la NASA.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T13:15:19.224056+00:00"
-  },
-  {
-    "id": "item_1796994919_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Simulador interactivo del lanzamiento de bola curva (NASA STEM)",
-    "resumen": "Herramienta interactiva de la NASA para explorar cómo afectan las fuerzas aerodinámicas al lanzamiento de una bola curva. Disponible de forma gratuita en su portal educativo.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T13:15:19.224056+00:00"
-  },
-  {
-    "id": "item_1796989930_5",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'A Reincarnated Witch Spells Doom' será adaptado al anime en 2027",
-    "resumen": "El estudio Atelier Peuplier adaptará la historia de fantasía sobre una chica reencarnada con habilidades mágicas exclusivamente destructivas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T11:52:10.128088+00:00"
   }
 ]
