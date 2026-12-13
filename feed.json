@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797140193_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El sello Avocado House licencia cuatro nuevas novelas, incluidas 'Caring for a Corpse' y 'Laplace's Movement'",
+    "resumen": "La editorial ha adquirido los derechos de publicación de cuatro novelas ligeras, incluyendo títulos como 'Love unto Sickness' y 'Tenancy Requirement'.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T05:36:33.100507+00:00"
+  },
+  {
+    "id": "item_1797140193_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Vive el mundo de Detective Conan en Universal Studios Japan en 2027",
+    "resumen": "Universal Studios Japan ofrecerá una nueva atracción temática interactiva donde los visitantes podrán resolver tres misterios dentro del parque.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-12/experience-the-world-of-detective-conan-at-universal-studios-japan-in-2027/.244719",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T05:36:33.100507+00:00"
+  },
+  {
     "id": "item_1797131970_0",
     "apartado": "Anime y mangas",
     "titulo": "Titan Manga sustituirá su edición inicial de The Five Star Stories por una versión retraducida",
@@ -855,28 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-11T08:28:51.495556+00:00"
-  },
-  {
-    "id": "item_1796977732_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Clario App de Privacidad y Seguridad: Plan de 1 año (45% de descuento)",
-    "resumen": "Suite completa de ciberseguridad con VPN, bloqueo de anuncios y antimalware con descuento para nuevos usuarios. Actívalo visitando la página de la oferta.",
-    "enlace": "https://sharewareonsale.com/s/clario-all-in-one-privacy-security-app-1-yr-subscription-45-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T08:28:33Z",
-    "fecha": "2026-12-11T08:28:51.495556+00:00"
-  },
-  {
-    "id": "item_1796977732_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "GeoZilla Rastreador GPS Familiar: Suscripción Premium de por vida (55% de descuento)",
-    "resumen": "Monitorea la ubicación de tu familia y recibe alertas de emergencia de por vida con tarifa rebajada. Aprovecha la promoción ingresando al enlace.",
-    "enlace": "https://sharewareonsale.com/s/geozilla-phone-gps-locator-tracker-app-premium-lifetime-subscription-90-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T08:28:33Z",
     "fecha": "2026-12-11T08:28:51.495556+00:00"
   }
 ]
