@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797172513_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Free Game Claimer: la utilidad para añadir juegos gratis de Steam y Epic a tu biblioteca sin esfuerzo",
+    "resumen": "Aplicación gratuita que monitorea y añade automáticamente los títulos sin coste que regalan tiendas como Epic Games y Steam a tu cuenta personal.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHZTUFQ4U1A1V0ZBSWpUMS1kX1pncGIzVzEwN3Q5cVhzR1FKQjhrMnM0MFJmZERtbnFOSFNJaVh3TmJlZGFyQVVDQXdZeUVYYXpNVF9fWlFKNUcxcmFfOWFybHNGS29aYWRtZGhtUVlIeUtuNGNGUlRqR0g1YzlubGo2U0MtUjV5YV8tTmlrQ2FjXzFNWVJYMUV2TVVWM0w1ZjRSNzI0UlI?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T14:35:13.903777+00:00"
+  },
+  {
+    "id": "item_1797172513_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Descarga gratis la extensión que reclama automáticamente juegos en Epic Games Store, Steam y GOG",
+    "resumen": "Herramienta gratuita que automatiza la reclamación de juegos de regalo en las principales tiendas de PC. Puedes instalarla directamente desde su repositorio o tienda de extensiones para no perderte ninguna promoción.",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnVrLUdaZDZEbkE0TGZsMzRiZnRrVHpnc0NKQXZyY3BvMk9LbTBUN055b3pkOW55dXBtcWVhWF9Ua3hQcDNtaFFKb1JkTWFqRmE5VEQ1dm9TLV9rLWZIMENnaU9jSmJkd21uWHBWek4tMklZakNkX0hRZVJxZHNzdlN3SF9pZkp2ZW8yX1lNWm9kQk51eXlTbzVzelg5eTRPempN?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T14:35:13.903777+00:00"
+  },
+  {
     "id": "item_1797163145_2",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'A Girl & Her Guard Dog' reanudará su publicación el 13 de enero",
@@ -852,28 +874,6 @@
     "titulo": "Flujo ideal alrededor de una esfera en rotación: Efecto de sustentación",
     "resumen": "Guía conceptual de la NASA que detalla cómo el giro de una pelota genera sustentación al desviar el flujo de aire. Consulta gratuita en línea.",
     "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T13:15:19.224056+00:00"
-  },
-  {
-    "id": "item_1796994919_3",
-    "apartado": "NASA y Espacio",
-    "titulo": "Fuerzas físicas en un balón de fútbol (Guía de Aeronáutica de la NASA)",
-    "resumen": "Recurso educativo que explica cómo actúan las leyes de Newton y la aerodinámica al chutar un balón de fútbol. De lectura libre en el portal de la NASA.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T13:15:19.224056+00:00"
-  },
-  {
-    "id": "item_1796994919_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Simulador Hit Modeler: Impacto del clima en el vuelo de la pelota",
-    "resumen": "Comprueba cómo las condiciones meteorológicas alteran la trayectoria de una pelota en vuelo mediante este simulador interactivo gratuito de la NASA.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive/",
     "urgente": false,
     "cupon": "",
     "expira": "",
