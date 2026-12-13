@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797184741_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña del manga: Aoashi Omnibus Volumen 2",
+    "resumen": "Un análisis detallado sobre el segundo volumen recopilatorio de Aoashi, una gran obra de fútbol empañada por su edición en inglés.",
+    "enlace": "https://www.animenewsnetwork.com/review/aoashi-omnibus-volume-2/manga/.243885",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T17:59:01.274639+00:00"
+  },
+  {
+    "id": "item_1797184741_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "¡Revelan las primeras imágenes del telescopio espacial Nancy Grace Roman!",
+    "resumen": "Se publican las primeras capturas y pruebas visuales obtenidas por el esperado telescopio espacial de próxima generación de la NASA.",
+    "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wMEJ4ME9NSXdwNkdVQ3QyZnhTNy1fcWVUTlJvd3ZMeExjYmtSbmdtd3F5VmtTa3BoMTMtdEk3MEFvMUllLWZCODFHMWFLVF93UjI0ZjMtZ3hVV00tWnA3MlpEeTUxR0YwejZqdGdR?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T17:59:01.274639+00:00"
+  },
+  {
+    "id": "item_1797184741_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Kazajistán se une a los Acuerdos Artemis en un año récord para la NASA",
+    "resumen": "Kazajistán se convierte en el 79.º país en adherirse a los Acuerdos Artemis para colaborar en la exploración espacial pacífica y transparente.",
+    "enlace": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-13T17:59:01.274639+00:00"
+  },
+  {
     "id": "item_1797176807_2",
     "apartado": "Anime y mangas",
     "titulo": "El manga Ultimate Exorcist Kiyoshi de Shoichi Usui tendrá adaptación al anime",
@@ -841,39 +874,6 @@
     "titulo": "Volumen específico: Conceptos termodinámicos de la NASA",
     "resumen": "Material educativo sobre las propiedades de estado de los gases, incluyendo presión, temperatura y masa.",
     "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/specific-volume/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_3",
-    "apartado": "NASA y Espacio",
-    "titulo": "Densidad de los gases en la aeronáutica",
-    "resumen": "Guía básica de la NASA para entender la definición y el comportamiento de la densidad de los gases en el vuelo.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-density/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Propiedades de los gases y dinámica de fluidos",
-    "resumen": "Recurso didáctico de la NASA sobre dinámica de fluidos y los fundamentos de los gases en aplicaciones aeronáuticas.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/gas-properties-definitions/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Simulador interactivo de ondas de choque reflejadas",
-    "resumen": "Herramienta interactiva y educativa de la NASA para explorar la formación y física de las ondas de choque supersónicas.",
-    "enlace": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/reflected-shock-interactive/",
     "urgente": false,
     "cupon": "",
     "expira": "",
