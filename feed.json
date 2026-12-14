@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1797285190_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Jujutsu Kaisen anuncia su sexta obra de teatro para abril de 2027",
+    "resumen": "La exitosa franquicia adaptará la secuela del arco del Incidente de Shibuya en representaciones teatrales en Osaka y Tokio.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T21:53:10.688637+00:00"
+  },
+  {
+    "id": "item_1797285190_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Kono Manga ga Sugoi! 2027 revela la lista completa de los mejores mangas",
+    "resumen": "Se publica la prestigiosa guía anual japonesa que destaca las obras y mangas más recomendados del momento.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T21:53:10.688637+00:00"
+  },
+  {
+    "id": "item_1797285190_3",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "IEEE TryEngineering celebra 20 años inspirando a las nuevas generaciones de ingenieros",
+    "resumen": "Repaso al impacto de la plataforma educativa de IEEE que fomenta vocaciones técnicas y científicas en jóvenes estudiantes.",
+    "enlace": "https://spectrum.ieee.org/tryengineering-at-20",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T21:53:10.688637+00:00"
+  },
+  {
+    "id": "item_1797285190_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "Envía tu nombre a Titán a bordo de la misión Dragonfly de la NASA",
+    "resumen": "Campaña oficial gratuita de la NASA para incluir tu nombre en la sonda que viajará a la luna Titán. Regístrate en su web oficial.",
+    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1N4WXJwRG1WNnR2LVdTRUdKb1lKbzM3aEpZWEtSRkVBa3Q0MXRzLTRLd3hDaUo3SU5lUjBlcEVGbnhpV3E1dlFaWlpKdGNPaENZcEcySTdEcGNjSXV5MS02Z2g1c3l6QmJLSWxDRmRGTV84V3BzVHdEOWxaVW10NmhYRmdNazdGNFl1bjV6MUpfXzg?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T21:52:04Z",
+    "fecha": "2026-12-14T21:53:10.688637+00:00"
+  },
+  {
+    "id": "item_1797285190_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Ciclones gemelos giran en direcciones opuestas sobre el Océano Índico",
+    "resumen": "Impresionante captura del satélite NOAA-20 que muestra dos ciclones tropicales girando en sentido inverso a cada lado del ecuador.",
+    "enlace": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T21:53:10.688637+00:00"
+  },
+  {
+    "id": "item_1797285190_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Cómo reclamar y conseguir juegos gratis en Steam y Epic Games Store",
+    "resumen": "Guía práctica con métodos y consejos para conseguir títulos gratuitos y promociones permanentes o periódicas desde tu PC.",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1Z5ejVuVF9kTnJiUDZoRi1ZTzFTREpZZWs5LXRiNk1kNDFOdFBZVmMwZ2YyMlRGZDEya3JMcDJJQlZlLS1KZjFNUURiNUJGX3dQNGdtbjltMWlqOVB0S2pJU2tNVEU3NVkwRmRMRWdBck81MHpqVFNLb3JuTkpZT1NXenQzSjZSUTJ4SVRLYktfdXpHdEJNcXQzY0F0ejNpVUd6SmtOd1hjekYzSGxiS01BY9IBzgFBVV95cUxNOG5zQmxpZlhuUklsTGx2M2NlRVd6YmcxR3dSbHhPdWFxUWgwTlhfeGFPVlpOQkZET0lWcU9rdnRIV2RETGt2dGZMN1JOMlRDR0Fzb0lZVy02NGNGRkMzZTZRb2tTbUw2V1NaakpLUHM1S2piNUlOSm83V0ZDb3JmTG1vY1NhbWYxa0V1VDNYVG5MTlZITWxoN1Atc3RoYlFob0owQWh5MDZKYV90bzZJaXdpenVVNDdUOHQ5Y1pDWWl6RkRKV3VlbFR3Yk9Ydw?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T21:53:10.688637+00:00"
+  },
+  {
     "id": "item_1797275830_11",
     "apartado": "Anime y mangas",
     "titulo": "Reseña de la novela 'Bride of the Barrier Master' (Volúmenes 1 al 4)",
@@ -812,71 +878,5 @@
     "cupon": "",
     "expira": "2026-12-19T09:07:01Z",
     "fecha": "2026-12-12T09:07:18.095887+00:00"
-  },
-  {
-    "id": "item_1797066438_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Word Password Recovery 1.2 Gratis para PC",
-    "resumen": "Herramienta para recuperar contraseñas olvidadas y remover restricciones de edición en archivos de Word (.doc y .docx). Descárgalo gratis durante la promoción desde Giveaway of the Day.",
-    "enlace": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T09:07:01Z",
-    "fecha": "2026-12-12T09:07:18.095887+00:00"
-  },
-  {
-    "id": "item_1797061448_0",
-    "apartado": "Anime y mangas",
-    "titulo": "La temporada 2 del aclamado anime chino de fantasía llega a Crunchyroll",
-    "resumen": "Crunchyroll confirma la llegada de los nuevos episodios y revela el arco argumental y mes de estreno de esta popular serie de fantasía.",
-    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRjVzZ3V3VHE2Y1ZiYzU5dzBsSjNBdlFqQXg4RnVzUGxrVVVKUzZoSDZ1VVRLVUNRSW5FVElMSDUwMXJ6OHoyZUR2U2pHUmpjRGJHUUZxMF9SRnV1dUJRcXBJYUlVcVB1RGlITldNeGF4LXdDMzlTT0h2OVZxT2diUjJ0UEo4V2NfS3VTMmNnbmktQ1RjZnlkOXlDOEFkYzBfOGN2cV90WlFoYWhrMFdJQmE0U2RwTTBMR2xQUDBVODlWanJIbFFKbk94TzJrMGpQbGNkRy1SVHRmQzhNSUk3eEttSFdWTjhFc2FB0gHwAUFVX3lxTE5wV3lyaE9GVUtZamx6bDBTM1RtS09fNklaem43RmdOR3NfNjNISWZCMFctOC0zSDdieEFYdjBWLVNEMDRubndIVzY3VGV2MTF3UG4wLVc2bWNCckxwd0pzaU51eW9lNVZpMU92ajMwRnlLSEkxMU0ySDJhUTBqTmhzTVFzSmxoTHpDZGVkV2w0YTNLam5FWjFtdDZYSEhyRWpFSnl2ckdJY1NHVkdHbEJSbkZrMkxHYUI4MTU1OVpnRUE4UkxpRGJpSGNsZGhSUDFZaTY0Z0k3ZUVUQjFKaEZUTkVqRTZHQU55MkFyWV9KNg?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T07:44:08.828804+00:00"
-  },
-  {
-    "id": "item_1797055386_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Final Fantasy VII Remake llegará a Fortnite en enero",
-    "resumen": "Sephiroth y contenido temático de Final Fantasy VII Remake aterrizarán en la nueva isla de Fortnite este próximo enero.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-11/final-fantasy-vii-remake-joins-fortnite-in-january/.244693",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T06:03:06.429351+00:00"
-  },
-  {
-    "id": "item_1797049765_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Las mejores ofertas en sets de LEGO en Sanborns para todas las edades",
-    "resumen": "Selección de sets de LEGO con descuentos disponibles en tiendas Sanborns física y en línea para compras de temporada.",
-    "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLUxfUzZWNHh2X01FWXNPVkN5czVKa2dCTjNPYTNsa0ljQmo0RXdOSDBqZDhrYVAyVmFTWGdDX1VmbWpXNVR3bnRkQ2U2ZW1KcEdBYS1DUWxBUE5nWTFlcnJDMy1DS3ZvekJiVTAzRFVvSVFBaHk2ZHduQi1UcDh2Q3VidTlBRm9hM0NtcG9nRVhtQ3lUOWl0RGlaN3JXd2tSN25OM29HRkw0eUNtZUdYRTJHSUlxZ0FueWV0S0h0RlVOTG5zektCTndLVE1JWkxHMlk0dnZsY3lyWEJ1ZW5vRzJmdS3SAeQBQVVfeXFMUC1MX1M2VjR4dl9NRVlzT1ZDeXM1SmtnQk4zT2EzbGtJY0JqNEV3TkgwamQ4a2FQMlZhU1hnQ19VZm1qVzVUd250ZENlNmVtSnBHQWEtQ1FsQVBOZ1kxZXJyQzMtQ0t2b3pCYlUwM0RVb0lRQWh5NmR3bkItVHA4dkN1YnU5QUZvYTNDbXBvZ0VYbUN5VDlpdERpWjdyV3drUjduTjNvR0ZMNHlDbWVHWEUyR0lJcWdBbnlldEtIdEZVTkxuc3pLQk53S1RNSVpMRzJZNHZ2bGN5clhCdWVub0cyZnUt?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T04:29:25.237212+00:00"
-  },
-  {
-    "id": "item_1797044248_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Primeras imágenes del Telescopio Espacial Nancy Grace Roman de la NASA",
-    "resumen": "La NASA presenta los primeros avances visuales y capacidades del telescopio Nancy Grace Roman, diseñado para estudiar la energía oscura y explorar exoplanetas.",
-    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBETTdPcGh1N24zakcyZGZmbVBDV2kzMExsZzVWcUNONFRIaE9ZNzJ3cVk1bmtFQ0FGQ0FzUl9NLTNyak16X3pHdnNLdW9mMjduVlozbUl5cnhHLVJEbUtLa2ZvSFlhWVBfUmc2U2Vsd1praGU2ZS1J?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T02:57:28.721785+00:00"
-  },
-  {
-    "id": "item_1797033415_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Jujutsu Kaisen revelaría pronto la fecha de estreno de su Temporada 4",
-    "resumen": "Se esperan noticias inminentes sobre el regreso de la adaptación animada de la obra de Gege Akutami junto con sorpresas adicionales para la comunidad.",
-    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNQVl6Zjdad3did1oycHh2d2d1TkVMM3hzV2VRbll6R0FVcTJFajhwenMzbE9WN3R4NHBXbU9Lb21OWDQ5bDhQRkRUZXBfd2xKamk0V2lzbFVvc1d0YTRzVXZHdXFIUEpFZnlFUHc4ZUpRSVNfZ09XZkpDWkdFTmhSSU5pdXpMNm5LT1JXRHZqakZEWWE2MnQ4ek55bHVYSEFERVFya1dqLW5xT09JUEhsclJvTEVRMGNSaVQzYXJTWWtUaHA3SEdsTnJlc3lYeGd1UlRQUWxLbl9TLW1LVWk4OE9EMXFXTW5mSDNoWGZ0VkhoQmlIMVc5RFpB?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T23:56:55.911410+00:00"
   }
 ]
