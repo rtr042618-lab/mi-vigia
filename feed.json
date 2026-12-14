@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797216007_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue 4 nuevos juegos gratis en Steam: Acción, lucha y rol",
+    "resumen": "Steam ofrece cuatro títulos gratuitos de diversos géneros para disfrutar o reclamar en tu biblioteca. Accede a través de los enlaces de la plataforma para añadirlos a tu cuenta.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMUNIRy1UWTFNTWVXSFpZRzZsc015VVVkbnlaMDJ1M28xNEh2RkhuVGVGQ1g0WTZJVFFnaUxtdTJPMGNTbGFhSjhYRy1iaWxGRl9MNUE5ay0tVjhWZ3A4d0Q4Qno2cXgydEJrWGR5N2ZENXd0OWF1QklDd09yVkJUQWZqVVExd1hRZ3lfX2lnZUVINWl5WFZXVlVpTEduR1NQbnh5M2xQYUg3V1E?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-17T02:39:41Z",
+    "fecha": "2026-12-14T02:40:07.349243+00:00"
+  },
+  {
     "id": "item_1797209038_2",
     "apartado": "Anime y mangas",
     "titulo": "The Cat and the Dragon confirma la fecha de estreno de su segunda temporada con nuevo tráiler",
@@ -866,17 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-18T20:38:30Z",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Free Game Claimer: Automatiza la reclamación de juegos gratis en PC",
-    "resumen": "Herramienta de código abierto diseñada para reclamar automáticamente títulos gratuitos en Epic Games Store, Steam, GOG y Prime Gaming.",
-    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kcUxnQm9fVF9NUWIyUU9mWGRGcHpKUjQzejA0OXlMRGotbFFKd1VDMTdGRHdTOGpKaktIS3hPV18zNE1aN1htTFhQcnFoTThsc3RFX082SnVBWDlRcXZsekRqZlljZjhZT0NTT0JENmhTanlyNXdVZ29NSmlTZw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
     "fecha": "2026-12-11T20:39:42.798974+00:00"
   }
 ]
