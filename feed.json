@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1797239374_7",
+    "apartado": "NASA y Espacio",
+    "titulo": "Calor récord en las aguas costeras de California",
+    "resumen": "Un nuevo análisis del Observatorio de la Tierra de la NASA revela temperaturas récord causadas por El Niño y olas de calor marino. Consulta el artículo completo en el portal de la NASA.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_6",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen astronómica del día: Las alas de la Nebulosa de la Gaviota",
+    "resumen": "La NASA comparte una espectacular captura de la Nebulosa de la Gaviota compuesta de gas brillante y polvo. Puedes ver y explorar la fotografía libremente en la web de APOD.",
+    "enlace": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_5",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete de Ciencia de Datos y Machine Learning con 89% de descuento",
+    "resumen": "Domina la inteligencia artificial y el análisis de datos mediante 55 horas de cursos en Keras, Python y NumPy. Adquiere el paquete rebajado en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/the-a-to-z-data-science-machine-learning-bundle-97-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T09:07:35Z",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete completo de cursos de programación con 87% de descuento",
+    "resumen": "Aprende a programar con más de 270 horas de formación en JavaScript, Python y más lenguajes clave. Accede a la oferta formativa por tiempo limitado en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/the-premium-learn-to-code-2021-certification-bundle-98-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T09:07:35Z",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Password Boss Premium para 3 dispositivos con 55% de descuento",
+    "resumen": "Guarda y autocompleta nombres de usuario y contraseñas de forma segura en hasta 3 dispositivos. Consigue el plan vitalicio con descuento en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/password-boss-premium-lifetime-subscription-3-devices-86-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T09:07:35Z",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "SplashID Pro: Suscripción de por vida con 33% de descuento",
+    "resumen": "Protege y organiza tus contraseñas e información confidencial con este gestor de seguridad. Accede a la promoción de por vida desde SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/splashid-pro-lifetime-subscription-80-discount",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "mSpy: Aplicación de control parental y monitoreo con 86% de descuento",
+    "resumen": "Monitorea mensajes, historial de llamadas, GPS y redes sociales con una suscripción vitalicia para nuevos usuarios. Aprovecha esta rebaja por tiempo limitado en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/mspy-mobile-phone-tracker-lifetime-subscription-94-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T09:07:35Z",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
+    "id": "item_1797239374_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Coolmuster iPhone Backup Extractor 4.0.4 gratis para PC",
+    "resumen": "Extrae y recupera datos de tus copias de seguridad de iPhone fácilmente sin sobreescribir tu dispositivo. Consigue la licencia gratuita descargándolo hoy desde Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/coolmuster-iphone-backup-extractor-4-0-4/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-15T09:07:35Z",
+    "fecha": "2026-12-14T09:09:34.122528+00:00"
+  },
+  {
     "id": "item_1797216007_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Consigue 4 nuevos juegos gratis en Steam: Acción, lucha y rol",
@@ -789,94 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de los tomos 1 al 3 del manga 'Eternal Fool's Words of Wisdom'",
-    "resumen": "Análisis de la obra de comedia y fantasía, evaluando el desarrollo de su premisa y tropos habituales del género.",
-    "enlace": "https://www.animenewsnetwork.com/review/eternal-fool-words-of-wisdom/volumes-1-3/.244511",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Anuncian el anime 'Sumida Penguin Renai Hakusho' basado en pingüinos reales",
-    "resumen": "Nueva serie de televisión que adaptará cómicamente las complejas dinámicas de pareja documentadas en el acuario Sumida de Tokio.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_6",
-    "apartado": "Anime y mangas",
-    "titulo": "La película de 'Witch on the Holy Night' presenta tráiler y elenco en inglés",
-    "resumen": "Type-Moon y Aniplex revelan el doblaje al inglés y nuevos detalles sobre la adaptación animada antes de su llegada a cines.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_5",
-    "apartado": "Anime y mangas",
-    "titulo": "La película 'Madoka Magica: Walpurgisnacht Rising' tendrá su premier estadounidense en enero",
-    "resumen": "Se confirma la fecha de estreno en cines de Norteamérica para la esperada continuación cinematográfica de la franquicia.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_4",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Un boceto de una página impulsó el auge de las minirredes eléctricas en Nigeria",
-    "resumen": "Reportaje sobre cómo un plan conceptual simplificado permitió expandir con éxito la electrificación comunitaria sostenible en Nigeria.",
-    "enlace": "https://spectrum.ieee.org/ieee-smart-village-minigrid-nigeria",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_3",
-    "apartado": "Libros y Juguetes",
-    "titulo": "KIRKBI A/S anuncia un acuerdo para adquirir Merlin Entertainments",
-    "resumen": "La compañía matriz de LEGO formaliza una propuesta de adquisición para tomar el control de la firma operadora de parques temáticos.",
-    "enlace": "https://www.thebrickfan.com/kirkbi-a-s-announces-agreement-to-acquire-merlin-entertainments/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "El telescopio Nancy Grace Roman de la NASA revela sus primeras imágenes de mil millones de píxeles",
-    "resumen": "La NASA comparte las primeras capturas de altísima resolución que demuestran la impresionante capacidad del nuevo telescopio espacial.",
-    "enlace": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQUFocDg4RWZhMERGSW5LUlRLWE5taEwzYUMxY2FkSEdScFM1cUZHQXBmM3U1bmlRQ0Q0MndDcmd4MjlZUklDeWY0cGRBdWp5RmdzNFFRaGFSRl9RRzU5SUJhTllUV3hlQlZEMHBUQnlsTHFQSDlrZjBLSTlZMHl4Z3ZWQlFIRmM3MTM2a213?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797021582_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Switchmas 2026: Consigue hasta 11 videojuegos gratis para Nintendo Switch",
-    "resumen": "Aprovecha la promoción navideña para reclamar hasta 11 títulos en formato digital desde la Nintendo eShop por tiempo limitado.",
-    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMmY3UklTUldEN1Njdi13V2p1WnlpUkJHMEtLRUV5OGxmbWgzRGFPSzhjZEdCNUdBazA0SmxMTlBfeW1yZDB1QXlfWXIyTU54NXJXakw2d1F4Rm0xQV9WckhGYUxLZ0lIQlZRZzNwcm9HdVI4bWpIckVENVJzbjdCeWJacXdkUDhfNHAzQnZFa1NJRW9ickF6QU5vXzgzZ9IBngFBVV95cUxPMm1LRmJ3bWlsY3VXWXVmUlA0ampoOXFFaEp0MDRoSEh6X1ZhR0hOQnREeW1JN084YjRwekNqbmpTNDM5bWJqWUF3STZMOG1zWmFuUmxrcFNBbDBWenRuNUZKY1gzdmZDM0ZyNE5SR2ZhbTNVWUFHeTZwT0RmTHFPZVgyLXhsdk9xMkNBbjgxSnlqNV96cnVZLUZBMm9aQQ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T20:38:30Z",
     "fecha": "2026-12-11T20:39:42.798974+00:00"
   }
 ]
