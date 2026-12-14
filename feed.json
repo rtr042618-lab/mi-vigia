@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797209038_2",
+    "apartado": "Anime y mangas",
+    "titulo": "The Cat and the Dragon confirma la fecha de estreno de su segunda temporada con nuevo tráiler",
+    "resumen": "Se ha publicado un nuevo adelanto en video confirmando la fecha de lanzamiento para la continuación de la serie en Crunchyroll.",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQam40cFpzazI3U3JBZGNsUFE3SVh3cVJRck5XOWdKcE10ZUlFenctU0lIUHctV0FJZjVQX1BVZUljd2pUQ1hDUXg5U2hkT3VuN1p2M0JQd0Q0QmhteUlWRzMyanl1d1VocUlXREhkRUdkM3hzVXp2ajA2U19jZnZpekkyaG9QZmQ1S2hsa3pIZk1lWF9iZ0JsRHY3a2xYU282UW0xT3lJeGwxcWlGbXR6b281MzA?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T00:43:58.418906+00:00"
+  },
+  {
+    "id": "item_1797209038_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime Zeikin de Katta Hon revela reparto, equipo y fecha de estreno para abril",
+    "resumen": "La adaptación animada de la comedia de bibliotecarios presentó su primer avance confirmando las voces principales de su elenco.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T00:43:58.418906+00:00"
+  },
+  {
+    "id": "item_1797209038_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Una herramienta te permite reclamar automáticamente los juegos gratis de Steam y Epic Games Store",
+    "resumen": "Descubre una utilidad que automatiza la obtención de juegos gratuitos periódicos en tiendas digitales para no perderte ninguna promoción.",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWlZWOEpSYnhVR2RZZnQ3UUg3dzlqa0RUeC10OHU4SWs1SzRCOEt6RGtjbUozRHZzRmxOdkZYbWd5TTNQU0lOaUpjOVplckVJbHJZczZnSEIwSHB1M29QTEFpQll6el81SG9tUWZPWnZ2QVdJellIMm9LUE9LNXJpbGl4cDVYVkRqaU9aRXZuVlRlN2p3NzgwVGVFREFNaVVCYlFfTnJ1SzFNTmlHSDhKd2NQcDQ3bDNJelBRTFotYmE0ZXpFN1pEZlhRWENPOWdxRHNhOGFYdFpIdXNRMHRsT1pUdzd1UdIB6wFBVV95cUxPRHNHejNkamtib2Y1Wm5hZ0x4czZIUmE3a090NVpBc0VIeUtSVU9nZkR0SkZXdmNmcDl3YUpvOWcxVzRHMHlIdUhJTHpJWlBTWEs4UE4yUW5nRGtMVWRHWWNtQ0dEYTlNRDdnLWhqUlMtNUd2NGp0eVNtUjIta0JwR3hTRXU4bV9yTDdQVFBzYmZmVUFPNEYwaEpGV3dodEgyX09MUlE5Vk1jQzYtUUQxemJ2VmQ3c2p3d3JDb3dhOGUta0VHRFpLUUtEUUNvdVZBcXlrVXI3MzVzQkNVblBabWozaHNCNVE3Y0NF?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-14T00:43:58.418906+00:00"
+  },
+  {
     "id": "item_1797188437_1",
     "apartado": "Anime y mangas",
     "titulo": "Confirmada la temporada 2 de exitoso anime con nuevo tráiler y estreno previsto para 2027",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-11T20:39:42.798974+00:00"
-  },
-  {
-    "id": "item_1797001178_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de Suikoden: The Anime - Episodio 10",
-    "resumen": "Crítica y análisis del episodio 10 de la serie de animación inspirada en la clásica saga de videojuegos Suikoden.",
-    "enlace": "https://www.animenewsnetwork.com/review/suikoden-the-anime/episode-10/.244687",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Comprendiendo la complejidad de Xenoblade Chronicles",
-    "resumen": "Artículo especial que profundiza en las temáticas adultas, la narrativa y la construcción de mundos de la franquicia de Nintendo.",
-    "enlace": "https://www.animenewsnetwork.com/feature/2026-05-03/understanding-xenoblade-chronicles/.237052",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
-  },
-  {
-    "id": "item_1797001178_6",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Los humanos tienen derechos; las máquinas, no",
-    "resumen": "Artículo de análisis en IEEE Spectrum sobre el debate ético y legal respecto a la inteligencia artificial frente a la condición humana.",
-    "enlace": "https://spectrum.ieee.org/human-vs-machine-rights",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-11T14:59:38.161380+00:00"
   }
 ]
