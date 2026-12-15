@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1797366585_7",
+    "apartado": "Anime y mangas",
+    "titulo": "La película final de Love Live! Nijigasaki High School Idol Club estrena tráiler principal",
+    "resumen": "Publican el tráiler oficial revelando detalles del formato de estreno con aperturas y cierres rotativos de 4 partes.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/final-love-live-nijigasaki-high-school-idol-club-anime-film-streams-main-trailer/.244813",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_6",
+    "apartado": "Anime y mangas",
+    "titulo": "Crítica de Firefly Wedding: Episodio 10",
+    "resumen": "Análisis y debate temático sobre la evolución de los personajes en el décimo episodio de Firefly Wedding.",
+    "enlace": "https://www.animenewsnetwork.com/review/firefly-wedding/episode-10/.244757",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_5",
+    "apartado": "Anime y mangas",
+    "titulo": "GKIDS proyectará la película de anime de Chiikawa en Norteamérica el 9 de abril",
+    "resumen": "Lanzan el tráiler subtitulado en inglés de la película 'Chiikawa the Movie: The Secret of the Mermaid Island' con fecha de estreno en cines.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/gkids-to-screen-chiikawa-anime-film-in-n-america-on-april-9/.244815",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Crítica de Ranma ½ (Temporada 3): Episodio 11",
+    "resumen": "Repaso del episodio 11 de la tercera temporada centrado en el desarrollo emocional y los conflictos románticos de los protagonistas.",
+    "enlace": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-11/.244760",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Crítica de Overgeared: Episodio 12",
+    "resumen": "Reseña sobre el episodio 12 de la adaptación al anime de Overgeared y el tono cómico de su trama de fantasía gamer.",
+    "enlace": "https://www.animenewsnetwork.com/review/overgeared/episode-12/.244793",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_2",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Reseña del set LEGO One Piece: Acorazado de la Marina de Garp (75646)",
+    "resumen": "Análisis exhaustivo con imágenes y detalles de construcción del nuevo barco de combate de Monkey D. Garp en LEGO.",
+    "enlace": "https://www.thebrickfan.com/lego-one-piece-garps-marine-battleship-75646-review/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Garceta grande captada en el Centro Espacial Kennedy de la NASA",
+    "resumen": "Fotografía y detalles de una garceta grande sobrevolando el refugio de vida silvestre contiguo a las instalaciones espaciales de Florida.",
+    "enlace": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
+    "id": "item_1797366585_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA programa la cobertura para la reubicación de la cápsula Crew-13 Dragon en la EEI",
+    "resumen": "Cuatro astronautas reubicarán su nave Dragon a otro puerto de acoplamiento el 21 de diciembre para facilitar próximas operaciones espaciales.",
+    "enlace": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T20:29:45.459755+00:00"
+  },
+  {
     "id": "item_1797351704_13",
     "apartado": "Anime y mangas",
     "titulo": "Black Clover Temporada 2 - Reseña del Episodio 181",
@@ -790,93 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-13T15:46:47.773447+00:00"
-  },
-  {
-    "id": "item_1797176807_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Ofertas destacadas de sets LEGO en Amazon - Diciembre 2026",
-    "resumen": "Aprovecha descuentos temporales en una selección de sets de LEGO en Amazon antes de que se agoten las existencias.",
-    "enlace": "https://www.thebrickfan.com/lego-amazon-deals-december-2026/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T15:45:34Z",
-    "fecha": "2026-12-13T15:46:47.773447+00:00"
-  },
-  {
-    "id": "item_1797172513_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Free Game Claimer: la utilidad para añadir juegos gratis de Steam y Epic a tu biblioteca sin esfuerzo",
-    "resumen": "Aplicación gratuita que monitorea y añade automáticamente los títulos sin coste que regalan tiendas como Epic Games y Steam a tu cuenta personal.",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNHZTUFQ4U1A1V0ZBSWpUMS1kX1pncGIzVzEwN3Q5cVhzR1FKQjhrMnM0MFJmZERtbnFOSFNJaVh3TmJlZGFyQVVDQXdZeUVYYXpNVF9fWlFKNUcxcmFfOWFybHNGS29aYWRtZGhtUVlIeUtuNGNGUlRqR0g1YzlubGo2U0MtUjV5YV8tTmlrQ2FjXzFNWVJYMUV2TVVWM0w1ZjRSNzI0UlI?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T14:35:13.903777+00:00"
-  },
-  {
-    "id": "item_1797172513_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Descarga gratis la extensión que reclama automáticamente juegos en Epic Games Store, Steam y GOG",
-    "resumen": "Herramienta gratuita que automatiza la reclamación de juegos de regalo en las principales tiendas de PC. Puedes instalarla directamente desde su repositorio o tienda de extensiones para no perderte ninguna promoción.",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNnVrLUdaZDZEbkE0TGZsMzRiZnRrVHpnc0NKQXZyY3BvMk9LbTBUN055b3pkOW55dXBtcWVhWF9Ua3hQcDNtaFFKb1JkTWFqRmE5VEQ1dm9TLV9rLWZIMENnaU9jSmJkd21uWHBWek4tMklZakNkX0hRZVJxZHNzdlN3SF9pZkp2ZW8yX1lNWm9kQk51eXlTbzVzelg5eTRPempN?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T14:35:13.903777+00:00"
-  },
-  {
-    "id": "item_1797163145_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'A Girl & Her Guard Dog' reanudará su publicación el 13 de enero",
-    "resumen": "Tras permanecer en pausa desde diciembre de 2023, la serie retomará su publicación oficial el próximo 13 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T11:59:05.899445+00:00"
-  },
-  {
-    "id": "item_1797163145_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Las novelas 'Yaebuki Kikan' de Asato Asato tendrán adaptación al manga",
-    "resumen": "La obra de la autora de '86' será adaptada al formato manga ilustrado por Monaga Iwazu, con estreno previsto para el 25 de diciembre.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T11:59:05.899445+00:00"
-  },
-  {
-    "id": "item_1797163145_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Herramienta para canjear automáticamente juegos gratis de Epic Games y Steam",
-    "resumen": "Descubre una herramienta diseñada para reclamar de forma automática las promociones y títulos gratuitos de tiendas como Epic Games o Steam sin perderte ninguna oferta.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPN05tOFNVbE1zM1dWanhzalZ2WDNQSGhUTnFROWhiRkFQTDdneUJDeFJOMXBmelJ1dF9JR0Y2aHpXdHhtQ1g0cmxBM1RCM2J6ODhpZjMzYkJ6ZFlGWm9VQlhZeWRlZHVvV0ZxcUVwMDdmb3h4ZkMxN2EwWWNCbThHbEtmc2tTZUVQbmxZci1OUV9uM01PMTQ1WXFzeGpLbEM1dWJRSm02Uk1YUTZqS0VxenhCQWxZaWdsc3VYRWJoUnpoUV9tc0llVjNKUkR6dkhEOTI1c3J6OGN4anNBYThRU01R0gH2AUFVX3lxTFBiODFPVlR3Qk5XSE81a1Vrdl9xOXJLQjFtNVRrSmJ2SVV5V3NBSklxZUdIWnVjb3YyRkN6MG96TS1SakE3Z0NJNGtWRFRvSjUxbE9ORXdCY2F1LUw2dlVMVU9UTURZZWwxODQ0Q1prd01rNU1qNl9EeHE3X09mZWU5RDJhVV9HUmVKVllmb3pPLVdURmFnN05CV1JfZEk0MHQzSEp2Q1BocWdkLVczWDBxUUJNbmVhTjNFWHBxOTJZMm93ZTFRVi1uN0M0U2hyYmhuci1oV1hyQ3JHRno5SFozZ1FXMGl5OFRFZGZlT1l5ZW9kcHFVZw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T11:59:05.899445+00:00"
-  },
-  {
-    "id": "item_1797153574_6",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Cursos y simuladores de examen de certificación Oracle Java con 75% de descuento",
-    "resumen": "Paquete de formación con más de 13 horas de video y pruebas prácticas para preparar la certificación Java. Adquiere el acceso con fuerte descuento temporal.",
-    "enlace": "https://sharewareonsale.com/s/oracle-java-certification-exam-preparation-courses-tests-training-bundle-92-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T09:18:41Z",
-    "fecha": "2026-12-13T09:19:34.428168+00:00"
-  },
-  {
-    "id": "item_1797153574_5",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Mega paquete de 300 LUTs y Presets para Lightroom con 97% de descuento",
-    "resumen": "Colección completa de perfiles y ajustes de color para fotografía y video en Lightroom CC. Consigue el paquete con un descuento masivo por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/mega-presets-bundle-300-luts-lightroom-presets-97-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T09:18:41Z",
-    "fecha": "2026-12-13T09:19:34.428168+00:00"
   }
 ]
