@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1797371019_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Crunchyroll revela su calendario de estrenos para la temporada de invierno 2027",
+    "resumen": "Conoce los títulos y fechas de estreno programados para la temporada de anime de invierno 2027 en la plataforma Crunchyroll.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T21:43:39.346788+00:00"
+  },
+  {
+    "id": "item_1797371019_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de Magical Girl Raising Project restart: Episodio 11",
+    "resumen": "Revisión del episodio 11, enfocado en el tenso enfrentamiento y las sospechas mutuas entre Pfle y Clantail.",
+    "enlace": "https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episode-11/.244794",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T21:43:39.346788+00:00"
+  },
+  {
+    "id": "item_1797371019_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de Psyren: Episodio 8",
+    "resumen": "Análisis y crítica del octavo episodio de la adaptación al anime de Psyren y el desarrollo de sus misterios.",
+    "enlace": "https://www.animenewsnetwork.com/review/psyren/episode-8/.244796",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T21:43:39.346788+00:00"
+  },
+  {
+    "id": "item_1797371019_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Promoción LEGO en Amazon: Obtén $20 de crédito al comprar $100",
+    "resumen": "Consigue 20 dólares de saldo promocional para Amazon al gastar 100 dólares o más en sets de LEGO participantes durante diciembre.",
+    "enlace": "https://www.thebrickfan.com/lego-amazon-buy-100-get-20-credit-december-2026/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-22T21:43:27Z",
+    "fecha": "2026-12-15T21:43:39.346788+00:00"
+  },
+  {
     "id": "item_1797366585_7",
     "apartado": "Anime y mangas",
     "titulo": "La película final de Love Live! Nijigasaki High School Idol Club estrena tráiler principal",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-13T17:59:01.274639+00:00"
-  },
-  {
-    "id": "item_1797184741_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "¡Revelan las primeras imágenes del telescopio espacial Nancy Grace Roman!",
-    "resumen": "Se publican las primeras capturas y pruebas visuales obtenidas por el esperado telescopio espacial de próxima generación de la NASA.",
-    "enlace": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wMEJ4ME9NSXdwNkdVQ3QyZnhTNy1fcWVUTlJvd3ZMeExjYmtSbmdtd3F5VmtTa3BoMTMtdEk3MEFvMUllLWZCODFHMWFLVF93UjI0ZjMtZ3hVV00tWnA3MlpEeTUxR0YwejZqdGdR?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T17:59:01.274639+00:00"
-  },
-  {
-    "id": "item_1797184741_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Kazajistán se une a los Acuerdos Artemis en un año récord para la NASA",
-    "resumen": "Kazajistán se convierte en el 79.º país en adherirse a los Acuerdos Artemis para colaborar en la exploración espacial pacífica y transparente.",
-    "enlace": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T17:59:01.274639+00:00"
-  },
-  {
-    "id": "item_1797176807_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Ultimate Exorcist Kiyoshi de Shoichi Usui tendrá adaptación al anime",
-    "resumen": "La obra sobre el exorcista más poderoso que teme a los demonios dará el salto a la televisión con su propia serie animada.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T15:46:47.773447+00:00"
-  },
-  {
-    "id": "item_1797176807_1",
-    "apartado": "Anime y mangas",
-    "titulo": "La temporada 2 del anime Red Cat Ramen confirma nuevas incorporaciones a su elenco",
-    "resumen": "Show Hayami y Shiori Izawa darán voz a Ushimitsumaru y Tetra en la nueva temporada que se estrena el 10 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-13T15:46:47.773447+00:00"
   }
 ]
