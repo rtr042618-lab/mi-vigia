@@ -1,5 +1,126 @@
 [
   {
+    "id": "item_1797326547_10",
+    "apartado": "Anime y mangas",
+    "titulo": "Uru Okabe anticipa un videojuego basado en el manga 'Yajin'",
+    "resumen": "El creador anuncia un proyecto interactivo que continuará la trama de la obra original y tiene previsto llegar en 2028.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326547_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Revelado el primer avance del anime 'Necromancer Isekai'",
+    "resumen": "La esperada adaptación de la novela ligera estrena su primer tráiler promocional de cara a su debut en 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326547_8",
+    "apartado": "NASA y Espacio",
+    "titulo": "Los múltiples tonos del lago Magadi desde el espacio",
+    "resumen": "El Observatorio de la Tierra de la NASA analiza las tonalidades rosadas y rojizas del lago hipersalino Magadi en Kenia.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326547_7",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen astronómica del día de la NASA: Filamentos en el Sol en rotación",
+    "resumen": "La NASA comparte una espectacular captura de los filamentos solares suspendidos sobre el campo magnético del Sol.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326547_6",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Cursos gratuitos de Inteligencia Artificial de Google: guía paso a paso",
+    "resumen": "Aprende fundamentos y aplicaciones avanzadas de IA con la formación permanente y sin costo ofrecida por Google.",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUFXUFFFb0VIVnNxVGlpNS03U3Yyb3Q2Qnd2Wkd3LXA5SURoUUwzbkROemVKOVRGMHBrU1NXZ3pOR2ZwQkloeDh1YXhhVUk4MEdlNE05b1lQc1BOdFh3di1VVk9zOVNqMVEzVXpTem1PRUx1WGU1YzhpT0pKbTBia3lZdTcySTVQNWVZUDNUd3FHb19MRDJJTG9zekVGVGd4YmfSAbwBQVVfeXFMTXVGTmh1eGdGaXJXaFBqc3ZadnRfOWpBbHhuT2JTajZDa2RTMmdBQ1liVlIxSllETVRCZmlEZExWWnFaOERoaHNZbmc3SmlGTDlFYVpzRlJ2SV91YjVUcGljY2hYZ2NhbHlkd2dvcDA4RVJ3RWhPZ0RJY2J5YW1oVGU3MUpyeWpvSWlZaHdIclg4TXE1OU1EVkNxUWdTX2N3bEpwM2VYQkFGZEF3Tjd1b3lXRU9fWm95SXBJNC0?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326547_5",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Gestor de contraseñas NordPass: suscripción de 2 años con 49% de descuento",
+    "resumen": "Protege y gestiona tus contraseñas en una bóveda cifrada aprovechando esta oferta flash para nuevos usuarios en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/nordpass-password-manager-1-yr-subscription-49-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-22T09:20:18Z",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326546_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Licencia permanente de Microsoft Office Professional 2021 con 80% de descuento",
+    "resumen": "Obtén todas las aplicaciones esenciales de Office 2021 de por vida a través de SharewareOnSale aprovechando este descuento especial.",
+    "enlace": "https://sharewareonsale.com/s/microsoft-office-professional-2021-for-windows-lifetime-license-89-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-22T09:20:18Z",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326546_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Microsoft Office Professional Plus 2019 para Windows con 89% de descuento",
+    "resumen": "Adquiere la suite clásica con Word, Excel y PowerPoint para un equipo mediante compra única con una rebaja temporal del 89%.",
+    "enlace": "https://sharewareonsale.com/s/microsoft-office-professional-plus-2019-for-windows-93-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-22T09:20:18Z",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326546_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Carnaval de Navidad AOMEI: 21 programas de pago completamente gratis",
+    "resumen": "AOMEI regala licencias completas para 21 herramientas de software; descarga el paquete promocional y sigue las instrucciones del archivo adjunto.",
+    "enlace": "https://www.giveawayoftheday.com/aomei-2026-christmas-new-year-carnival-giveaway/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-22T09:20:18Z",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326546_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Find My Files 2025 gratis para PC por tiempo limitado",
+    "resumen": "Consigue gratis este software de búsqueda ultrarrápida de archivos para Windows accediendo a Giveaway of the Day antes de que expire la promoción.",
+    "enlace": "https://www.giveawayoftheday.com/find-my-files/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-16T09:20:18Z",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
+    "id": "item_1797326546_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Herramienta para reclamar automáticamente juegos gratis en Steam, Epic Games y GOG",
+    "resumen": "Descubre una utilidad diseñada para añadir a tu biblioteca de forma automática todos los juegos gratuitos que regalan las principales tiendas.",
+    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbDJESl9mRFVlYTdJRnBVVUdKeVMtdlJkNTVaRU1hMnI1N3hXMEN2bGhoRGkxRU5UMWdxeUF6Qy1rVUtfYlhBMGlKSzNTWmdnaVpNOXF5bWVrcFlhRjFCdWgta05Hb1ZENEZpcXB3a0NjSTF0d1dHeEE0RV9rdGo4SS13R3pTNVdVSk0ydjEyX1ZFM1VxMURfYjlhbnV4eGJNcjVpdDNFbzc4RDFOX2k5X0xKVmMwOTU5bHdvTGVBVm0zY19UQ0hEeDhibHRzVVF3ZGlkeWdaVkYyaGdh0gHiAUFVX3lxTE5WbDFBNEhPMkdqMUNQZ2VycWZlNFd2REtZLTFlWXdZTXBjV3A1ZGh4Z3QtNTNSZHdBQjhIbGRyTU1jVFg2WXZjTEZxQ2tWeG5TMTJrZTMyanlIaFI1T3dJMjZXU29qRVVvcFZfSnE3Qm9mLXJ4LW1oSmxSd0JrYk9wX3l0N1ZRV2VudU5fdjA4ci0wOVhMR1I0T0Yyb0pGLUxuSzVqQnlWOHpEOGtGTUphRmdsZURwa0JwdFVpaTZfX2JtcUk0dmZFdTV4QWtVTEY1U0RDajdQd3pSalVhYVZWUlE?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T09:22:26.117219+00:00"
+  },
+  {
     "id": "item_1797300733_3",
     "apartado": "Anime y mangas",
     "titulo": "Jujutsu Kaisen revelaría pronto la fecha de estreno de su nueva temporada",
@@ -757,126 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-12T19:59:17.526984+00:00"
-  },
-  {
-    "id": "item_1797105557_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Calendario de juegos gratis de Navidad en Epic Games Store: 18 títulos por 24 horas",
-    "resumen": "Epic Games regala 18 juegos que rotarán cada 24 horas durante la campaña navideña; entra a la tienda diariamente para canjearlos.",
-    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdXZocS00Q3NuVmVTN2thelpzSFYtalQ3T3I2UHpIWlVXMEMyaS1hTzlzbHJtNFVTR2pHc2xUaDdDN2ZvSWxaOGdEZEdxMER3YVFxUkJFQWE1SkxaOTl6WjFDdTdEZ1dtdDlJOW1aV256dlhMZHRzcjJPV19hcmtKSlBQdTZHR2lyOENMbzhzVVhrdWFiVU9DcTd6aWw4ZS1la0NtWkZBdG1WOGFOSUhRYXMzT2F3enBBTHhGOFlxeHVMNDQ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T19:58:12Z",
-    "fecha": "2026-12-12T19:59:17.526984+00:00"
-  },
-  {
-    "id": "item_1797105557_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Juego estilo Death Stranding con vehículos disponible gratis en Steam",
-    "resumen": "Reclama gratis en Steam este título enfocado en entregas y física vehicular antes de que vuelva a su precio regular.",
-    "enlace": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMVAySW1PU291LUVjeUl5TGhUXzExa3ViLTJkMnNXUHJLOUZnYXU0SFFTcktLc2s0cENsMGdlRGoxOUEwRmFjZGFTYkM3cVktcEk2cXVia1UwUXUtdjg0eEl2N2JMcHRsM0plOF95NU9DMmt6ODI5VlJkOEw3Ym53bGdiWTFjRzZ6ZVFwQ09JbEFsdFozLUd6Qmh1eDktbUFtMUVUOUlPNTJxR2VIUm5HaWFpT0J5cUw1MUsxUzNfN0lBLTBqM3Y0bnhR?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T19:58:12Z",
-    "fecha": "2026-12-12T19:59:17.526984+00:00"
-  },
-  {
-    "id": "item_1797096711_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de los capítulos 1 al 8 del manga 'In a World Full of Zombies'",
-    "resumen": "Análisis crítico de los primeros tomos de esta peculiar historia de supervivencia zombi que mezcla drama y situaciones controversiales.",
-    "enlace": "https://www.animenewsnetwork.com/review/in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked/chapters-1-8/.244565",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T17:31:51.689348+00:00"
-  },
-  {
-    "id": "item_1797096711_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "El telescopio Roman de la NASA captura 2 millones de estrellas en una imagen de mil millones de píxeles",
-    "resumen": "Impresionante avance de observación cósmica que demuestra la capacidad panorámica y de alta resolución del próximo telescopio espacial de la NASA.",
-    "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xb1NadUl0TWxFclBmdFlOQ1p0MDBIbHNJbDUtZy1mN1BQa2tTbzJWVVVLWmVLaGNEZVduOXU3UXNPQzBsbEdNWXdoN1ZrZ0xSV2c4RFRkOW9yS0xaYWJ4MTNsdUtGNHpwYWZCV3piSQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T17:31:51.689348+00:00"
-  },
-  {
-    "id": "item_1797096711_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games celebra la Navidad regalando juegos durante 17 días",
-    "resumen": "Epic Games Store inicia su campaña navideña con un juego gratis cada día. Entra a su tienda digital para reclamar el título activo antes de que expire su turno.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQNXpSNEJ0SDNkN1JYVG51aldkR3I4ZndzQmJtVWhzVEtDYXdNVjEyaVBSVllwNlJtNThzeWxWZDZPdjNLSnZuVmo2VHJsczVucE9xTkdWTFVweUtfbXZ2VDlxay1Oc1dnbkRBNXlQOXFYX2VqSEppVE1fQjJBck14MTBWR0dNSXRMRmJwMHg0d1hKNEZoTS1UbjBVRGVEWVhpUHlEZmRGMC1veEIwaWx4TUZYc3JYVVF1SVNHMGdoREJ1aUtNUG03bUhZX0tQeDhobVljRTU5RGE0Q2JucThYMtIB4AFBVV95cUxOY1hoQTB0dkJuMkFpQTc1MThZVVFqMVpfRTdDVVNWSVZwLTR6b0NBdERxandTbDc3anNuczRNVWVYQk1welptTTdDMTRzdUFfMGlsZXZVU3FkR3JxTWVzVVNaOVRuVmdPTE5rQXdleDZrb0NwYXMzOVNQVHFjRlBzSlhXbWNTcGEyM01XcjdWeFZVX0dsaHdkRUFPaE5IcURWS0pKYTFaTk93ZnFuQ3dEaEdYRXZwQ1NBNzBKWjJsWEF0LW9KSVNFZEpjSFkwVHN0S19SdGV5a3FTa2hwNFJmcA?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-13T17:30:50Z",
-    "fecha": "2026-12-12T17:31:51.689348+00:00"
-  },
-  {
-    "id": "item_1797088490_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Los diarios de la boticaria - Reseña del episodio 59 de la temporada 3",
-    "resumen": "Crítica y análisis del episodio 59 que explora los nuevos dilemas e intrigas que enfrenta Maomao en el palacio.",
-    "enlace": "https://www.animenewsnetwork.com/review/the-apothecary-diaries-season-3/episode-59/.244724",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T15:14:49.964410+00:00"
-  },
-  {
-    "id": "item_1797088490_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'Girl Meets Rock!' tendrá adaptación al anime en julio de 2027",
-    "resumen": "A-1 Pictures y Psyde Kick Studio anunciaron la producción animada basada en el manga de Kuwahali y Tetsuo Ideuchi.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T15:14:49.964410+00:00"
-  },
-  {
-    "id": "item_1797088490_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Actualización de LEGO Ideas: Más de 80 proyectos en la ronda de revisión",
-    "resumen": "La última etapa de LEGO Ideas suma más de 80 propuestas de fanáticos que aspiran a convertirse en sets oficiales comerciales.",
-    "enlace": "https://www.thebrickfan.com/lego-ideas-december-12-update-over-80-for-round/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T15:14:49.964410+00:00"
-  },
-  {
-    "id": "item_1797088490_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Mensaje en una botella de Europa Clipper - Participa con la NASA",
-    "resumen": "Inscribe tu nombre gratis para que viaje grabado en la nave Europa Clipper hacia la luna helada de Júpiter a través del sitio web oficial de la NASA.",
-    "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA0VnRWSHZnOVZRNVE1UnpFeDdSeXgtUG1jbzRnbGpXYVFQb2thN1RjZnRlajZ1ZFlwd3VWYVp0aFB4OWx4Y3djM0g5UE9MWEVqQUFNaWswYTkxelJFalo4Q01lMVRIaEI4U3drWWdtczJWMW9ySGUw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T15:14:09Z",
-    "fecha": "2026-12-12T15:14:49.964410+00:00"
-  },
-  {
-    "id": "item_1797084196_1",
-    "apartado": "Anime y mangas",
-    "titulo": "'Black Clover' Temporada 2, Capítulo 11: Horario confirmado de estreno",
-    "resumen": "Detalles y horarios confirmados de emisión para ver el nuevo capítulo de la segunda temporada del popular anime.",
-    "enlace": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQzhYQi1YWkpseE5zR2NXQktPelU5bGloclRIdEsyZGtRMWNHWVJRQWJsQlRsY2tQYWNKRkt0RTJpNmpYTEs5RE9TUl9OVFVjNkl2eW9TM0lqbjVRdGJ5ekNEdERVV1RneXpkVlo2TXJIMUJTbXgtdTZzazBtV0hYbGtLUXlDbFczWmw2Q3pfRVRiSkl6LWRIWl9mMm5YR2RQMk4yNFp0RWFxUHh2MVpGYTNfUnkydUFfUVRDSEhkRTdZZlItdDQweDROTnJVcWZhRUh0ZXJ30gHqAUFVX3lxTE9qOVpxOE5EQy1SOWk3NURmRGxHeHZOa3ktRGduOEtfeGRRYnMwbjJmQlMxbnltTloydnpMRHBtRVBQTVNHMlFqZEwwVE9JWXVFdjRNMkxEUldOaEpsUmRYTXZHNWx3ZXZ3aHJseVNFQjlsWnhvbDFGNFBVRkk4MWg5NFU1c2VOTU1VMEJyLTJPNHpSc3cyRDdhd3QteU05SGZHLVBNMW5neWRRa3JmUjI5QXRxVlBCQVR1eEIzZmFZVGdGUEFWX2VtVFktVXl5R0pVRnp5M25tNV9YQXRNQ09zNnprUkJ4N3daUQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T14:03:16.757148+00:00"
-  },
-  {
-    "id": "item_1797084196_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de la serie de anime 'Fool Night'",
-    "resumen": "Un análisis detallado sobre el anime Fool Night, destacando la excelente construcción de su oscuro y fascinante universo distópico.",
-    "enlace": "https://www.animenewsnetwork.com/review/fool-night/anime-series/.244709",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T14:03:16.757148+00:00"
   }
 ]
