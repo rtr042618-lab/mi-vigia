@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797293999_2",
+    "apartado": "Anime y mangas",
+    "titulo": "K Manga incorpora a su catálogo el manga 'Downtime in the Dragon's Belly'",
+    "resumen": "La plataforma oficial K Manga suma una nueva serie a su biblioteca digital para que los lectores la disfruten en línea.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T00:19:59.369457+00:00"
+  },
+  {
+    "id": "item_1797293999_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Jujutsu Kaisen logra el puesto #3 en la lista de novelas gráficas de Bookscan en EE. UU.",
+    "resumen": "El popular manga destaca entre los títulos más vendidos de noviembre en territorio estadounidense junto a obras como One Piece y Kagurabachi.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T00:19:59.369457+00:00"
+  },
+  {
+    "id": "item_1797293999_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA abre la acreditación para medios del lanzamiento de la misión Starliner de Boeing",
+    "resumen": "La NASA habilita las solicitudes de prensa para cubrir el próximo vuelo de prueba de la nave CST-100 Starliner a la Estación Espacial Internacional.",
+    "enlace": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-15T00:19:59.369457+00:00"
+  },
+  {
     "id": "item_1797289668_3",
     "apartado": "Anime y mangas",
     "titulo": "Tokyopop licencia nuevos mangas educativos sobre historia, naturaleza y matemáticas",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-12T10:30:40.523654+00:00"
-  },
-  {
-    "id": "item_1797066438_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Yaiba: Samurai Legend Temporada 2 Revela Video Promocional y Tema de Cierre",
-    "resumen": "Se presenta el video promocional principal del anime y se confirma que HoneyWorks y Pekora Usada interpretarán el tema de cierre para su estreno en enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T09:07:18.095887+00:00"
-  },
-  {
-    "id": "item_1797066438_6",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto Astronómica del Día de la NASA: La Prole de Faetón",
-    "resumen": "La NASA comparte su imagen diaria del cosmos mostrando los rastros de meteoros asociados con el asteroide Faetón en el cielo nocturno.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-12T09:07:18.095887+00:00"
-  },
-  {
-    "id": "item_1797066438_5",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete de Cursos de Lectura Rápida y Memoria con 47% de Descuento",
-    "resumen": "Colección de 6 cursos para dominar técnicas de lectura veloz y retención de memoria basados en el método SuperLearner™.",
-    "enlace": "https://sharewareonsale.com/s/the-speed-reading-mastery-bundle-98-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T09:07:01Z",
-    "fecha": "2026-12-12T09:07:18.095887+00:00"
   }
 ]
