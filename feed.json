@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797455516_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Chama estrena un nuevo manga basado en las novelas ligeras de Shinkoshoto",
+    "resumen": "Se lanzó oficialmente la adaptación a manga de la historia del sabio más fuerte expulsado en plataformas editoriales niponas.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T21:11:56.279513+00:00"
+  },
+  {
+    "id": "item_1797455516_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Prepa en línea SEP 2026: Fechas clave y requisitos de la nueva convocatoria",
+    "resumen": "Conoce los plazos y documentos necesarios para registrarte en el bachillerato gratuito a distancia de la SEP.",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2lmbmtoQXgtd0JJVkNWU1FhcnMxMGlacWxsc2VPczRNQ1g2d0dkSmJjZmFuUlRScmY0MmFLTEhMcUk3UUJoMlhZNkx3NXNiWkZMSkxlZThxNmRyZlo4cHhBcEVIRUhVOFBKTXFxelpXeWpkZG85TC10SThid0NQQXFiTTRHa1lZV0pKV193VkptaVA5OVFxUTAyWk5STjJiRXhJc2Z3SW5nTXNobVZ2T18zTGcxUQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T21:11:56.279513+00:00"
+  },
+  {
+    "id": "item_1797455516_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala varios juegos por Navidad: uno desaparece mañana",
+    "resumen": "Reclama los juegos gratuitos directamente en la Epic Games Store desde tu cuenta antes de que expire la rotación diaria.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeW91WGU2aVlZbGVGc3ZDWmgtX0RrS1QwVllPTXdOZjRjcTlXSFFyU1JNVzNRalh6N2JZeDdxWWQ2RFhkZTdzUS10cWZKdkV1Tng5V1RDX1RjWFRwMVZnNE55WXFXTFVITnA3TElwMmdnaUtNM3FRTkpIYkxJVVVfYWNkMG9xWm0xanNNMGZyeF9USHVJSGF5UFozeWctc25GZnJNRHphTTY?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-17T21:10:59Z",
+    "fecha": "2026-12-16T21:11:56.279513+00:00"
+  },
+  {
     "id": "item_1797453050_2",
     "apartado": "Anime y mangas",
     "titulo": "K Manga incorpora la serie 'Aging Villainess Seeks Precious Grandchild'",
@@ -844,39 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326547_6",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Cursos gratuitos de Inteligencia Artificial de Google: guía paso a paso",
-    "resumen": "Aprende fundamentos y aplicaciones avanzadas de IA con la formación permanente y sin costo ofrecida por Google.",
-    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbUFXUFFFb0VIVnNxVGlpNS03U3Yyb3Q2Qnd2Wkd3LXA5SURoUUwzbkROemVKOVRGMHBrU1NXZ3pOR2ZwQkloeDh1YXhhVUk4MEdlNE05b1lQc1BOdFh3di1VVk9zOVNqMVEzVXpTem1PRUx1WGU1YzhpT0pKbTBia3lZdTcySTVQNWVZUDNUd3FHb19MRDJJTG9zekVGVGd4YmfSAbwBQVVfeXFMTXVGTmh1eGdGaXJXaFBqc3ZadnRfOWpBbHhuT2JTajZDa2RTMmdBQ1liVlIxSllETVRCZmlEZExWWnFaOERoaHNZbmc3SmlGTDlFYVpzRlJ2SV91YjVUcGljY2hYZ2NhbHlkd2dvcDA4RVJ3RWhPZ0RJY2J5YW1oVGU3MUpyeWpvSWlZaHdIclg4TXE1OU1EVkNxUWdTX2N3bEpwM2VYQkFGZEF3Tjd1b3lXRU9fWm95SXBJNC0?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326547_5",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Gestor de contraseñas NordPass: suscripción de 2 años con 49% de descuento",
-    "resumen": "Protege y gestiona tus contraseñas en una bóveda cifrada aprovechando esta oferta flash para nuevos usuarios en SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/nordpass-password-manager-1-yr-subscription-49-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T09:20:18Z",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326546_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Licencia permanente de Microsoft Office Professional 2021 con 80% de descuento",
-    "resumen": "Obtén todas las aplicaciones esenciales de Office 2021 de por vida a través de SharewareOnSale aprovechando este descuento especial.",
-    "enlace": "https://sharewareonsale.com/s/microsoft-office-professional-2021-for-windows-lifetime-license-89-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T09:20:18Z",
     "fecha": "2026-12-15T09:22:26.117219+00:00"
   }
 ]
