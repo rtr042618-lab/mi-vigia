@@ -1,5 +1,104 @@
 [
   {
+    "id": "item_1797437848_8",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña: 'Nia Liston: The Merciless Maiden' - Episodio 11",
+    "resumen": "Análisis del penúltimo capítulo de la temporada, destacando los preparativos para el torneo y los momentos clave de la trama.",
+    "enlace": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-11/.244846",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Entrevista: 'Tank Chair', acción pop-punk con un gran corazón",
+    "resumen": "Charla con el autor Manabu Yashiro y el equipo de dirección sobre el concepto visual y emocional detrás del manga postapocalíptico.",
+    "enlace": "https://www.animenewsnetwork.com/interview/2026-12-16/tank-chair-is-pop-punk-action-with-a-heart-of-gold/.244220",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_6",
+    "apartado": "Anime y mangas",
+    "titulo": "'Midori no Makibao' anuncia un nuevo proyecto de anime para primavera de 2027",
+    "resumen": "Para conmemorar el 30 aniversario del anime clásico, la franquicia estrenará una nueva producción animada en la primavera de 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_5",
+    "apartado": "Anime y mangas",
+    "titulo": "La novela ligera 'Ochikobore Eishi Minarai no Shōnen' tendrá adaptación al anime",
+    "resumen": "Se anunció oficialmente que la popular novela de acción y fantasía escrita por Masai contará con una versión animada para televisión.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_4",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Último día para conseguir el set LEGO Farol Navideño de Jengibre (40904)",
+    "resumen": "Regalo promocional exclusivo de LEGO por compras que cumplan el importe mínimo. Reclámalo antes de que finalice la promoción en la tienda oficial de LEGO.",
+    "enlace": "https://www.thebrickfan.com/last-day-for-lego-creator-festive-gingerbread-lantern-40904-gwp/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-17T16:15:54Z",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "El telescopio Hubble de la NASA capta una estrella en explosión",
+    "resumen": "El telescopio espacial capturó una impresionante supernova que ayuda a medir la constante de Hubble y la expansión del universo.",
+    "enlace": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "De contratista a funcionario: La NASA da la bienvenida a Micah Jones",
+    "resumen": "Conoce la historia del especialista encargado de la tubería e integración de componentes para cohetes en el Centro Espacial Stennis.",
+    "enlace": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Windows Speed Tuner gratis por tiempo limitado (100% de descuento)",
+    "resumen": "Herramienta para optimizar el rendimiento de Windows reduciendo servicios y liberando RAM. Obtén tu licencia gratuita directamente en la web de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/free-windows-speed-tuner-100-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T16:15:54Z",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
+    "id": "item_1797437848_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Filtrada la lista de juegos gratis de Navidad 2026 en Epic Games Store",
+    "resumen": "Se filtraron los títulos que regalará Epic Games Store durante la temporada navideña. Revisa los detalles de la lista a través de la noticia.",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2ctSDdPaVItTk1UR0MyRTl4aXJxX1JIdWFjbVJpWlkzSjdjM2NQUTdTcldfd085X2pFek8tNldwVTZrVnVPeGZzTTUtRGxsU2MzeHRZcHJ2VmVnVHJELVpycEkxSzJtaGpVNGF0eTBTXy1aT0FwNFNfRTVHd2FtX1ZJNHg2cWYzZjZBdHBWWlNOMmltMDFyT3M4RjA3UzFHQWpsTFI5N0t0NUhjWVExbzRSS2tORk04NDZBQnNTMzljbGQtZHJyeA?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T16:17:28.183602+00:00"
+  },
+  {
     "id": "item_1797423279_1",
     "apartado": "Anime y mangas",
     "titulo": "La temporada 2 de 'Marriage Toxin' estrena tráiler, confirma reparto y fija su estreno para enero",
@@ -779,104 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-14T23:07:48.701287+00:00"
-  },
-  {
-    "id": "item_1797289668_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El avance de la serie de imagen real 'My Noisy Roommate' revela su tema musical",
-    "resumen": "El primer adelanto en video de la adaptación confirma que el grupo ICEx interpretará el tema oficial titulado 'Night Hero'.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/live-action-my-noisy-roommate-series-teaser-reveals-theme-song/.244758",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T23:07:48.701287+00:00"
-  },
-  {
-    "id": "item_1797289668_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Reseña de LEGO Harry Potter: Collection - Una opción para fans del mundo mágico",
-    "resumen": "Análisis del recopilatorio de LEGO Harry Potter que reúne las aventuras de la saga remasterizadas para consolas modernas.",
-    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNLTdTc3pDVDMwQWxvRWplRGotMGVRWmNhTWlBdWNQZkFZQkdyLVNwd0RTRmV4Y3hrd3Bwb290a2FTSGhsVmhtd09hV05NSy1PN1F5UFJROU5mVU5DNm9BTGZvd1VMVzJSdmdYSURKRUFuZm9tbk05V2lFOEpid09yYUUyejZFVEtES3lidnNHMTE3TS1vUFdVNmEzcmR5UTNoSW9Md1RkXzFDeVZvbHoxdnpZQmR2RzlhTmRYTU8yQzdsYXhMWFU2OWlSX1NPQzVR0gHrAUFVX3lxTE0tclhENGk0bnVsTjVQa2xVNGVta28tZm9aQjJ1QjNvOXdxZ1l6bklfY2pCUTNqb0xZaG9mZkd2dUQxREZjWmFSVGZNYW5VejR6Wk52dXZlaE1JcU9TTTNtNmFHdXF0bGpYdW53dk5aWDJlZmJqRU52SEsybklnRXJjQ0IzZHN3LWZnWjZLSXZ1M3RMcTJOSDBzUnQ1NlVTbEhES2plNUNSQ3kwNVl1MTNyakpZVWxTbHRnSVdrUEMtb3RiSl92aDNmSTVRNHliSWliazR4NjdwT25FM0ZCZFJiTmlqSUFpT0pLYms?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T23:07:48.701287+00:00"
-  },
-  {
-    "id": "item_1797289668_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Marte: Actualización de reservas de la NASA",
-    "resumen": "Participa gratis en la iniciativa oficial de la NASA para incluir tu nombre en un microchip y conseguir tu pase de abordaje hacia Marte.",
-    "enlace": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tVTl6NGxVeng0SkZkb0ktZ0szN3I1TnNQcms5d3hPWkRyTlZjOTZHQmV1M0hWMHMyRm5rSC13U1JLRU1lczN2VFZYTC1jalRrWllwVC0xeWUyVDBHNmZmcDJFOA?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T23:07:04Z",
-    "fecha": "2026-12-14T23:07:48.701287+00:00"
-  },
-  {
-    "id": "item_1797285190_5",
-    "apartado": "Anime y mangas",
-    "titulo": "Jujutsu Kaisen anuncia su sexta obra de teatro para abril de 2027",
-    "resumen": "La exitosa franquicia adaptará la secuela del arco del Incidente de Shibuya en representaciones teatrales en Osaka y Tokio.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T21:53:10.688637+00:00"
-  },
-  {
-    "id": "item_1797285190_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Kono Manga ga Sugoi! 2027 revela la lista completa de los mejores mangas",
-    "resumen": "Se publica la prestigiosa guía anual japonesa que destaca las obras y mangas más recomendados del momento.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T21:53:10.688637+00:00"
-  },
-  {
-    "id": "item_1797285190_3",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "IEEE TryEngineering celebra 20 años inspirando a las nuevas generaciones de ingenieros",
-    "resumen": "Repaso al impacto de la plataforma educativa de IEEE que fomenta vocaciones técnicas y científicas en jóvenes estudiantes.",
-    "enlace": "https://spectrum.ieee.org/tryengineering-at-20",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T21:53:10.688637+00:00"
-  },
-  {
-    "id": "item_1797285190_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Titán a bordo de la misión Dragonfly de la NASA",
-    "resumen": "Campaña oficial gratuita de la NASA para incluir tu nombre en la sonda que viajará a la luna Titán. Regístrate en su web oficial.",
-    "enlace": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1N4WXJwRG1WNnR2LVdTRUdKb1lKbzM3aEpZWEtSRkVBa3Q0MXRzLTRLd3hDaUo3SU5lUjBlcEVGbnhpV3E1dlFaWlpKdGNPaENZcEcySTdEcGNjSXV5MS02Z2g1c3l6QmJLSWxDRmRGTV84V3BzVHdEOWxaVW10NmhYRmdNazdGNFl1bjV6MUpfXzg?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T21:52:04Z",
-    "fecha": "2026-12-14T21:53:10.688637+00:00"
-  },
-  {
-    "id": "item_1797285190_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Ciclones gemelos giran en direcciones opuestas sobre el Océano Índico",
-    "resumen": "Impresionante captura del satélite NOAA-20 que muestra dos ciclones tropicales girando en sentido inverso a cada lado del ecuador.",
-    "enlace": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T21:53:10.688637+00:00"
-  },
-  {
-    "id": "item_1797285190_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Cómo reclamar y conseguir juegos gratis en Steam y Epic Games Store",
-    "resumen": "Guía práctica con métodos y consejos para conseguir títulos gratuitos y promociones permanentes o periódicas desde tu PC.",
-    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR1Z5ejVuVF9kTnJiUDZoRi1ZTzFTREpZZWs5LXRiNk1kNDFOdFBZVmMwZ2YyMlRGZDEya3JMcDJJQlZlLS1KZjFNUURiNUJGX3dQNGdtbjltMWlqOVB0S2pJU2tNVEU3NVkwRmRMRWdBck81MHpqVFNLb3JuTkpZT1NXenQzSjZSUTJ4SVRLYktfdXpHdEJNcXQzY0F0ejNpVUd6SmtOd1hjekYzSGxiS01BY9IBzgFBVV95cUxNOG5zQmxpZlhuUklsTGx2M2NlRVd6YmcxR3dSbHhPdWFxUWgwTlhfeGFPVlpOQkZET0lWcU9rdnRIV2RETGt2dGZMN1JOMlRDR0Fzb0lZVy02NGNGRkMzZTZRb2tTbUw2V1NaakpLUHM1S2piNUlOSm83V0ZDb3JmTG1vY1NhbWYxa0V1VDNYVG5MTlZITWxoN1Atc3RoYlFob0owQWh5MDZKYV90bzZJaXdpenVVNDdUOHQ5Y1pDWWl6RkRKV3VlbFR3Yk9Ydw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T21:53:10.688637+00:00"
   }
 ]
