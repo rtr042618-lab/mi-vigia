@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1797443240_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Primer tráiler de The Greatest Magicmaster's Retirement Plan revela elenco y estreno en abril de 2027",
+    "resumen": "Se revela un nuevo avance de la adaptación al anime y la integración de Yūki Kuwahara como Alice Tilake.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T17:47:20.437978+00:00"
+  },
+  {
+    "id": "item_1797443240_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de Even the Student Council Has Its Holes! - Episodio 10",
+    "resumen": "Crítica y resumen del décimo episodio de la serie centrada en el consejo estudiantil.",
+    "enlace": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-10/.244867",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T17:47:20.437978+00:00"
+  },
+  {
+    "id": "item_1797443240_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de DanMachi: novela ligera volumen 20",
+    "resumen": "Análisis crítico y detalles temáticos del vigésimo volumen de la novela ligera '¿Qué tiene de malo intentar ligar en una mazmorra?'.",
+    "enlace": "https://www.animenewsnetwork.com/review/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon/volume-20/.243525",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T17:47:20.437978+00:00"
+  },
+  {
+    "id": "item_1797443240_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "La vista lejana de los océanos terrestres impulsa la búsqueda de mundos habitables",
+    "resumen": "Científicos prueban técnicas para detectar océanos en exoplanetas usando reflejos de luz captados por OSIRIS-APEX.",
+    "enlace": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T17:47:20.437978+00:00"
+  },
+  {
+    "id": "item_1797443240_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "OSIRIS-APEX fotografía la Tierra a la distancia",
+    "resumen": "La nave espacial OSIRIS-APEX capturó imágenes de la Tierra durante su trayectoria. Es una noticia de divulgación científica sin promociones activas.",
+    "enlace": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T17:47:20.437978+00:00"
+  },
+  {
     "id": "item_1797437848_8",
     "apartado": "Anime y mangas",
     "titulo": "Reseña: 'Nia Liston: The Merciless Maiden' - Episodio 11",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-15T02:12:13.407713+00:00"
-  },
-  {
-    "id": "item_1797300733_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El trío de Demon Slayer llega en figuras coleccionables con uniformes de McDonald's",
-    "resumen": "McDonald's presenta una colaboración especial con figuras temáticas de Tanjiro, Nezuko y Zenitsu luciendo atuendos de la cadena.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-14/demon-slayer-trio-serve-your-orders-as-figures-in-mcdonald-uniforms/.244776",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T02:12:13.407713+00:00"
-  },
-  {
-    "id": "item_1797293999_2",
-    "apartado": "Anime y mangas",
-    "titulo": "K Manga incorpora a su catálogo el manga 'Downtime in the Dragon's Belly'",
-    "resumen": "La plataforma oficial K Manga suma una nueva serie a su biblioteca digital para que los lectores la disfruten en línea.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/k-manga-adds-downtime-in-the-dragon-belly-manga/.244783",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T00:19:59.369457+00:00"
-  },
-  {
-    "id": "item_1797293999_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Jujutsu Kaisen logra el puesto #3 en la lista de novelas gráficas de Bookscan en EE. UU.",
-    "resumen": "El popular manga destaca entre los títulos más vendidos de noviembre en territorio estadounidense junto a obras como One Piece y Kagurabachi.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-ranks-no.3-on-bookscan-november-adult-graphic-novel-list-in-u.s/.244775",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T00:19:59.369457+00:00"
-  },
-  {
-    "id": "item_1797293999_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA abre la acreditación para medios del lanzamiento de la misión Starliner de Boeing",
-    "resumen": "La NASA habilita las solicitudes de prensa para cubrir el próximo vuelo de prueba de la nave CST-100 Starliner a la Estación Espacial Internacional.",
-    "enlace": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T00:19:59.369457+00:00"
-  },
-  {
-    "id": "item_1797289668_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Tokyopop licencia nuevos mangas educativos sobre historia, naturaleza y matemáticas",
-    "resumen": "El sello Manga Quest incorpora títulos formativos dirigidos a jóvenes que abordan desde la Segunda Guerra Mundial hasta lecciones de matemáticas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/tokyopop-manga-quest-imprint-educational-licenses-dangerous-beasts-the-great-depression-and-wwii-1-/.244784",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T23:07:48.701287+00:00"
   }
 ]
