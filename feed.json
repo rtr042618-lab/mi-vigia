@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797423279_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 2 de 'Marriage Toxin' estrena tráiler, confirma reparto y fija su estreno para enero",
+    "resumen": "Bones Film presenta el nuevo avance promocional y siete miembros del elenco para la esperada continuación del anime. Sigue el enlace para ver el tráiler y conocer todos los detalles.",
+    "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNajI2Z2tmYmZtTHdJbGFBX0FXcWd1LTVqNW9LNEpFVnBEVkJ1UHBUM0h6ZGxjUWZHRTY3OGlsUUFpYU9ubFdIclZZU1dqbUwtZnVHNnZuSUxaeFgtMUowdTA0NmNpWHM5WkQ1Mkh0Nlg1NldFT2tYU09VaS00T19JcW9hVDFONGdrSWFaZ3JpT3JCYmxmY1ctSGlrVmdhbzZGNkRRMnBPbEhMbHppckNmVWJrbDhMZ3E4U2hPMlAyOWM4TEsxaGtnaENUbWkyR0JF?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T12:14:39.041535+00:00"
+  },
+  {
+    "id": "item_1797423279_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Guía 2026: Cursos gratuitos de Inteligencia Artificial de DeepLearning.AI y Hugging Face",
+    "resumen": "Descubre una recopilación actualizada de cursos de IA para aprender sobre modelos de lenguaje y machine learning. Accede desde el enlace para explorar el catálogo y registrarte sin costo.",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3ZrQmwtNWF2VnhRYUcxNDZ2dG9tS3VwN2J1MzhPelFYckhrd1VGSkhaUHdjdHEzeVFmVWNsNHdpX0NweU5TOERIanZsOFdTLXhJajFNVF9fSjBsS01mLWJkX3ZvYXplcVdHd0UxWWFLOWhQLVprakF1NjJ4b2JuQ3djWHRldmlmSHpHdngxcGxDb1FxN3l5TFF3?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T12:14:39.041535+00:00"
+  },
+  {
     "id": "item_1797415525_2",
     "apartado": "Anime y mangas",
     "titulo": "El nuevo anime 'Code Geass: Star Chaser Aspal' revela tráiler, elenco y fechas de estreno",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-14T21:53:10.688637+00:00"
-  },
-  {
-    "id": "item_1797275830_11",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de la novela 'Bride of the Barrier Master' (Volúmenes 1 al 4)",
-    "resumen": "Análisis exhaustivo de la serie de fantasía y romance de Kureha. Disponible en formato digital e impreso en plataformas de libros habituales.",
-    "enlace": "https://www.animenewsnetwork.com/review/bride-of-the-barrier-master/volumes-1-4/.244604",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T19:17:10.913609+00:00"
-  },
-  {
-    "id": "item_1797275830_10",
-    "apartado": "Anime y mangas",
-    "titulo": "El 72,7% de los surcoreanos lee webtoons al menos una vez por semana",
-    "resumen": "Un estudio de KOCCA evidencia la fuerte presencia del cómic digital y el crecimiento del formato físico en Corea del Sur. Informe de acceso libre en el portal de la agencia.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-14T19:17:10.913609+00:00"
   }
 ]
