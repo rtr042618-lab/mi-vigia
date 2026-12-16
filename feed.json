@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797463673_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El autor de The Rising of the Shield Hero estrena un nuevo manga",
+    "resumen": "Yusagi Aneko presenta su nueva obra Gacha kara Hajimeru Gendai Dungeon junto a los artistas Ena Shirakaba y Butakara.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T23:27:53.030075+00:00"
+  },
+  {
+    "id": "item_1797463673_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Taiyo Matsumoto estrena el nuevo manga Mukashi no Hanashi",
+    "resumen": "El reconocido autor de Ping Pong estrena su nueva serie titulada Mukashi no Hanashi Series: Ai no Eigatachi.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T23:27:53.030075+00:00"
+  },
+  {
+    "id": "item_1797463673_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam adelanta la Navidad con 12 juegos gratis para PC",
+    "resumen": "Reclama una selección de 12 títulos para PC sin costo en Steam agregándolos directamente a tu biblioteca por tiempo limitado.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNm5qT2p0a3c0Qlh5ZHhWUW1uWmNCaXd0clpQUk1SbFhHQ3dSVlVVSWNfZWxuSERhcEI3c0RQd1pxOHRrNGVLamhqNlp0Y0NvRzFrOFN1MGJpWHh6TzRYWmF5VGstQnBGVmhSX0JoZVJXTHV1b3pRWVo3NGsyX2tKRlAzTmF6Z0dWVWlDbVo1VnZLR3d3SHZqMTg2VHZ3VU16X0E0TUx3WW81dHdpVlRNbU0yWGRBNnNSSXd0c1BhYlJZeTFoSlpWaElzNDdhVkxjRWJmem5JZ2tKOHF6TEVKd0Nn?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T23:27:40Z",
+    "fecha": "2026-12-16T23:27:53.030075+00:00"
+  },
+  {
     "id": "item_1797457651_0",
     "apartado": "NASA y Espacio",
     "titulo": "El telescopio espacial Roman de la NASA revelará sus primeras imágenes: ¡reclama tu píxel gratis!",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2026-12-18T16:16:13Z",
     "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797326547_10",
-    "apartado": "Anime y mangas",
-    "titulo": "Uru Okabe anticipa un videojuego basado en el manga 'Yajin'",
-    "resumen": "El creador anuncia un proyecto interactivo que continuará la trama de la obra original y tiene previsto llegar en 2028.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-14/uru-okabe-teases-yajin-game-based-on-manga/.244748",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326547_9",
-    "apartado": "Anime y mangas",
-    "titulo": "Revelado el primer avance del anime 'Necromancer Isekai'",
-    "resumen": "La esperada adaptación de la novela ligera estrena su primer tráiler promocional de cara a su debut en 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326547_8",
-    "apartado": "NASA y Espacio",
-    "titulo": "Los múltiples tonos del lago Magadi desde el espacio",
-    "resumen": "El Observatorio de la Tierra de la NASA analiza las tonalidades rosadas y rojizas del lago hipersalino Magadi en Kenia.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
   }
 ]
