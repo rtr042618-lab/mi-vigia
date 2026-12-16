@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797457651_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "El telescopio espacial Roman de la NASA revelará sus primeras imágenes: ¡reclama tu píxel gratis!",
+    "resumen": "La NASA presenta las primeras vistas panorámicas del universo captadas por el telescopio Roman y te permite participar gratis reclamando tu propio píxel del espacio a través de su web.",
+    "enlace": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T21:47:25Z",
+    "fecha": "2026-12-16T21:47:31.148576+00:00"
+  },
+  {
     "id": "item_1797455516_2",
     "apartado": "Anime y mangas",
     "titulo": "Chama estrena un nuevo manga basado en las novelas ligeras de Shinkoshoto",
@@ -863,17 +874,6 @@
     "titulo": "Los múltiples tonos del lago Magadi desde el espacio",
     "resumen": "El Observatorio de la Tierra de la NASA analiza las tonalidades rosadas y rojizas del lago hipersalino Magadi en Kenia.",
     "enlace": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326547_7",
-    "apartado": "NASA y Espacio",
-    "titulo": "Imagen astronómica del día de la NASA: Filamentos en el Sol en rotación",
-    "resumen": "La NASA comparte una espectacular captura de los filamentos solares suspendidos sobre el campo magnético del Sol.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
     "urgente": false,
     "cupon": "",
     "expira": "",
