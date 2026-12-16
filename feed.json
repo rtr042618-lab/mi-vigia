@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797395735_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Estos son los estrenos que llegan a Crunchyroll",
+    "resumen": "Repaso de las nuevas series y temporadas de anime que se incorporan a la plataforma de streaming Crunchyroll.",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjJZeF9LMzE3bm4zLWthRkxzYjNvRkZPSjluQnEzVFlfdXRsNTZGY1g0WDQ3RzMydk5xWDNoank5MUkwcnZIbFUzLVl4NG50bmo3WXhXVUN1TDhvMWxWLWE0UWt1aEozUThsSTdPRW92aVJodkZhalJxRDgxamtmLWd6SVphcGdhSVQ5Vmk5WF90eV8zV1BvRFV6eWtTQUxTNEd6OWRYYXBYal9r?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T04:35:35.056369+00:00"
+  },
+  {
+    "id": "item_1797395735_0",
+    "apartado": "Anime y mangas",
+    "titulo": "La cantante Ado revela que está «casada» (más o menos)",
+    "resumen": "La popular cantante japonesa Ado bromeó sobre su curioso matrimonio simbólico dentro de la aplicación Flipnote Studio de Nintendo DSi.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-15/ado-reveals-she-married/.244809",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T04:35:35.056369+00:00"
+  },
+  {
     "id": "item_1797393071_3",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'Make a Girl' llega a su fin y su volumen final será exclusivamente digital",
@@ -852,28 +874,6 @@
     "titulo": "Paquete de Ciencia de Datos y Machine Learning con 89% de descuento",
     "resumen": "Domina la inteligencia artificial y el análisis de datos mediante 55 horas de cursos en Keras, Python y NumPy. Adquiere el paquete rebajado en SharewareOnSale.",
     "enlace": "https://sharewareonsale.com/s/the-a-to-z-data-science-machine-learning-bundle-97-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T09:07:35Z",
-    "fecha": "2026-12-14T09:09:34.122528+00:00"
-  },
-  {
-    "id": "item_1797239374_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete completo de cursos de programación con 87% de descuento",
-    "resumen": "Aprende a programar con más de 270 horas de formación en JavaScript, Python y más lenguajes clave. Accede a la oferta formativa por tiempo limitado en SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/the-premium-learn-to-code-2021-certification-bundle-98-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T09:07:35Z",
-    "fecha": "2026-12-14T09:09:34.122528+00:00"
-  },
-  {
-    "id": "item_1797239374_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Password Boss Premium para 3 dispositivos con 55% de descuento",
-    "resumen": "Guarda y autocompleta nombres de usuario y contraseñas de forma segura en hasta 3 dispositivos. Consigue el plan vitalicio con descuento en SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/password-boss-premium-lifetime-subscription-3-devices-86-discount",
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-21T09:07:35Z",
