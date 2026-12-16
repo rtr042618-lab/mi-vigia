@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797411878_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "360 Total Security 12.0 Premium gratis por tiempo limitado",
+    "resumen": "Suite completa de seguridad y optimización para Windows con antivirus y protección contra ransomware. Puedes conseguirlo gratis descargándolo desde la web de Giveaway of the Day durante la promoción.",
+    "enlace": "https://www.giveawayoftheday.com/360-total-security/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-17T09:02:26Z",
+    "fecha": "2026-12-16T09:04:38.467742+00:00"
+  },
+  {
     "id": "item_1797408454_4",
     "apartado": "Cursos y Software Gratis",
     "titulo": "X-Mirage Airplay para Mac: Licencia de por vida (37% de descuento)",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-14T19:17:10.913609+00:00"
-  },
-  {
-    "id": "item_1797275830_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "Desafío Data to Discovery de la NASA: ciencia ciudadana abierta",
-    "resumen": "Convocatoria participativa de la NASA para analizar datos y proponer soluciones sobre salud y alimentación en misiones a Marte y la Luna. Regístrate y participa desde el portal oficial de la NASA.",
-    "enlace": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-14T19:15:56Z",
     "fecha": "2026-12-14T19:17:10.913609+00:00"
   }
 ]
