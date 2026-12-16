@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797453050_2",
+    "apartado": "Anime y mangas",
+    "titulo": "K Manga incorpora la serie 'Aging Villainess Seeks Precious Grandchild'",
+    "resumen": "La plataforma digital K Manga suma a su catálogo la obra de Reach Asō para su lectura en línea.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T20:30:50.963215+00:00"
+  },
+  {
+    "id": "item_1797453050_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Koei Tecmo anuncia el videojuego Romance of the Three Kingdoms 15",
+    "resumen": "Se revela la nueva entrega de la aclamada saga de estrategia para conmemorar su 40 aniversario.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T20:30:50.963215+00:00"
+  },
+  {
+    "id": "item_1797453050_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "BioSCape: Monitoreo de la biodiversidad mediante satélites de la NASA",
+    "resumen": "Documental que muestra la campaña aerotransportada de la NASA en Sudáfrica para estudiar la biodiversidad local desde el espacio.",
+    "enlace": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T20:30:50.963215+00:00"
+  },
+  {
     "id": "item_1797448417_1",
     "apartado": "Ingenieria y Robotica",
     "titulo": "Celebrando a los campeones del desafío IEEE Future Tech Explorers",
@@ -844,39 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-22T09:20:18Z",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326546_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Microsoft Office Professional Plus 2019 para Windows con 89% de descuento",
-    "resumen": "Adquiere la suite clásica con Word, Excel y PowerPoint para un equipo mediante compra única con una rebaja temporal del 89%.",
-    "enlace": "https://sharewareonsale.com/s/microsoft-office-professional-plus-2019-for-windows-93-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T09:20:18Z",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326546_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Carnaval de Navidad AOMEI: 21 programas de pago completamente gratis",
-    "resumen": "AOMEI regala licencias completas para 21 herramientas de software; descarga el paquete promocional y sigue las instrucciones del archivo adjunto.",
-    "enlace": "https://www.giveawayoftheday.com/aomei-2026-christmas-new-year-carnival-giveaway/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T09:20:18Z",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326546_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Find My Files 2025 gratis para PC por tiempo limitado",
-    "resumen": "Consigue gratis este software de búsqueda ultrarrápida de archivos para Windows accediendo a Giveaway of the Day antes de que expire la promoción.",
-    "enlace": "https://www.giveawayoftheday.com/find-my-files/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-16T09:20:18Z",
     "fecha": "2026-12-15T09:22:26.117219+00:00"
   }
 ]
