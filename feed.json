@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797448417_1",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Celebrando a los campeones del desafío IEEE Future Tech Explorers",
+    "resumen": "Reconocimiento a los equipos ganadores del certamen tecnológico juvenil organizado por el IEEE. Explora los proyectos ganadores y sus innovaciones en el enlace.",
+    "enlace": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T19:13:37.971880+00:00"
+  },
+  {
+    "id": "item_1797448417_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Los 5 mejores sets de LEGO de 2026 según The Brick Fan",
+    "resumen": "Un repaso y selección con los cinco sets de LEGO más destacados lanzados a lo largo del año 2026. Puedes consultar el listado completo y sus detalles en el artículo.",
+    "enlace": "https://www.thebrickfan.com/the-brick-fan-top-5-lego-sets-of-2026/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-16T19:13:37.971880+00:00"
+  },
+  {
     "id": "item_1797445083_1",
     "apartado": "Anime y mangas",
     "titulo": "Fallece la autora Haruka Kaburagi a cargo de Majingoroshi no Kikan Yūsha",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-16T09:20:18Z",
     "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797326546_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Herramienta para reclamar automáticamente juegos gratis en Steam, Epic Games y GOG",
-    "resumen": "Descubre una utilidad diseñada para añadir a tu biblioteca de forma automática todos los juegos gratuitos que regalan las principales tiendas.",
-    "enlace": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbDJESl9mRFVlYTdJRnBVVUdKeVMtdlJkNTVaRU1hMnI1N3hXMEN2bGhoRGkxRU5UMWdxeUF6Qy1rVUtfYlhBMGlKSzNTWmdnaVpNOXF5bWVrcFlhRjFCdWgta05Hb1ZENEZpcXB3a0NjSTF0d1dHeEE0RV9rdGo4SS13R3pTNVdVSk0ydjEyX1ZFM1VxMURfYjlhbnV4eGJNcjVpdDNFbzc4RDFOX2k5X0xKVmMwOTU5bHdvTGVBVm0zY19UQ0hEeDhibHRzVVF3ZGlkeWdaVkYyaGdh0gHiAUFVX3lxTE5WbDFBNEhPMkdqMUNQZ2VycWZlNFd2REtZLTFlWXdZTXBjV3A1ZGh4Z3QtNTNSZHdBQjhIbGRyTU1jVFg2WXZjTEZxQ2tWeG5TMTJrZTMyanlIaFI1T3dJMjZXU29qRVVvcFZfSnE3Qm9mLXJ4LW1oSmxSd0JrYk9wX3l0N1ZRV2VudU5fdjA4ci0wOVhMR1I0T0Yyb0pGLUxuSzVqQnlWOHpEOGtGTUphRmdsZURwa0JwdFVpaTZfX2JtcUk0dmZFdTV4QWtVTEY1U0RDajdQd3pSalVhYVZWUlE?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T09:22:26.117219+00:00"
-  },
-  {
-    "id": "item_1797300733_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Jujutsu Kaisen revelaría pronto la fecha de estreno de su nueva temporada",
-    "resumen": "Se anticipan anuncios oficiales sobre los próximos episodios del anime y sorpresas para los seguidores de la franquicia.",
-    "enlace": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWUFDMGF1VzI3Mk5sRmRKTjAxa3l2d1VmdUJNM0dmTGZwV1lMVlkycWFpSFA2VHByYmVEbkI5TGo3WXRqejNQeXpLb0pDd3UxLW5PQ2xUVlJweHlRUjgxTnB4MjRVVC1CNTFJczR1amJXUlcwOFNkNzRDMHAwQWJkVFdBOWFUdGVzMlJLMjlEeTkzYXRP?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T02:12:13.407713+00:00"
   }
 ]
