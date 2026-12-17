@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797520773_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Esta semana en el anime: Hechiceros y magia",
+    "resumen": "Artículo editorial que repasa y recomienda diversas series de anime centradas en magos y fantasía. Puedes leer la columna completa directamente en el enlace.",
+    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T15:19:33.186045+00:00"
+  },
+  {
     "id": "item_1797518056_3",
     "apartado": "Anime y mangas",
     "titulo": "El elenco de doblaje se reúne para Gundam Seed FREEDOM ZERO",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T06:09:45.263324+00:00"
-  },
-  {
-    "id": "item_1797395735_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Estos son los estrenos que llegan a Crunchyroll",
-    "resumen": "Repaso de las nuevas series y temporadas de anime que se incorporan a la plataforma de streaming Crunchyroll.",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTjJZeF9LMzE3bm4zLWthRkxzYjNvRkZPSjluQnEzVFlfdXRsNTZGY1g0WDQ3RzMydk5xWDNoank5MUkwcnZIbFUzLVl4NG50bmo3WXhXVUN1TDhvMWxWLWE0UWt1aEozUThsSTdPRW92aVJodkZhalJxRDgxamtmLWd6SVphcGdhSVQ5Vmk5WF90eV8zV1BvRFV6eWtTQUxTNEd6OWRYYXBYal9r?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T04:35:35.056369+00:00"
   }
 ]
