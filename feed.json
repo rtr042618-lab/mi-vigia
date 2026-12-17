@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797477393_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime de televisión '¿Te gustaría ser un tanuki?' revela su elenco principal y fecha de estreno para julio de 2027",
+    "resumen": "Nippon Animation anunció que Shōgo Yano y Sayumi Suzushiro protagonizarán la serie, cuyo debut en televisión está previsto para mediados de 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T03:16:33.426019+00:00"
+  },
+  {
     "id": "item_1797471896_1",
     "apartado": "Anime y mangas",
     "titulo": "Gal Guardians: Servants of the Dark llegará a Switch 2 en 2027 con cooperativo mejorado",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_6",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Titán, la luna más grande de Saturno",
-    "resumen": "Campaña espacial participativa para incluir tu nombre en la próxima misión hacia la luna Titán. Regístrate gratis en el formulario oficial antes del cierre de convocatoria.",
-    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5yOVlNMkE0a3pRZmFRVVhlelNsS3dhc0JlenVrUlhyTWxHdm9IeTR3QW9sV0NnYWxCMFM5d01Nakp3YVp2c01VdFhVSnBFam1Tem84S3Zldm5mU3ZKckdXSEI4M1lFSGRKQ1lLcWw2MU1Qb1RWTGkwNk5TZW1RZw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T16:16:13Z",
     "fecha": "2026-12-15T16:21:44.111686+00:00"
   }
 ]
