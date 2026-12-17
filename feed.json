@@ -1,5 +1,104 @@
 [
   {
+    "id": "item_1797528405_8",
+    "apartado": "Anime y mangas",
+    "titulo": "The Wrong Way to Use Healing Magic confirma el estreno de su temporada 2 para julio de 2027",
+    "resumen": "La adaptación al anime del popular isekai de comedia y magia confirma oficialmente la ventana de lanzamiento para su esperada continuación.",
+    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXpoQVRpS1BJNEQya3JWUWJuWjhEamxvR2lUY29Vd19NVjdYV1liMXNOeHFUS1R0RHZEQ0Z0T0xSUGVaR3J3c0dXQlRyNzdhd2poZnFuYjZFdzRpeHg4TTF5TW9SdGlkVzM5ZmNpdVNtbXQ3cXNkS3Q2U0M4aWlkVVYwN1RqWHRxbFc0TTJoWUN2QW5TUXpXaVJ0a0pRTUNLTFdxWTNB?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_7",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 2 de The Fable presenta video promocional y tema de cierre",
+    "resumen": "El nuevo avance del anime muestra la canción de cierre 'DIAMOND', interpretada por la agrupación de rock OKAMOTO'S.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_6",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime Giant Ojosama anuncia nuevo miembro del elenco y tema de cierre",
+    "resumen": "La producción reveló que el actor Hiroki Tōchi interpretará a Orihito Fujido en la serie que se estrenará a inicios de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de la tercera temporada del anime Grand Blue Dreaming",
+    "resumen": "Análisis sobre la esperada temporada 3 de Grand Blue Dreaming y la continuidad de su disparatado humor sobre buceo y vida universitaria.",
+    "enlace": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_4",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA actualiza su arquitectura de exploración espacial",
+    "resumen": "La agencia espacial publicó directrices clave para sincronizar sus misiones tripuladas con las prioridades de la Política Espacial Nacional.",
+    "enlace": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "El telescopio Hubble captura la nebulosa Saco de Carbón del Norte",
+    "resumen": "Una nueva imagen del Hubble revela una poco común zona de formación estelar oscura y polvorienta en la constelación de Cygnus.",
+    "enlace": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala juego de PC de 40 USD con excelentes reseñas",
+    "resumen": "Aprovecha la oferta flash de Epic Games para ahorrarte 40 dólares y añadir gratis a tu biblioteca este título altamente valorado.",
+    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQck54a2tNR0lCbnpKNGt3SS01NENraTNMOVkzSjFGUFE2WURtMDdYa0JpSFlfSjRBSGk5X1dsQWdsV3Z2bVJsTjRIOThMNFA1RTFNX3JmNEN1VFdFM1FiVGVXRFFFTnl3dnZnNHRZaTlQOWtZaENwa1NLSHNoN2pSY2p5eURrb01TNjczdkU5MXNWSjlzakhsZTJMd2VzS3J2X0V2a29kN0M2SUM5S1pFd0t3VDJDRjFxMHhpTlVRODRlU3N2blNBMDhTYnpfMjFUS3RmUzM4ZXhoZ1dwMUt5eHJnRUhZNlB2WmpV?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T16:00:00.000Z",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store inicia su campaña de juegos gratis diarios",
+    "resumen": "Epic Games comienza su esperada promoción navideña regalando títulos cada 24 horas; accede a la tienda y canjéalos en tu cuenta.",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQnd2cWZnYU12S1duS0RvTEZxZVo5TUptR2ROeExfVjl0VnB1eHNjenpZZHlLcUpWTDBId1hSVG9La01pNllEd1ZRRnE0RDU4V0VyVVM5b0c3RWUxN3Z6ank2SEVIakt4Mm8tQi1RR0U5UXVyOVloMmFwRzQ2emlBNjVwYXluSm9USVlVdS03SnJNcnBwY0hHUkVEam5FQjAyZmM2azIzVXVJRFVlNWd6UUF3OFllV1k5STJBczJmdldmbXYxcUZVTVZGdmZmSUZYdE83Vjg1WXJBUU5BeHp4TzZCSFZYSWpIMFdlT1RB0gHzAUFVX3lxTE8tbUhNeEhBY0FXTjVmRWRWLVA0Wkg5VUhMUnRiVGM1NWk1UTRxbVllZ2xOdDNKaWRyX1VXU2JHTUtLcHFQMklMNF9ETEs3NVgyYThfSkRWT2s0OTVJeV94STFDYThlTjRldkRBRXFWeThZWDRTM3NwUEdkQ2tORHhVWEZMN1ZvSDAwM3NJZWVDZVNIWU1lV05FWW12NVhtOGs5SzdLSTRsQzNoSWFmVGpNeFdPMFJTUDAxbklEZlJtLWE1MG9XNTBhZjFTQ0oyZDJfdGQyaVRvUFNTMUNfWFR2V250Ml9TckxmWGJwSEYzTFJoRQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T16:00:00.000Z",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
+    "id": "item_1797528405_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "My Time at Sandrock gratis en Epic Games Store",
+    "resumen": "Reclama gratis este aclamado juego de rol y simulación en Epic Games Store antes de que venza el plazo para conservarlo para siempre.",
+    "enlace": "https://store.epicgames.com/es-MX/p/my-time-at-sandrock",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-18T16:00:00.000Z",
+    "fecha": "2026-12-17T17:26:44.946315+00:00"
+  },
+  {
     "id": "item_1797520773_0",
     "apartado": "Anime y mangas",
     "titulo": "Esta semana en el anime: Hechiceros y magia",
@@ -779,104 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T10:05:25.237481+00:00"
-  },
-  {
-    "id": "item_1797411878_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "360 Total Security 12.0 Premium gratis por tiempo limitado",
-    "resumen": "Suite completa de seguridad y optimización para Windows con antivirus y protección contra ransomware. Puedes conseguirlo gratis descargándolo desde la web de Giveaway of the Day durante la promoción.",
-    "enlace": "https://www.giveawayoftheday.com/360-total-security/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-17T09:02:26Z",
-    "fecha": "2026-12-16T09:04:38.467742+00:00"
-  },
-  {
-    "id": "item_1797408454_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "X-Mirage Airplay para Mac: Licencia de por vida (37% de descuento)",
-    "resumen": "Convierte tu Mac en un receptor AirPlay para transmitir, ver y grabar la pantalla de dispositivos iOS sin cables. Disponible mediante compra con descuento en su sitio web.",
-    "enlace": "https://sharewareonsale.com/s/x-mirage-airplay-for-mac-lifetime-license-37-discount",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T08:07:33.569365+00:00"
-  },
-  {
-    "id": "item_1797408454_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete completo de desarrollo de apps con Xamarin (85% de descuento)",
-    "resumen": "Aprende a crear aplicaciones multiplataforma con más de 50 horas de formación práctica basada en proyectos reales. Adquiere el paquete en oferta desde el enlace indicado.",
-    "enlace": "https://sharewareonsale.com/s/the-a-z-xamarin-app-development-bundle-96-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T08:03:38Z",
-    "fecha": "2026-12-16T08:07:33.569365+00:00"
-  },
-  {
-    "id": "item_1797408454_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Password Boss Premium de por vida para dispositivos ilimitados (76% de descuento)",
-    "resumen": "Gestor seguro de contraseñas con autorrelleno y soporte para todos tus dispositivos usando una única clave maestra. Aprovecha esta rebaja vitalicia a través de la tienda.",
-    "enlace": "https://sharewareonsale.com/s/password-boss-premium-lifetime-subscription-unlimited-devices-93-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T08:03:38Z",
-    "fecha": "2026-12-16T08:07:33.569365+00:00"
-  },
-  {
-    "id": "item_1797408453_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Mail Backup X Individual Edition (72% de descuento)",
-    "resumen": "Herramienta integral para realizar copias de seguridad, archivar y gestionar correos electrónicos en múltiples formatos. Consíguelo con gran descuento desde su página de promoción.",
-    "enlace": "https://sharewareonsale.com/s/mail-backup-x-individual-edition-72-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T08:03:38Z",
-    "fecha": "2026-12-16T08:07:33.569365+00:00"
-  },
-  {
-    "id": "item_1797408453_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Degoo Premium: Plan de respaldo de 1 TB de por vida (62% de descuento)",
-    "resumen": "Almacenamiento seguro en la nube impulsado por IA con 1 TB de por vida para proteger todos tus archivos. Accede a la oferta por tiempo limitado en el enlace.",
-    "enlace": "https://sharewareonsale.com/s/degoo-premium-lifetime-1tb-backup-plan-94-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T08:03:38Z",
-    "fecha": "2026-12-16T08:07:33.569365+00:00"
-  },
-  {
-    "id": "item_1797401385_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Kenshi Yonezu estrena el video musical del tema de la película de The Apothecary Diaries",
-    "resumen": "Ya puedes ver en video el tema musical oficial interpretado por Kenshi Yonezu, que incluye escenas de la nueva película animada.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-15/kenshi-yonezu-posts-music-video-for-apothecary-diaries-film-theme/.244811",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T06:09:45.263324+00:00"
-  },
-  {
-    "id": "item_1797401385_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "El satélite Aqua de la NASA detecta incendios agrícolas en Punyab",
-    "resumen": "Nuevas imágenes satelitales revelan la magnitud de las quemas de cultivos al atardecer en el norte de la India, visibles desde la web del Earth Observatory.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T06:09:45.263324+00:00"
-  },
-  {
-    "id": "item_1797401385_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto Astronómica del Día: LBN 777, la Nebulosa del Polluelo de Águila",
-    "resumen": "La NASA destaca una impresionante captura de la tenue nube de polvo interestelar LBN 777. Puedes apreciar la imagen y su explicación astronómica en el portal de APOD.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T06:09:45.263324+00:00"
   }
 ]
