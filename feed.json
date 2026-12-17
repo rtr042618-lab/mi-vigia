@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797471896_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Gal Guardians: Servants of the Dark llegará a Switch 2 en 2027 con cooperativo mejorado",
+    "resumen": "Se confirmó una edición del juego para la sucesora de Nintendo Switch en 2027, la cual incluirá cooperativo local y online utilizando una sola copia.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T01:44:56.760311+00:00"
+  },
+  {
+    "id": "item_1797471896_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Netflix lanza nueva mercancía y colaboraciones oficiales por la temporada final de Stranger Things",
+    "resumen": "Netflix presentó una colección de productos exclusivos y colaboraciones de marca para celebrar el estreno de la quinta y última temporada de la serie.",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkZyZWFJOFlWbkk5MXZTT1BOVkhkd2FuWTFDc1JERlFieDlTUktYTlhhU1VzT3BhT0NIMWRYeWVybWxYQ1psY2lUQTI5eHlzeVBaRzhUaTQ0TkVUVUplNnlzaGJtLWJUQ3JMOHI3cWg1Z29hSjR2ZnNqRHFOX0hnbm1IWWNaQ1U5X000UEViUC1IQU9xWVZaQzkwb2g4WTh3ZVlTbGVfZ3BHaC1aWGpXOUlDY2s?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T01:44:56.760311+00:00"
+  },
+  {
     "id": "item_1797468558_3",
     "apartado": "Anime y mangas",
     "titulo": "Frieren celebra el aniversario de su estreno con una nueva ilustración especial",
@@ -855,28 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-22T16:16:13Z",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "El telescopio Hubble revela el lado oscuro de la formación estelar",
-    "resumen": "Nueva captura astronómica de la nebulosa Saco de Carbón, mostrando zonas densas donde nacen estrellas. Imagen y detalles disponibles en la web oficial.",
-    "enlace": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA descubre nuevas estructuras en los confines del sistema solar",
-    "resumen": "La sonda IMAP revela detalles inéditos sobre la forma y límites de la heliosfera protectora del Sol. Consulta el material multimedia oficial en la web de la NASA.",
-    "enlace": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
     "fecha": "2026-12-15T16:21:44.111686+00:00"
   }
 ]
