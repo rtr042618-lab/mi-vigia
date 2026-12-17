@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1797518056_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El elenco de doblaje se reúne para Gundam Seed FREEDOM ZERO",
+    "resumen": "Entrevista con los actores de voz originales Matt Hill, Samuel Vincent y Matthew Erickson sobre su trayectoria y regreso para la nueva entrega de la franquicia.",
+    "enlace": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T14:34:16.270349+00:00"
+  },
+  {
+    "id": "item_1797518056_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Molotov transmitirá Dragon Ball Daima con doblaje en francés",
+    "resumen": "La plataforma Molotov anuncia la emisión en directo y bajo demanda de los 20 episodios de Dragon Ball Daima doblados al francés a través del canal Gulli.",
+    "enlace": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T14:34:16.270349+00:00"
+  },
+  {
+    "id": "item_1797518056_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Envía tu nombre a Titán a bordo de la misión Dragonfly de la NASA",
+    "resumen": "Inscribe tu nombre gratuitamente en la iniciativa de la NASA para viajar grabado en un microchip hacia Titán, la luna de Saturno, con la misión Dragonfly.",
+    "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeHpwUkRVdnpxX2VHU3BpdWhzbEo2NUV2RGI1OU85d2psb3NiXzZUaklwc1FHUTFSUk8xMlh6U3c0TFJra0dFRUF0aDR3ZTJYTGUwYlJtU2YtMjVkTGNhMkxMcjNDMm14MDVhSXI4eWhVZUFpQktxUHdzR0tsQTFrOFZHV1NoSHBCNV9LU2w4VklQWnBLWUxMNUZGcGdmQ3oySmc?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-24T14:28:35Z",
+    "fecha": "2026-12-17T14:34:16.270349+00:00"
+  },
+  {
+    "id": "item_1797518056_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Consigue DoYourClone para Windows gratis (100% de descuento)",
+    "resumen": "Herramienta para clonar discos duros y SSDs, respaldar sistemas operativos y migrar datos de forma segura. Descárgalo sin coste a través de la promoción temporal de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/free-doyourclone-100-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-20T14:28:35Z",
+    "fecha": "2026-12-17T14:34:16.270349+00:00"
+  },
+  {
     "id": "item_1797514848_3",
     "apartado": "Anime y mangas",
     "titulo": "Los 15 animes más esperados de 2027: fechas de estreno y detalles",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T04:35:35.056369+00:00"
-  },
-  {
-    "id": "item_1797395735_0",
-    "apartado": "Anime y mangas",
-    "titulo": "La cantante Ado revela que está «casada» (más o menos)",
-    "resumen": "La popular cantante japonesa Ado bromeó sobre su curioso matrimonio simbólico dentro de la aplicación Flipnote Studio de Nintendo DSi.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-15/ado-reveals-she-married/.244809",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T04:35:35.056369+00:00"
-  },
-  {
-    "id": "item_1797393071_3",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'Make a Girl' llega a su fin y su volumen final será exclusivamente digital",
-    "resumen": "La obra concluye su serialización y publicará su tercer y último tomo únicamente en formato digital.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/make-a-girl-manga-ends-with-final-volume-offered-digital-only/.244844",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T03:51:11.125322+00:00"
-  },
-  {
-    "id": "item_1797393071_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Las novelas ligeras de 'I Shall Survive Using Potions!' finalizarán con su volumen 14",
-    "resumen": "La popular serie de novelas ligeras creada por FUNA concluirá oficialmente con el lanzamiento de su decimocuarto tomo.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/funa-i-shall-survive-using-potions-light-novels-to-end-in-14th-volume/.244847",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T03:51:11.125322+00:00"
-  },
-  {
-    "id": "item_1797393071_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Digimon Story Time Stranger revela tráiler de su expansión DLC 'A Hero's Eternal Legacy'",
-    "resumen": "El videojuego presenta un adelanto de su gran expansión para 2027, la cual incluirá más de 50 Digimon adicionales y un salto temporal de 3 años.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/digimon-story-time-stranger-game-posts-story-trailer-for-a-hero-eternal-legacy-dlc-expansion/.244826",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T03:51:11.125322+00:00"
   }
 ]
