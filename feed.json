@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797508160_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La película de anime 'Cherry and Virgin' anuncia su fecha de estreno para el 19 de marzo en un nuevo tráiler",
+    "resumen": "El premiado filme animado presentó un nuevo adelanto promocional revelando que llegará a los cines el próximo 19 de marzo.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T11:49:20.173125+00:00"
+  },
+  {
+    "id": "item_1797508160_0",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 2 de 'The Wrong Way to Use Healing Magic' estrena teaser y fija su estreno para julio de 2027",
+    "resumen": "Se reveló el primer avance y póster visual de la segunda temporada, confirmando su estreno para julio de 2027 y la incorporación de Kikuko Inoue al elenco.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T11:49:20.173125+00:00"
+  },
+  {
     "id": "item_1797503277_2",
     "apartado": "Anime y mangas",
     "titulo": "Monogatari Series Off & Monster Season estrena video con adelanto de su nuevo episodio",
@@ -852,28 +874,6 @@
     "titulo": "El manga BL 'Crow Hill: Don't Be Shy' tendrá adaptación a serie de acción real en febrero",
     "resumen": "Se confirma el salto a la pantalla chica de este título Boys' Love con Yūga y Kō Kurasu como protagonistas.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/crow-hill-dont-be-shy-BL-manga-gets-live-action-series-in-february/.244791",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T03:05:29.692203+00:00"
-  },
-  {
-    "id": "item_1797390329_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'Nippon Sangoku' se reanuda tras una pausa de seis meses",
-    "resumen": "El autor Ikka Matsuki retoma la publicación periódica de su obra tras recuperarse de problemas médicos.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/nippon-sangoku-manga-resumes-after-6-month-hiatus/.244843",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T03:05:29.692203+00:00"
-  },
-  {
-    "id": "item_1797390329_1",
-    "apartado": "Anime y mangas",
-    "titulo": "La serie de acción real de 'Not a Serious Relationship' revela su imagen principal y nuevo elenco",
-    "resumen": "Se confirman nuevos integrantes para el reparto de la adaptación de imagen real que tiene previsto su estreno el 6 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/not-a-serious-relationship-live-action-series-reveals-main-visual-additional-cast/.244804",
     "urgente": false,
     "cupon": "",
     "expira": "",
