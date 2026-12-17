@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797503277_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Monogatari Series Off & Monster Season estrena video con adelanto de su nuevo episodio",
+    "resumen": "Se publica un avance del episodio previsto para el 31 de diciembre, que contará con tema de apertura de Eri Kitamura.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T10:27:57.797066+00:00"
+  },
+  {
+    "id": "item_1797503277_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'Star Tripper' de Sakana Sakatsuki tendrá anime de televisión en 2027",
+    "resumen": "La obra de ciencia ficción será adaptada por el estudio Ajiado y contará con Megumi Han en el papel principal.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T10:27:57.797066+00:00"
+  },
+  {
+    "id": "item_1797503277_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Telescopio Espacial Nancy Grace Roman: Novedades de la NASA",
+    "resumen": "Información oficial y avances sobre el telescopio espacial de próxima generación Nancy Grace Roman de la NASA.",
+    "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NZVYtamo1VEwtbm5IbW16RGFtMG5VdEJJcWhsWWdXdmxBNnQ4dk1jc3JRaWdIaC1UUkQ2ZkhjSkJ4NUQ5N0FiNHBGaFRvZFlXYklWZG15ZUppTEtxMndlSVpQcmwwQQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T10:27:57.797066+00:00"
+  },
+  {
     "id": "item_1797500639_1",
     "apartado": "Anime y mangas",
     "titulo": "Trails Beyond the Horizon II llegará en 2027 para PS5, Switch 2 y PC",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T03:05:29.692203+00:00"
-  },
-  {
-    "id": "item_1797390329_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Generando impacto: El Centro Johnson reconoce a los becarios y mentores de otoño de 2026",
-    "resumen": "La NASA destaca las contribuciones de sus pasantes de otoño y el rol clave de sus mentores en el desarrollo de capacidades técnicas aeroespaciales.",
-    "enlace": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T03:05:29.692203+00:00"
-  },
-  {
-    "id": "item_1797371019_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Crunchyroll revela su calendario de estrenos para la temporada de invierno 2027",
-    "resumen": "Conoce los títulos y fechas de estreno programados para la temporada de anime de invierno 2027 en la plataforma Crunchyroll.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T21:43:39.346788+00:00"
-  },
-  {
-    "id": "item_1797371019_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de Magical Girl Raising Project restart: Episodio 11",
-    "resumen": "Revisión del episodio 11, enfocado en el tenso enfrentamiento y las sospechas mutuas entre Pfle y Clantail.",
-    "enlace": "https://www.animenewsnetwork.com/review/magical-girl-raising-project-restart/episode-11/.244794",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T21:43:39.346788+00:00"
   }
 ]
