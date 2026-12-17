@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1797491442_7",
+    "apartado": "Anime y mangas",
+    "titulo": "El guionista de Real Account lanza 'Duel Masters Loop', un manga sobre viajes en el tiempo",
+    "resumen": "Una nueva historia sigue a un joven que viaja desde 2027 al año 2002 durante el nacimiento del juego de cartas.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_6",
+    "apartado": "Anime y mangas",
+    "titulo": "Kei Toume, autora de 'Sing Yesterday for Me', estrena el manga Aranagi-sama",
+    "resumen": "Comienza la serialización oficial de la obra basada en el popular capítulo unitario publicado por la autora en 2016.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Chun-Li de Street Fighter 6 y Cure Answer de Precure colaboran en un video de baile",
+    "resumen": "Capcom y Toei Animation se unen en un simpático crossover donde ambos personajes intercambian poses y coreografías.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Galaxy Express 999 presenta nueva imagen visual y cover musical por GODIEGO",
+    "resumen": "La emblemática obra de ciencia ficción conmemora su próxima producción con una reinterpretación de su clásico tema.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Makoto Shinkai revela su nueva película 'Window between us' para 2027",
+    "resumen": "El aclamado director de 'Your Name' regresa a los cines con una historia protagonizada por el personaje Inaho.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_2",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Regalo con compra de LEGO Harry Potter: Regresa Borgin y Burkes (40695) a la tienda oficial",
+    "resumen": "Obtén gratis este set exclusivo de la Red Flu realizando compras clasificadas en LEGO Shop por tiempo y existencias limitadas.",
+    "enlace": "https://www.thebrickfan.com/lego-harry-potter-borgin-and-burkes-floo-network-40695-gwp-returns-on-lego-shop/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-24T07:05:04Z",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "La última fotografía del satélite Terra de la NASA",
+    "resumen": "El histórico satélite se despidió capturando el delta del río Misisipi tras casi 27 años de monitoreo ambiental.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
+    "id": "item_1797491442_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Foto Astronómica del Día: Gemínidas entre nogales de invierno",
+    "resumen": "La NASA comparte una espectacular fotografía de la lluvia de meteoros Gemínidas cruzando el cielo nocturno invernal.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T07:10:42.408667+00:00"
+  },
+  {
     "id": "item_1797477393_0",
     "apartado": "Anime y mangas",
     "titulo": "El anime de televisión '¿Te gustaría ser un tanuki?' revela su elenco principal y fecha de estreno para julio de 2027",
@@ -790,93 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-15T20:29:45.459755+00:00"
-  },
-  {
-    "id": "item_1797366585_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA programa la cobertura para la reubicación de la cápsula Crew-13 Dragon en la EEI",
-    "resumen": "Cuatro astronautas reubicarán su nave Dragon a otro puerto de acoplamiento el 21 de diciembre para facilitar próximas operaciones espaciales.",
-    "enlace": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T20:29:45.459755+00:00"
-  },
-  {
-    "id": "item_1797351704_13",
-    "apartado": "Anime y mangas",
-    "titulo": "Black Clover Temporada 2 - Reseña del Episodio 181",
-    "resumen": "Análisis del episodio 181 destacando la animación, banda sonora y desarrollo del combate shonen.",
-    "enlace": "https://www.animenewsnetwork.com/review/black-clover-season-2/episode-181/.244734",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_12",
-    "apartado": "Anime y mangas",
-    "titulo": "Actualidad en juegos móviles: Novedades de Cygames y The Game Awards",
-    "resumen": "Resumen semanal sobre lanzamientos, balances de Cygames y noticias de títulos móviles tras los Game Awards.",
-    "enlace": "https://www.animenewsnetwork.com/this-week-in-mobile-games/2026-12-15/.244428",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_11",
-    "apartado": "Anime y mangas",
-    "titulo": "Blue Box Temporada 2 - Reseña del Episodio 10",
-    "resumen": "Crítica semanal detallando los nuevos acontecimientos románticos y deportivos del episodio 10 de la segunda temporada.",
-    "enlace": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-10/.244751",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_10",
-    "apartado": "Anime y mangas",
-    "titulo": "This Week in Anime: El impacto de las largas esperas entre temporadas",
-    "resumen": "Columna semanal que analiza el efecto de los largos períodos de producción entre temporadas de series de anime populares.",
-    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-15/.244770",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_9",
-    "apartado": "Anime y mangas",
-    "titulo": "#I'm Looking For a Zombie - Reseña del Episodio 10",
-    "resumen": "Análisis y crítica del décimo episodio de la serie animada disponible en Anime News Network.",
-    "enlace": "https://www.animenewsnetwork.com/review/im-looking-for-a-zombie/episode-10/.244754",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_8",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "TARSBOT: IA encarnada aplicada al trabajo en fábricas reales",
-    "resumen": "Artículo técnico de IEEE Spectrum sobre cómo los robots humanoides con IA están dando el salto a líneas de montaje industriales reales.",
-    "enlace": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
-  },
-  {
-    "id": "item_1797351704_7",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Votación abierta para el set LEGO Ideas Star Wars x Marvel",
-    "resumen": "Se han desvelado los finalistas del cruce oficial entre Star Wars y Marvel en LEGO Ideas. Puedes ver las creaciones y votar por tu favorita en la web del concurso.",
-    "enlace": "https://www.thebrickfan.com/lego-ideas-star-wars-x-marvel-hope-assembles-fan-vote-live/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T16:21:44.111686+00:00"
   }
 ]
