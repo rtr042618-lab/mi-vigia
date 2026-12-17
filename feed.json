@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797500639_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Trails Beyond the Horizon II llegará en 2027 para PS5, Switch 2 y PC",
+    "resumen": "Falcom anuncia la nueva entrega de la saga para 2027, junto con futuros remakes de 'Trails in the Sky the 3rd' y 'Trails from Zero'.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T09:43:59.345476+00:00"
+  },
+  {
+    "id": "item_1797500639_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Mera×Death: Shinigami to Boku no Ijō na Koi' revela al artista de su tema de cierre",
+    "resumen": "El artista Kvi Baba interpretará la canción 'Shinu Kurai ni' como tema de cierre para la nueva serie animada de la franquicia Monster Strike.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-17T09:43:59.345476+00:00"
+  },
+  {
     "id": "item_1797497977_6",
     "apartado": "Anime y mangas",
     "titulo": "La película de anime de Los diarios de la boticaria debuta en el 2.º puesto en taquilla",
@@ -855,28 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-15T21:43:39.346788+00:00"
-  },
-  {
-    "id": "item_1797371019_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de Psyren: Episodio 8",
-    "resumen": "Análisis y crítica del octavo episodio de la adaptación al anime de Psyren y el desarrollo de sus misterios.",
-    "enlace": "https://www.animenewsnetwork.com/review/psyren/episode-8/.244796",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-15T21:43:39.346788+00:00"
-  },
-  {
-    "id": "item_1797371019_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Promoción LEGO en Amazon: Obtén $20 de crédito al comprar $100",
-    "resumen": "Consigue 20 dólares de saldo promocional para Amazon al gastar 100 dólares o más en sets de LEGO participantes durante diciembre.",
-    "enlace": "https://www.thebrickfan.com/lego-amazon-buy-100-get-20-credit-december-2026/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T21:43:27Z",
     "fecha": "2026-12-15T21:43:39.346788+00:00"
   }
 ]
