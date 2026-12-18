@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797585485_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Coolmuster PDF Creator Pro 2.7.3 gratis para PC",
+    "resumen": "Obtén gratis una licencia para esta herramienta que permite convertir múltiples formatos de archivo en documentos PDF directamente desde la promoción de Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/coolmuster-pdf-creator-pro-2-7-3-2/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T09:17:28Z",
+    "fecha": "2026-12-18T09:18:05.671853+00:00"
+  },
+  {
+    "id": "item_1797585485_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam ofrece 12 juegos gratis para PC antes de las rebajas de Navidad",
+    "resumen": "Reclama una selección de 12 videojuegos gratuitos disponibles en Steam por tiempo limitado para añadirlos a tu biblioteca antes de las ofertas navideñas.",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamFabURaMEdxVzBoOUU3TG1EMGtuMmM5elNzWEphRUg1d2MzMXRfSnVGeXF1V2FFSm1DeGhjanZ4TVJLTWhlT3hpNjJSejdpR3E4RHdXWS1oS2ZlTzdXNzcwREY3bzlmWnpYTC1BZkZIeEd4QVZBSTFxWjlrZGZXWlZuN3ZhT0wxNGk5YnRJd2RPMWEtelU2UTFSNXF3bW1qVEpLd2E5MHRvVTd2YlM0YXBUMmdFRXVGeEtHVTRMUmdXUGZhcEJBag?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T09:17:28Z",
+    "fecha": "2026-12-18T09:18:05.671853+00:00"
+  },
+  {
     "id": "item_1797582658_7",
     "apartado": "NASA y Espacio",
     "titulo": "Una vista dorada del planeta azul",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T18:18:03.166902+00:00"
-  },
-  {
-    "id": "item_1797445083_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Titán con la misión Dragonfly de la NASA",
-    "resumen": "La NASA abrió una convocatoria global gratuita para enviar tu nombre a la luna Titán a bordo de la sonda Dragonfly; regístrate en su web oficial.",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObWp4cW1BaURfbmctelVRdHpDSUJZWVF3TWh0dkRBRng0SDR3TnBEOWxNTGsxbFkxenpSb0pRZm0xQWpKVXBYdmpleUFndlF0U1JqYVdrNmkxWnU4dFhKb3h3U21PQ1R4Z3pyeWZrakZaYjRHLXJDcUV0ZjAwaFUtRTVTeVJnamdrajBRd3BzNUxSNXdIcTFFc2MwOXRBN2IzMDlLRUdTQTltX1lLRmNYWVl2d0QwQlBWMmluSzlOSy1zZHJnejBmX1k5dERhY295WUNiUmxMLUhpYXY4eFpqRkI5MzVhOFdCVDNwV0VDc2o?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T18:17:53Z",
-    "fecha": "2026-12-16T18:18:03.166902+00:00"
-  },
-  {
-    "id": "item_1797443240_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Primer tráiler de The Greatest Magicmaster's Retirement Plan revela elenco y estreno en abril de 2027",
-    "resumen": "Se revela un nuevo avance de la adaptación al anime y la integración de Yūki Kuwahara como Alice Tilake.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T17:47:20.437978+00:00"
   }
 ]
