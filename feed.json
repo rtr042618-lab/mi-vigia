@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797588777_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam ofrece 12 juegos gratis para PC antes de las rebajas de Navidad",
+    "resumen": "Descubre una selección de 12 juegos gratuitos disponibles en la tienda de Steam para disfrutar en PC; solo debes acceder a sus fichas y añadirlos a tu biblioteca.",
+    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamFabURaMEdxVzBoOUU3TG1EMGtuMmM5elNzWEphRUg1d2MzMXRfSnVGeXF1V2FFSm1DeGhjanZ4TVJLTWhlT3hpNjJSejdpR3E4RHdXWS1oS2ZlTzdXNzcwREY3bzlmWnpYTC1BZkZIeEd4QVZBSTFxWjlrZGZXWlZuN3ZhT0wxNGk5YnRJd2RPMWEtelU2UTFSNXF3bW1qVEpLd2E5MHRvVTd2YlM0YXBUMmdFRXVGeEtHVTRMUmdXUGZhcEJBatIB4wFBVV95cUxQSGlleDI3eHpwZnJsMWtoV1NZVGtGVVVLdUVkajFTbmlsTjNxSDFQVUE1VmV0eUpad3dOU3FRbGVDTUVJNkFzRFFKNnlndlJnOFpDT0RIYnhwWnpzdlJXZkdiVjJyMUM3cFp0OVFNSmhQRkk2UkE0dkFaNmxBNjdYWEZSLW9lNk5KMUtSd1NlVWU4Szk0X183V2JPMWo4VzNaUGY2N01RVjllTlAydm82eHlEV2NVV3pqYXZjV2FSM1l3a1ZrclVLNE80di1kRS13cGJtcElrNDY5U0F2M1hPcmhDdw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T10:10:58Z",
+    "fecha": "2026-12-18T10:12:57.179224+00:00"
+  },
+  {
     "id": "item_1797585485_1",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Coolmuster PDF Creator Pro 2.7.3 gratis para PC",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T19:13:37.971880+00:00"
-  },
-  {
-    "id": "item_1797445083_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Fallece la autora Haruka Kaburagi a cargo de Majingoroshi no Kikan Yūsha",
-    "resumen": "Se confirmó el fallecimiento de la escritora Haruka Kaburagi, lo que marca el cierre definitivo de su popular serie de novelas ligeras.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/author-haruka-kaburagi-dies/.244868",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T18:18:03.166902+00:00"
   }
 ]
