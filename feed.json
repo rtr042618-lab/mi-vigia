@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1797626756_3",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Impulsando el progreso con energía renovable",
+    "resumen": "IEEE analiza los retos y tecnologías clave en la integración de fuentes de energía renovable para abastecer la demanda eléctrica moderna.",
+    "enlace": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T20:45:56.528201+00:00"
+  },
+  {
+    "id": "item_1797626756_2",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Guía de compras LEGO para enero de 2027: ¡Lluvia de nuevos lanzamientos!",
+    "resumen": "Descubre la lista completa de novedades y próximos lanzamientos de sets LEGO programados para llegar a las tiendas.",
+    "enlace": "https://www.thebrickfan.com/lego-january-2027-shopping-guide-new-release-galore/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T20:45:56.528201+00:00"
+  },
+  {
+    "id": "item_1797626756_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA lleva las comunicaciones cuánticas a los cielos",
+    "resumen": "Expertos de la NASA lograron transmitir partículas individuales de luz entre un avión y una estación terrestre para avanzar en redes cuánticas seguras.",
+    "enlace": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T20:45:56.528201+00:00"
+  },
+  {
+    "id": "item_1797626756_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Misión apoyada por la NASA probará tecnologías de propulsor criogénico",
+    "resumen": "Un próximo lanzamiento desde Nueva Zelanda pondrá a prueba la demostración de vuelo LOXSAT para avanzar en la propulsión necesaria para el espacio profundo.",
+    "enlace": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T20:45:56.528201+00:00"
+  },
+  {
     "id": "item_1797616609_2",
     "apartado": "NASA y Espacio",
     "titulo": "La misión Dragonfly de la NASA se prepara para analizar Titán elemento por elemento",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797477393_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime de televisión '¿Te gustaría ser un tanuki?' revela su elenco principal y fecha de estreno para julio de 2027",
-    "resumen": "Nippon Animation anunció que Shōgo Yano y Sayumi Suzushiro protagonizarán la serie, cuyo debut en televisión está previsto para mediados de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T03:16:33.426019+00:00"
-  },
-  {
-    "id": "item_1797471896_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Gal Guardians: Servants of the Dark llegará a Switch 2 en 2027 con cooperativo mejorado",
-    "resumen": "Se confirmó una edición del juego para la sucesora de Nintendo Switch en 2027, la cual incluirá cooperativo local y online utilizando una sola copia.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T01:44:56.760311+00:00"
-  },
-  {
-    "id": "item_1797471896_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Netflix lanza nueva mercancía y colaboraciones oficiales por la temporada final de Stranger Things",
-    "resumen": "Netflix presentó una colección de productos exclusivos y colaboraciones de marca para celebrar el estreno de la quinta y última temporada de la serie.",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkZyZWFJOFlWbkk5MXZTT1BOVkhkd2FuWTFDc1JERlFieDlTUktYTlhhU1VzT3BhT0NIMWRYeWVybWxYQ1psY2lUQTI5eHlzeVBaRzhUaTQ0TkVUVUplNnlzaGJtLWJUQ3JMOHI3cWg1Z29hSjR2ZnNqRHFOX0hnbm1IWWNaQ1U5X000UEViUC1IQU9xWVZaQzkwb2g4WTh3ZVlTbGVfZ3BHaC1aWGpXOUlDY2s?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T01:44:56.760311+00:00"
-  },
-  {
-    "id": "item_1797468558_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Frieren celebra el aniversario de su estreno con una nueva ilustración especial",
-    "resumen": "El aclamado anime conmemora su trayectoria y temática del paso del tiempo publicando arte inédito para deleite de sus seguidores.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1BjX042Q3piamV6ZUR6WElGU214eWFTdXd3Q3lzN1FxV3JHZ3NaaUtmdW15S3JWVHQ4MEQyR0JCT24wN0lsUUlFZmxMN2tGd0pZTG15V184eXh5Y2ZKTFNtVVVRa19VRkdpN3BWQVJGRDM0VWpxaTduMzdrVUZ5aks3UnBqMVIzLVBrZnY0MDJvVnZDZE5rZmdWYTZITEgzYmdGYlNhSjFmNjk0TGJsMTc5M2U1ZnNSOUgydHhCZjN6OWNzS3NzYk1PeVZjRERQcEF5NFA4bnE4VzZMQ3NIMFFwQdIB6AFBVV95cUxQZ1N1OUVNeTNMWm5YM3BaT1A2VFc2T2VDQ3FkanQzdnE4WnNDa0pwOUs4Q1hZVDlOY3Q1T3pPbmttWmlzVWtVUXhEYnV0cXpZUVFPZ043UVE0Nm1DYWdwRzRRaC04YU1JYjlfOW1aeG9LZ1NwNHVJVnVBby1LMVpTTm1YY1lKVDAxaUgxcm80RS1jQ1hvbUJWYndkdVlrdWVudG1PYUZQRFl3YUVaNjBXU2RoRUgwSktQUFFEY2ViWHhKSC1TbXEzVVdVSzlIc1N1Q08za01fYk1RMjNMaFVKQ2FnbFc2WDJW?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T00:49:18.231393+00:00"
   }
 ]
