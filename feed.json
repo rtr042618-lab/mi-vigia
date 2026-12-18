@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797616609_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "La misión Dragonfly de la NASA se prepara para analizar Titán elemento por elemento",
+    "resumen": "Nuevos instrumentos científicos llegan a los laboratorios para el ensamblaje del dron Dragonfly que explorará la luna Titán de Saturno.",
+    "enlace": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T17:56:49.310413+00:00"
+  },
+  {
+    "id": "item_1797616609_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Celebraciones festivas a bordo de la Estación Espacial Internacional",
+    "resumen": "Astronautas de la NASA y de la Agencia Espacial Canadiense posan para un retrato navideño desde el módulo Unity de la EEI.",
+    "enlace": "https://www.nasa.gov/image-article/space-station-festivities/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T17:56:49.310413+00:00"
+  },
+  {
+    "id": "item_1797616609_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala un divertido juego cooperativo para PC con 94% de reseñas positivas",
+    "resumen": "Reclama este aclamado juego cooperativo totalmente gratis en la Epic Games Store para añadirlo a tu biblioteca de PC por tiempo limitado.",
+    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaGI1V0lnbzMtNS1fMnpnbE5fY0Q2dzZRWkxVcTNwTUpuMml6YTVDZGUtRTNleWJRM1hYSDJKSmRKc2c5dFB3cEdEeHR3YWJsa0xoSDBzZEJmeFRZbjJHXzVQWjZSNER3WVE4azNDVTd3WmQ2VkZPT3VZRUd0SHc2SDM0MlpLRzYtcVhqZUtLY25PSDZvUXpydlJEbTZQczFKekxnMVZMc1hYVDVNbWdmTngwRk9xUEFCUVNXUzgtdU42c29iUXh3NndnSkhuSHBkaVZsRlZpM1ozekJWQ0wteExJRENGNTJSRl9kNWQteUlKdTZUSjhraU1CbTJIbDhNb3VFeEQwNFZudw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T17:56:06Z",
+    "fecha": "2026-12-18T17:56:49.310413+00:00"
+  },
+  {
     "id": "item_1797614376_1",
     "apartado": "Anime y mangas",
     "titulo": "The Apothecary Diaries: Horario y enlace para ver el nuevo episodio en Crunchyroll",
@@ -841,39 +874,6 @@
     "titulo": "Frieren celebra el aniversario de su estreno con una nueva ilustración especial",
     "resumen": "El aclamado anime conmemora su trayectoria y temática del paso del tiempo publicando arte inédito para deleite de sus seguidores.",
     "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNY1BjX042Q3piamV6ZUR6WElGU214eWFTdXd3Q3lzN1FxV3JHZ3NaaUtmdW15S3JWVHQ4MEQyR0JCT24wN0lsUUlFZmxMN2tGd0pZTG15V184eXh5Y2ZKTFNtVVVRa19VRkdpN3BWQVJGRDM0VWpxaTduMzdrVUZ5aks3UnBqMVIzLVBrZnY0MDJvVnZDZE5rZmdWYTZITEgzYmdGYlNhSjFmNjk0TGJsMTc5M2U1ZnNSOUgydHhCZjN6OWNzS3NzYk1PeVZjRERQcEF5NFA4bnE4VzZMQ3NIMFFwQdIB6AFBVV95cUxQZ1N1OUVNeTNMWm5YM3BaT1A2VFc2T2VDQ3FkanQzdnE4WnNDa0pwOUs4Q1hZVDlOY3Q1T3pPbmttWmlzVWtVUXhEYnV0cXpZUVFPZ043UVE0Nm1DYWdwRzRRaC04YU1JYjlfOW1aeG9LZ1NwNHVJVnVBby1LMVpTTm1YY1lKVDAxaUgxcm80RS1jQ1hvbUJWYndkdVlrdWVudG1PYUZQRFl3YUVaNjBXU2RoRUgwSktQUFFEY2ViWHhKSC1TbXEzVVdVSzlIc1N1Q08za01fYk1RMjNMaFVKQ2FnbFc2WDJW?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T00:49:18.231393+00:00"
-  },
-  {
-    "id": "item_1797468558_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Suppli de Mari Okazaki tendrá un capítulo secuela especial en colaboración con Uber Eats",
-    "resumen": "La obra de romance y drama laboral regresa con un capítulo autoconclusivo ambientado tras los eventos originales para una campaña comercial.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T00:49:18.231393+00:00"
-  },
-  {
-    "id": "item_1797468558_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Actualización de Perseverance: 30 científicos, dos mapas y el borde de un cráter",
-    "resumen": "El equipo del rover Perseverance detalla cómo geólogos y cartógrafos diseñaron mapas de contexto para guiar el ascenso por el borde del cráter Jezero en Marte.",
-    "enlace": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T00:49:18.231393+00:00"
-  },
-  {
-    "id": "item_1797468558_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Filtración revela los posibles 18 juegos gratis de Navidad en Epic Games Store",
-    "resumen": "Reportes y filtraciones señalan que títulos como Assassin’s Creed Mirage y Star Wars Jedi: Survivor podrían regalarse durante la campaña navideña de Epic Games.",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbHRNX2I3RnR0RldPdlNpMUxyTWpvMnpBLTJ1b3ZVN1lIU3p5RzFkLWJtTUU5OWNpWHFyM1ByYjFvcDBXQjRoQ0FLbEQ4TzFleFVZdVdLWEJQLUhCUkpBOUVCQjlwT3ltYXVQbTBsblhaTlVyaENES0txWXQ3WHBrZm92Yk1FY2xaQ05jQmFRSUlfT0hmMmNTalRfOFNVYWZ4d1g4bWttblN3UHZBTUdBcEN5bWpETm01MzI0WTBsOER4Z29QUUxqTGZpZE41aGJmMFZKZA?oc=5",
     "urgente": false,
     "cupon": "",
     "expira": "",
