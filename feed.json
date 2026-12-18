@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797604730_1",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Por qué Tonga apuesta por la energía de volcanes submarinos",
+    "resumen": "Tonga explora el aprovechamiento de la energía geotérmica proveniente de volcanes submarinos para abastecer su red eléctrica.",
+    "enlace": "https://spectrum.ieee.org/tonga-offshore-geothermal",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T14:38:50.375980+00:00"
+  },
+  {
+    "id": "item_1797604730_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Aumenta la evidencia: El telescopio Webb de la NASA detalla algunas de las primeras estrellas del universo",
+    "resumen": "El telescopio James Webb captó indicios de las primeras estrellas prístinas del universo, formadas solo por hidrógeno y helio.",
+    "enlace": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T14:38:50.375980+00:00"
+  },
+  {
     "id": "item_1797588777_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Steam ofrece 12 juegos gratis para PC antes de las rebajas de Navidad",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T20:30:50.963215+00:00"
-  },
-  {
-    "id": "item_1797448417_1",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Celebrando a los campeones del desafío IEEE Future Tech Explorers",
-    "resumen": "Reconocimiento a los equipos ganadores del certamen tecnológico juvenil organizado por el IEEE. Explora los proyectos ganadores y sus innovaciones en el enlace.",
-    "enlace": "https://spectrum.ieee.org/2026-ieee-future-tech-explorers",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T19:13:37.971880+00:00"
-  },
-  {
-    "id": "item_1797448417_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Los 5 mejores sets de LEGO de 2026 según The Brick Fan",
-    "resumen": "Un repaso y selección con los cinco sets de LEGO más destacados lanzados a lo largo del año 2026. Puedes consultar el listado completo y sus detalles en el artículo.",
-    "enlace": "https://www.thebrickfan.com/the-brick-fan-top-5-lego-sets-of-2026/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T19:13:37.971880+00:00"
   }
 ]
