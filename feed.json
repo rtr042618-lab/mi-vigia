@@ -1,5 +1,82 @@
 [
   {
+    "id": "item_1797609795_6",
+    "apartado": "NASA y Espacio",
+    "titulo": "LEAP: microrobots saltadores para explorar la luna Encélado",
+    "resumen": "Proyecto de pequeños robots rodantes y saltadores diseñados para desplazarse en entornos de microgravedad y analizar los géiseres de Encélado.",
+    "enlace": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
+    "id": "item_1797609795_5",
+    "apartado": "NASA y Espacio",
+    "titulo": "MAGGIE: avión solar de despegue vertical para explorar Marte",
+    "resumen": "Diseño de una aeronave eléctrica de alta eficiencia capaz de volar grandes distancias en la tenue atmósfera marciana impulsada por energía solar.",
+    "enlace": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
+    "id": "item_1797609795_4",
+    "apartado": "NASA y Espacio",
+    "titulo": "The Ribbon: vela solar sin estructura para estudiar los polos del Sol",
+    "resumen": "Propuesta de una vela difractiva flexible que elimina las restricciones mecánicas tradicionales para posicionar observatorios en los polos solares.",
+    "enlace": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
+    "id": "item_1797609795_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "Misión de retorno de muestras de la atmósfera de Venus para astrobiología",
+    "resumen": "Estudio conceptual financiado por la NASA para recolectar y analizar partículas de las densas nubes de Venus en busca de biofirmas.",
+    "enlace": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
+    "id": "item_1797609795_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA premia 11 conceptos aeroespaciales innovadores del programa NIAC",
+    "resumen": "La agencia espacial financia propuestas futuristas que van desde terapias contra la radiación espacial hasta nuevas sondas de exploración planetaria.",
+    "enlace": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
+    "id": "item_1797609795_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Extensión gratuita para reclamar automáticamente juegos de Epic y Steam",
+    "resumen": "Conoce esta herramienta para navegadores que añade a tu biblioteca los juegos gratuitos que regalan periódicamente Epic Games y Steam.",
+    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVlyTnJNdXBMMUVFb2F0VklncXdGSE1ZRXEyRDQ0a1FKMzdGR21LQkFxSklmaFhOdmo4VmdpWUtFT2xlTVpVVy1Zd1dJQ3YyT1VuV0tVRlcwMEhLbjlBQzMyZFlrWTc5NlBhQkM3N2tXb3Z1ZnIzZnZ4QVFuWW9QZTUtM3JmY0xnU0xWR0hZNkI0LWRqUmRQbFpFQlNXMzJNaGZ6cXIxeWRVcHRzRXpodUc3cUdmeDBGbmE0aU8xc0RuNWpmSGp1YXNPMWxWZElVYW1kc3RhSHl1d0hlSmFHdlFTWlRYdw?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
+    "id": "item_1797609795_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "¡Juego gratis en Epic Games! Reclama PlateUp!",
+    "resumen": "Consigue gratis para siempre este divertido juego cooperativo de cocina y gestión de restaurantes directamente en la Epic Games Store.",
+    "enlace": "https://store.epicgames.com/es-MX/p/plateup-a99631",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T16:00:00.000Z",
+    "fecha": "2026-12-18T16:03:14.915990+00:00"
+  },
+  {
     "id": "item_1797604730_1",
     "apartado": "Ingenieria y Robotica",
     "titulo": "Por qué Tonga apuesta por la energía de volcanes submarinos",
@@ -801,82 +878,5 @@
     "cupon": "",
     "expira": "2026-12-23T23:27:40Z",
     "fecha": "2026-12-16T23:27:53.030075+00:00"
-  },
-  {
-    "id": "item_1797457651_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "El telescopio espacial Roman de la NASA revelará sus primeras imágenes: ¡reclama tu píxel gratis!",
-    "resumen": "La NASA presenta las primeras vistas panorámicas del universo captadas por el telescopio Roman y te permite participar gratis reclamando tu propio píxel del espacio a través de su web.",
-    "enlace": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T21:47:25Z",
-    "fecha": "2026-12-16T21:47:31.148576+00:00"
-  },
-  {
-    "id": "item_1797455516_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Chama estrena un nuevo manga basado en las novelas ligeras de Shinkoshoto",
-    "resumen": "Se lanzó oficialmente la adaptación a manga de la historia del sabio más fuerte expulsado en plataformas editoriales niponas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T21:11:56.279513+00:00"
-  },
-  {
-    "id": "item_1797455516_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Prepa en línea SEP 2026: Fechas clave y requisitos de la nueva convocatoria",
-    "resumen": "Conoce los plazos y documentos necesarios para registrarte en el bachillerato gratuito a distancia de la SEP.",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON2lmbmtoQXgtd0JJVkNWU1FhcnMxMGlacWxsc2VPczRNQ1g2d0dkSmJjZmFuUlRScmY0MmFLTEhMcUk3UUJoMlhZNkx3NXNiWkZMSkxlZThxNmRyZlo4cHhBcEVIRUhVOFBKTXFxelpXeWpkZG85TC10SThid0NQQXFiTTRHa1lZV0pKV193VkptaVA5OVFxUTAyWk5STjJiRXhJc2Z3SW5nTXNobVZ2T18zTGcxUQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T21:11:56.279513+00:00"
-  },
-  {
-    "id": "item_1797455516_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala varios juegos por Navidad: uno desaparece mañana",
-    "resumen": "Reclama los juegos gratuitos directamente en la Epic Games Store desde tu cuenta antes de que expire la rotación diaria.",
-    "enlace": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeW91WGU2aVlZbGVGc3ZDWmgtX0RrS1QwVllPTXdOZjRjcTlXSFFyU1JNVzNRalh6N2JZeDdxWWQ2RFhkZTdzUS10cWZKdkV1Tng5V1RDX1RjWFRwMVZnNE55WXFXTFVITnA3TElwMmdnaUtNM3FRTkpIYkxJVVVfYWNkMG9xWm0xanNNMGZyeF9USHVJSGF5UFozeWctc25GZnJNRHphTTY?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-17T21:10:59Z",
-    "fecha": "2026-12-16T21:11:56.279513+00:00"
-  },
-  {
-    "id": "item_1797453050_2",
-    "apartado": "Anime y mangas",
-    "titulo": "K Manga incorpora la serie 'Aging Villainess Seeks Precious Grandchild'",
-    "resumen": "La plataforma digital K Manga suma a su catálogo la obra de Reach Asō para su lectura en línea.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T20:30:50.963215+00:00"
-  },
-  {
-    "id": "item_1797453050_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Koei Tecmo anuncia el videojuego Romance of the Three Kingdoms 15",
-    "resumen": "Se revela la nueva entrega de la aclamada saga de estrategia para conmemorar su 40 aniversario.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T20:30:50.963215+00:00"
-  },
-  {
-    "id": "item_1797453050_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "BioSCape: Monitoreo de la biodiversidad mediante satélites de la NASA",
-    "resumen": "Documental que muestra la campaña aerotransportada de la NASA en Sudáfrica para estudiar la biodiversidad local desde el espacio.",
-    "enlace": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T20:30:50.963215+00:00"
   }
 ]
