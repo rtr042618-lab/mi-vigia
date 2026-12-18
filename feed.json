@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797632888_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala un nuevo juego por Navidad: roguelite gratis solo por 24 horas",
+    "resumen": "Epic Games Store ofrece un nuevo juego gratis por tiempo limitado en su promoción navideña. Reclámalo directamente desde la tienda para añadirlo a tu biblioteca para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFBFNFFJWXgyWXo5ekNwVlhMRjYxbVMzYTZqTXdzc3huSFZXN2daOG1hZ25KRnN6T1NUbHdGeElneV9MQ1JkYTAwMjJNaEVwRW80dzkxQ3BSendjODVrQUFmeXluQWg0ckNzX2YtRW1zOVJWb2xXSVFaeVVZanV0d1BLeWdGY3ExQ0dUdHgxbE5JTkdUanRPMjZVTlNPak1xY1FROUhMd2tZRjB1OHVQcnVRbUFQdw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-19T22:27:23Z",
+    "fecha": "2026-12-18T22:28:07.777101+00:00"
+  },
+  {
     "id": "item_1797626756_3",
     "apartado": "Ingenieria y Robotica",
     "titulo": "Impulsando el progreso con energía renovable",
@@ -863,17 +874,6 @@
     "titulo": "La última fotografía del satélite Terra de la NASA",
     "resumen": "El histórico satélite se despidió capturando el delta del río Misisipi tras casi 27 años de monitoreo ambiental.",
     "enlace": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797491442_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto Astronómica del Día: Gemínidas entre nogales de invierno",
-    "resumen": "La NASA comparte una espectacular fotografía de la lluvia de meteoros Gemínidas cruzando el cielo nocturno invernal.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
     "urgente": false,
     "cupon": "",
     "expira": "",
