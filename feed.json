@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1797582658_7",
+    "apartado": "NASA y Espacio",
+    "titulo": "Una vista dorada del planeta azul",
+    "resumen": "Fotografías de despedida de la Tierra capturadas por una nave de la misión ESCAPADE tras realizar una maniobra de asistencia gravitacional rumbo a Marte.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582658_6",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen Astronómica del Día: Par de lentes candidatas a GRB",
+    "resumen": "Fotografía astronómica y análisis científico de una probable lente gravitacional vinculada a un brote de rayos gamma. Consulta la imagen y su explicación en el portal de la NASA.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582658_5",
+    "apartado": "NASA y Espacio",
+    "titulo": "Actualización de Perseverance: El grafitero marciano",
+    "resumen": "Artículo sobre cómo el rover Perseverance utiliza su herramienta de abrasión para raspar rocas marcianas y analizarlas. Disponible para lectura abierta en el blog de la NASA.",
+    "enlace": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582658_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Programa E-Degree de Machine Learning para principiantes absolutos (90% de descuento)",
+    "resumen": "Programa de formación estructurado para iniciarse en inteligencia artificial y aprendizaje automático. Inscríbete con descuento especial accediendo a la oferta.",
+    "enlace": "https://sharewareonsale.com/s/the-machine-learning-for-absolute-beginners-e-degree-program-90-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T08:29:01Z",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582658_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete integral de Hacking Ético y Pruebas de Penetración (83% de descuento)",
+    "resumen": "Formación de 46 horas para principiantes sobre ciberseguridad, amenazas y pentesting. Disponible por tiempo limitado con rebaja directa en la web.",
+    "enlace": "https://sharewareonsale.com/s/the-2021-all-in-one-ethical-hacking-penetration-testing-bundle-98-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T08:29:01Z",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582657_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Degoo Premium: Plan de respaldo de 10 TB de por vida (90% de descuento)",
+    "resumen": "Consigue 10 TB de almacenamiento vitalicio en la nube con cifrado avanzado y respaldo con IA. Adquiérelo con descuento masivo temporal a través del enlace.",
+    "enlace": "https://sharewareonsale.com/s/degoo-premium-lifetime-10tb-backup-plan-97-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T08:29:01Z",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582657_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "G Cloud Mobile Backup: Almacenamiento ilimitado por 3 años (74% de descuento)",
+    "resumen": "Servicio de copia de seguridad integral para dispositivos móviles con capacidad ilimitada durante tres años. Aprovecha el descuento accediendo a la tienda en línea.",
+    "enlace": "https://sharewareonsale.com/s/g-cloud-mobile-backup-unlimited-storage-plan-3-year-subscription-74-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T08:29:01Z",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
+    "id": "item_1797582657_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Degoo Premium: Plan de respaldo de 1 TB de por vida (62% de descuento)",
+    "resumen": "Almacenamiento seguro en la nube impulsado por IA con 1 TB de capacidad vitalicia. Accede a la oferta promocional desde el enlace antes de que termine el plazo.",
+    "enlace": "https://sharewareonsale.com/s/degoo-premium-lifetime-3tb-backup-plan-95-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T08:29:01Z",
+    "fecha": "2026-12-18T08:30:57.317633+00:00"
+  },
+  {
     "id": "item_1797567294_0",
     "apartado": "Anime y mangas",
     "titulo": "Sakamoto Days: La segunda temporada estrena nuevo tráiler y fecha de lanzamiento",
@@ -790,93 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-16T17:47:20.437978+00:00"
-  },
-  {
-    "id": "item_1797443240_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de Even the Student Council Has Its Holes! - Episodio 10",
-    "resumen": "Crítica y resumen del décimo episodio de la serie centrada en el consejo estudiantil.",
-    "enlace": "https://www.animenewsnetwork.com/review/even-the-student-council-has-its-holes/episode-10/.244867",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T17:47:20.437978+00:00"
-  },
-  {
-    "id": "item_1797443240_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de DanMachi: novela ligera volumen 20",
-    "resumen": "Análisis crítico y detalles temáticos del vigésimo volumen de la novela ligera '¿Qué tiene de malo intentar ligar en una mazmorra?'.",
-    "enlace": "https://www.animenewsnetwork.com/review/is-it-wrong-to-try-to-pick-up-girls-in-a-dungeon/volume-20/.243525",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T17:47:20.437978+00:00"
-  },
-  {
-    "id": "item_1797443240_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "La vista lejana de los océanos terrestres impulsa la búsqueda de mundos habitables",
-    "resumen": "Científicos prueban técnicas para detectar océanos en exoplanetas usando reflejos de luz captados por OSIRIS-APEX.",
-    "enlace": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T17:47:20.437978+00:00"
-  },
-  {
-    "id": "item_1797443240_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "OSIRIS-APEX fotografía la Tierra a la distancia",
-    "resumen": "La nave espacial OSIRIS-APEX capturó imágenes de la Tierra durante su trayectoria. Es una noticia de divulgación científica sin promociones activas.",
-    "enlace": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T17:47:20.437978+00:00"
-  },
-  {
-    "id": "item_1797437848_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña: 'Nia Liston: The Merciless Maiden' - Episodio 11",
-    "resumen": "Análisis del penúltimo capítulo de la temporada, destacando los preparativos para el torneo y los momentos clave de la trama.",
-    "enlace": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-11/.244846",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Entrevista: 'Tank Chair', acción pop-punk con un gran corazón",
-    "resumen": "Charla con el autor Manabu Yashiro y el equipo de dirección sobre el concepto visual y emocional detrás del manga postapocalíptico.",
-    "enlace": "https://www.animenewsnetwork.com/interview/2026-12-16/tank-chair-is-pop-punk-action-with-a-heart-of-gold/.244220",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_6",
-    "apartado": "Anime y mangas",
-    "titulo": "'Midori no Makibao' anuncia un nuevo proyecto de anime para primavera de 2027",
-    "resumen": "Para conmemorar el 30 aniversario del anime clásico, la franquicia estrenará una nueva producción animada en la primavera de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_5",
-    "apartado": "Anime y mangas",
-    "titulo": "La novela ligera 'Ochikobore Eishi Minarai no Shōnen' tendrá adaptación al anime",
-    "resumen": "Se anunció oficialmente que la popular novela de acción y fantasía escrita por Masai contará con una versión animada para televisión.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
   }
 ]
