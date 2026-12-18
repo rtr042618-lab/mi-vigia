@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797638202_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "NASA publica convocatoria para asociaciones de tecnología SmallSat e innovaciones en etapas iniciales",
+    "resumen": "La NASA ha abierto la solicitud ESI26-STP para financiar y desarrollar proyectos de satélites pequeños en colaboración institucional. Puedes consultar los requisitos y detalles en su portal oficial.",
+    "enlace": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T23:56:42.745144+00:00"
+  },
+  {
     "id": "item_1797636397_0",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Ashampoo UnInstaller 16 gratis (100% de descuento)",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797491442_2",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Regalo con compra de LEGO Harry Potter: Regresa Borgin y Burkes (40695) a la tienda oficial",
-    "resumen": "Obtén gratis este set exclusivo de la Red Flu realizando compras clasificadas en LEGO Shop por tiempo y existencias limitadas.",
-    "enlace": "https://www.thebrickfan.com/lego-harry-potter-borgin-and-burkes-floo-network-40695-gwp-returns-on-lego-shop/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T07:05:04Z",
     "fecha": "2026-12-17T07:10:42.408667+00:00"
   }
 ]
