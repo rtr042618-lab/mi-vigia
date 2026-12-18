@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797614376_1",
+    "apartado": "Anime y mangas",
+    "titulo": "The Apothecary Diaries: Horario y enlace para ver el nuevo episodio en Crunchyroll",
+    "resumen": "Consulta los detalles de emisión, fecha y plataforma disponible para ver el episodio 12 de la serie en streaming.",
+    "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNV3dZajRJaEdiN3BhaWhwalpJTjhTTUpfQUxxSUVldkxJemU2aDVCSi1ZeVFXaU1jVzB1UTJ0U0pLeW51RUw3ZWl5dWNNZk1mUGp2ZFVrbnAzWGVPQzg3UTZDQ0c1UnRFMklqRnUtNTdzOEtIdmV3YjJrZElpVXdqdUR3YndXR2NveFBuR20yQkZLUmR3b1BodkZXRWJrSTdZTDVBV3ZlX2d0VEhzd3F5MVhTdmdvVF9ZdXVHcGlfb0FQRUpxajJmaGlkS2h6amxNQ1dhcXlZbmVIT2dKYW1pR2JSZWtVbXUyUkJfLU5YXzJRRTBHMEZiemR1OVR5QTM5ZDR3SlI4dzlEUXlOZ3RhOQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T17:19:36.822040+00:00"
+  },
+  {
+    "id": "item_1797614376_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Oficina de Tecnología de Ciencias de la Tierra de la NASA (ESTO)",
+    "resumen": "Descubre cómo este programa de la NASA financia e impulsa nuevas tecnologías para monitorear y comprender los sistemas de nuestro planeta.",
+    "enlace": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T17:19:36.822040+00:00"
+  },
+  {
     "id": "item_1797612000_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Epic Games Store regala hoy un juego cooperativo de gestión de restaurantes",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T00:49:18.231393+00:00"
-  },
-  {
-    "id": "item_1797463673_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El autor de The Rising of the Shield Hero estrena un nuevo manga",
-    "resumen": "Yusagi Aneko presenta su nueva obra Gacha kara Hajimeru Gendai Dungeon junto a los artistas Ena Shirakaba y Butakara.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T23:27:53.030075+00:00"
-  },
-  {
-    "id": "item_1797463673_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Taiyo Matsumoto estrena el nuevo manga Mukashi no Hanashi",
-    "resumen": "El reconocido autor de Ping Pong estrena su nueva serie titulada Mukashi no Hanashi Series: Ai no Eigatachi.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T23:27:53.030075+00:00"
   }
 ]
