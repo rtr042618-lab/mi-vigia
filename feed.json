@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797567294_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Sakamoto Days: La segunda temporada estrena nuevo tráiler y fecha de lanzamiento",
+    "resumen": "Se ha revelado un nuevo adelanto y la fecha oficial de estreno para la segunda temporada del popular anime Sakamoto Days.",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOElreU0zd0E3bTQ3dXN3ZXBmREpqdC0xNmozM0s1d252bzhpeEU0endjN1lvTlJxRzExZTZpNnZjSWxLRXhPcHJ0NGJUaTVXSWxpNXBjVV93eWdUX24tM2J5X0kyWVdVZ0RVaEhiWDJnc2RpdjA5UWtTUWVUbV9pX3BlRHY2VEFVd0c2dGlfYTJiREloNW1ZX1JxdlpUYTlrRGpMMnlmMUNESnhJd3laX3RRWjJoZWlM?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T04:14:54.962319+00:00"
+  },
+  {
     "id": "item_1797564350_0",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Cómo descargar desde MEGA sin límite de 5 GB usando una VPN",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_4",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Último día para conseguir el set LEGO Farol Navideño de Jengibre (40904)",
-    "resumen": "Regalo promocional exclusivo de LEGO por compras que cumplan el importe mínimo. Reclámalo antes de que finalice la promoción en la tienda oficial de LEGO.",
-    "enlace": "https://www.thebrickfan.com/last-day-for-lego-creator-festive-gingerbread-lantern-40904-gwp/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-17T16:15:54Z",
     "fecha": "2026-12-16T16:17:28.183602+00:00"
   }
 ]
