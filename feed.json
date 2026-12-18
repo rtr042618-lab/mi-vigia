@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797556024_2",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Revelado el nuevo set promocional LEGO: Año de la Cabra (50028)",
+    "resumen": "Primeras imágenes del próximo set temático de regalo por compra (GWP) de LEGO para celebrar el Año de la Cabra. Revisa los detalles del futuro set exclusivo a través del enlace de The Brick Fan.",
+    "enlace": "https://www.thebrickfan.com/lego-year-of-the-goat-50028-gwp-revealed/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T01:07:04.006455+00:00"
+  },
+  {
+    "id": "item_1797556024_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Blog de Curiosity (Sols 5097–5103): Capas escamosas y guijarros oscuros en Marte",
+    "resumen": "Reporte de avances geológicos del rover Curiosity en Marte y despedida del orbitador Mars Odyssey tras años de retransmisión de datos. Accede gratis al artículo completo en la web de ciencia de la NASA.",
+    "enlace": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T01:07:04.006455+00:00"
+  },
+  {
+    "id": "item_1797556024_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Líderes de la NASA y Gene Kranz debatirán sobre el control de misión para la base lunar",
+    "resumen": "Charla en vivo donde la NASA y el legendario director Gene Kranz compartirán la visión operativa del programa Artemis. Podrás seguir la transmisión en directo desde los canales oficiales de la NASA.",
+    "enlace": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-18T01:07:04.006455+00:00"
+  },
+  {
     "id": "item_1797544811_2",
     "apartado": "NASA y Espacio",
     "titulo": "Convocatoria abierta de la NASA para enviar nombres al espacio rumbo a Saturno",
@@ -841,39 +874,6 @@
     "titulo": "El telescopio Hubble de la NASA capta una estrella en explosión",
     "resumen": "El telescopio espacial capturó una impresionante supernova que ayuda a medir la constante de Hubble y la expansión del universo.",
     "enlace": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "De contratista a funcionario: La NASA da la bienvenida a Micah Jones",
-    "resumen": "Conoce la historia del especialista encargado de la tubería e integración de componentes para cohetes en el Centro Espacial Stennis.",
-    "enlace": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Windows Speed Tuner gratis por tiempo limitado (100% de descuento)",
-    "resumen": "Herramienta para optimizar el rendimiento de Windows reduciendo servicios y liberando RAM. Obtén tu licencia gratuita directamente en la web de SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/free-windows-speed-tuner-100-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T16:15:54Z",
-    "fecha": "2026-12-16T16:17:28.183602+00:00"
-  },
-  {
-    "id": "item_1797437848_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Filtrada la lista de juegos gratis de Navidad 2026 en Epic Games Store",
-    "resumen": "Se filtraron los títulos que regalará Epic Games Store durante la temporada navideña. Revisa los detalles de la lista a través de la noticia.",
-    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ2ctSDdPaVItTk1UR0MyRTl4aXJxX1JIdWFjbVJpWlkzSjdjM2NQUTdTcldfd085X2pFek8tNldwVTZrVnVPeGZzTTUtRGxsU2MzeHRZcHJ2VmVnVHJELVpycEkxSzJtaGpVNGF0eTBTXy1aT0FwNFNfRTVHd2FtX1ZJNHg2cWYzZjZBdHBWWlNOMmltMDFyT3M4RjA3UzFHQWpsTFI5N0t0NUhjWVExbzRSS2tORk04NDZBQnNTMzljbGQtZHJyeA?oc=5",
     "urgente": false,
     "cupon": "",
     "expira": "",
