@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797697726_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Un juego gratis al día en Epic Games: hoy 1000xRESIST",
+    "resumen": "Epic Games Store regala hoy 1000xRESIST solo durante 24 horas. Inicia sesión en tu cuenta de Epic para añadirlo gratis a tu colección.",
+    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RZzlIN1pMczRFbDJYMGZoTnFiWml3SUs2UTd0dlNEOXhiMEk3X3JsT0gzOFJIUUpYYnVxTEtRbG5vSXJhMFFVNzdBTk1iTGJyNURJMGY2VmRYQmtiM3VPc3pPTnJfNDZTTDRtd0s0SDhxRS1za29DRHNB?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-20T16:00:00.000Z",
+    "fecha": "2026-12-19T16:28:45.840713+00:00"
+  },
+  {
+    "id": "item_1797697726_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Tercer juego misterioso gratis por Navidad en Epic Games Store",
+    "resumen": "Epic Games activa su nuevo juego gratuito por tiempo limitado de 24 horas como parte de su campaña navideña. Consíguelo directamente desde su tienda.",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbU14SDM2SUp4UmpyRVRWRDN0NE54T1MtVlFlTVdXbE1oUFJlZXg3cEtReVJEZnBWY0p6QzIzancwZTQwUXJqdUZidUV6RjU0S29kWVNsQWVqYWswT1NVUFVmTno1SWk1VmtXazNFTjR6ZzZDSDJxbmVyTWQ3X0ZoTlpNZFpBTWQ1bWItc1lqaWYtU1RPa3h2enlPSkcydGdUTUk0dnJkRHpRRFk3YU53?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-20T16:00:00.000Z",
+    "fecha": "2026-12-19T16:28:45.840713+00:00"
+  },
+  {
+    "id": "item_1797697726_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "1000xRESIST gratis en Epic Games Store",
+    "resumen": "Reclama gratis la aclamada aventura narrativa de ciencia ficción 1000xRESIST en la Epic Games Store y quédatelo para siempre en tu biblioteca.",
+    "enlace": "https://store.epicgames.com/es-MX/p/1000xresist-fd0537",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-20T16:00:00.000Z",
+    "fecha": "2026-12-19T16:28:45.840713+00:00"
+  },
+  {
     "id": "item_1797695942_0",
     "apartado": "Libros y Juguetes",
     "titulo": "Actualización de LEGO Ideas del 19 de diciembre",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T10:27:57.797066+00:00"
-  },
-  {
-    "id": "item_1797500639_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Trails Beyond the Horizon II llegará en 2027 para PS5, Switch 2 y PC",
-    "resumen": "Falcom anuncia la nueva entrega de la saga para 2027, junto con futuros remakes de 'Trails in the Sky the 3rd' y 'Trails from Zero'.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/trails-beyond-the-horizon-ii-game-debuts-in-2027-for-ps5-switch-2-pc/.244918",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T09:43:59.345476+00:00"
-  },
-  {
-    "id": "item_1797500639_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Mera×Death: Shinigami to Boku no Ijō na Koi' revela al artista de su tema de cierre",
-    "resumen": "El artista Kvi Baba interpretará la canción 'Shinu Kurai ni' como tema de cierre para la nueva serie animada de la franquicia Monster Strike.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/monster-strike-franchise-mera-death-shinigami-to-boku-no-ijo-na-koi-tv-anime-reveals-ending-theme-/.244859",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T09:43:59.345476+00:00"
-  },
-  {
-    "id": "item_1797497977_6",
-    "apartado": "Anime y mangas",
-    "titulo": "La película de anime de Los diarios de la boticaria debuta en el 2.º puesto en taquilla",
-    "resumen": "El nuevo largometraje debuta con fuerza en los cines japoneses, mientras Godzilla Minus Zero mantiene el tercer lugar en recaudación.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/the-apothecary-diaries-anime-film-opens-at-no.2-godzilla-minus-zero-stays-at-no.3/.244810",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T08:59:37.223889+00:00"
   }
 ]
