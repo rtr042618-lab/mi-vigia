@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797717305_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue gratis por tiempo limitado el nuevo juego multijugador de los creadores de Vampire Survivors",
+    "resumen": "Los creadores de Vampire Survivors lanzan un nuevo título multijugador que puedes descargar gratis por tiempo limitado. Reclámalo cuanto antes a través del enlace antes de que pase a ser de pago.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFQzUWpMcTJYbDVIQzdqRkhwbVdrR3kzY1FXbHl4NWZEWjdPODZMLVF6bFVaWVlEQUh6VEd2ODUxLVpHUW5VXzk3VEVTY21HSHVsckdlVVlQUjh2ZGRhZmJuWFFOMVJKQUcyUF9NLVJTZVR4MFFfa0owRGY2S05nQlpXRzcyTXhDZjZXM2Y2eXlyV0FGYl9keHNQem5tVURTRVJia0Y4Mzg1dklkQkJiN3hHZmlMNlM4c2tnY21DT3R1eUROUi10MlRaUFZWSEE0VUhhZE0zLTJRRWczeDEyWWZR?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-22T21:54:58Z",
+    "fecha": "2026-12-19T21:55:05.017214+00:00"
+  },
+  {
     "id": "item_1797715360_0",
     "apartado": "Ingenieria y Robotica",
     "titulo": "California obliga a las grandes tecnológicas a etiquetar contenidos para revelar deepfakes",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T13:40:48.177957+00:00"
-  },
-  {
-    "id": "item_1797508160_1",
-    "apartado": "Anime y mangas",
-    "titulo": "La película de anime 'Cherry and Virgin' anuncia su fecha de estreno para el 19 de marzo en un nuevo tráiler",
-    "resumen": "El premiado filme animado presentó un nuevo adelanto promocional revelando que llegará a los cines el próximo 19 de marzo.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T11:49:20.173125+00:00"
   }
 ]
