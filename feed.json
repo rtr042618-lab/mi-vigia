@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797661039_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: Panorama estenopeico mediante solarigrafía",
+    "resumen": "La Imagen Astronómica del Día de la NASA presenta un fascinante panorama del recorrido solar capturado con una cámara estenopeica. Puedes contemplar la imagen y su explicación científica directamente en el portal oficial de la NASA.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-19T06:17:19.321960+00:00"
+  },
+  {
     "id": "item_1797652180_0",
     "apartado": "NASA y Espacio",
     "titulo": "Datos de rendimiento de las pruebas del banco de ala basculante (TWTR1) de la NASA",
@@ -863,17 +874,6 @@
     "titulo": "Chun-Li de Street Fighter 6 y Cure Answer de Precure colaboran en un video de baile",
     "resumen": "Capcom y Toei Animation se unen en un simpático crossover donde ambos personajes intercambian poses y coreografías.",
     "enlace": "https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797491442_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Galaxy Express 999 presenta nueva imagen visual y cover musical por GODIEGO",
-    "resumen": "La emblemática obra de ciencia ficción conmemora su próxima producción con una reinterpretación de su clásico tema.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
     "urgente": false,
     "cupon": "",
     "expira": "",
