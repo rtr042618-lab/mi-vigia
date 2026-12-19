@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797706093_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Oferta en Walmart para el set LEGO Icons de la Máquina del Tiempo de Volver al Futuro (10300)",
+    "resumen": "Consigue una bonificación de Walmart Cash al adquirir el emblemático set del DeLorean de Volver al Futuro a través de la tienda en línea de Walmart.",
+    "enlace": "https://www.thebrickfan.com/lego-icons-back-to-the-future-time-machine-10300-walmart-cash-deal/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-19T18:48:13.338980+00:00"
+  },
+  {
+    "id": "item_1797706093_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Los creadores de Vampire Survivors regalan por sorpresa su nuevo juego inspirado en Crash Bash",
+    "resumen": "Poncle ofrece gratis por tiempo limitado su nuevo título de fiesta. Puedes reclamarlo sin costo directamente en la plataforma indicada antes de que finalice la promoción.",
+    "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSXJDdERFakhIOGVwSHFrX1lPMGhUM2l6bV9QSVlZakFkYldIZUVpdEJBd1Y3WVV3TnhFYWNpZlZySllzX2R5NGMzNl81WGpaaWFIM2xMc2JIY2o2dkZpbWJnNlJWeHBKbjJPOVR0TTM4TjZ4MDJoUEE2WFc5dk81ZUlsN1ZhNXk3VjE0MWtpU3dSSDRha2ZnSzg2QW12bjFJdWVMQml4bVVkX0VueVpOUjk0Nzhtb0R0VS1nVzMxckFDcjlOMllCMkZWNS03NW5xaUpEVXVVMlRmODhyNTlILWV3UW1tWjhyM3lIQWtVZ3NmTFItSTE2eDRRVnNJNE05XzZZbnhHVFJDLXcxWWc?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-20T18:47:20Z",
+    "fecha": "2026-12-19T18:48:13.338980+00:00"
+  },
+  {
     "id": "item_1797701882_0",
     "apartado": "Cursos y Software Gratis",
     "titulo": "AOMEI Backupper Home (Gratis con 100% de descuento)",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T11:49:20.173125+00:00"
-  },
-  {
-    "id": "item_1797503277_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Monogatari Series Off & Monster Season estrena video con adelanto de su nuevo episodio",
-    "resumen": "Se publica un avance del episodio previsto para el 31 de diciembre, que contará con tema de apertura de Eri Kitamura.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/monogatari-off-and-monster-season-anime-new-episode-previewed-in-video/.244920",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T10:27:57.797066+00:00"
-  },
-  {
-    "id": "item_1797503277_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'Star Tripper' de Sakana Sakatsuki tendrá anime de televisión en 2027",
-    "resumen": "La obra de ciencia ficción será adaptada por el estudio Ajiado y contará con Megumi Han en el papel principal.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T10:27:57.797066+00:00"
   }
 ]
