@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797715360_0",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "California obliga a las grandes tecnológicas a etiquetar contenidos para revelar deepfakes",
+    "resumen": "Nuevas normativas en California exigirán identificar y etiquetar el contenido multimedia generado por inteligencia artificial. Consulta los detalles de la ley en el enlace.",
+    "enlace": "https://spectrum.ieee.org/california-deepfake-law",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-19T21:22:40.382658+00:00"
+  },
+  {
     "id": "item_1797706093_1",
     "apartado": "Libros y Juguetes",
     "titulo": "Oferta en Walmart para el set LEGO Icons de la Máquina del Tiempo de Volver al Futuro (10300)",
@@ -863,17 +874,6 @@
     "titulo": "La película de anime 'Cherry and Virgin' anuncia su fecha de estreno para el 19 de marzo en un nuevo tráiler",
     "resumen": "El premiado filme animado presentó un nuevo adelanto promocional revelando que llegará a los cines el próximo 19 de marzo.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/cherry-and-virgin-anime-film-reveals-march-19-opening-in-trailer/.244921",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T11:49:20.173125+00:00"
-  },
-  {
-    "id": "item_1797508160_0",
-    "apartado": "Anime y mangas",
-    "titulo": "La temporada 2 de 'The Wrong Way to Use Healing Magic' estrena teaser y fija su estreno para julio de 2027",
-    "resumen": "Se reveló el primer avance y póster visual de la segunda temporada, confirmando su estreno para julio de 2027 y la incorporación de Kikuko Inoue al elenco.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/the-wrong-way-to-use-healing-magic-season-2-anime-unveils-teaser-trailer-visual-july-2027-premiere/.244870",
     "urgente": false,
     "cupon": "",
     "expira": "",
