@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797652180_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Datos de rendimiento de las pruebas del banco de ala basculante (TWTR1) de la NASA",
+    "resumen": "La NASA publica datos técnicos sobre pruebas de aeronaves de ala basculante para la Movilidad Aérea Avanzada. Puedes consultar la investigación y sus mediciones técnicas en su portal web oficial.",
+    "enlace": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-19T03:49:40.690907+00:00"
+  },
+  {
     "id": "item_1797638202_0",
     "apartado": "NASA y Espacio",
     "titulo": "NASA publica convocatoria para asociaciones de tecnología SmallSat e innovaciones en etapas iniciales",
@@ -863,17 +874,6 @@
     "titulo": "Galaxy Express 999 presenta nueva imagen visual y cover musical por GODIEGO",
     "resumen": "La emblemática obra de ciencia ficción conmemora su próxima producción con una reinterpretación de su clásico tema.",
     "enlace": "https://www.animenewsnetwork.com/interest/2026-12-16/galaxy-express-999-celebrated-with-next-film-visual-and-godiego-rock-band-cover/.244679",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797491442_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Makoto Shinkai revela su nueva película 'Window between us' para 2027",
-    "resumen": "El aclamado director de 'Your Name' regresa a los cines con una historia protagonizada por el personaje Inaho.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/makoto-shinkai-reveals-new-film-window-between-us-for-2027-opening/.244913",
     "urgente": false,
     "cupon": "",
     "expira": "",
