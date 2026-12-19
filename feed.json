@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797695942_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Actualización de LEGO Ideas del 19 de diciembre",
+    "resumen": "Repaso de las últimas novedades en LEGO Ideas, destacando ocho nuevos proyectos de la comunidad que han alcanzado la fase de revisión.",
+    "enlace": "https://www.thebrickfan.com/lego-ideas-december-19-update/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-19T15:59:02.905061+00:00"
+  },
+  {
     "id": "item_1797692322_0",
     "apartado": "Anime y mangas",
     "titulo": "‘Jujutsu Kaisen: The Culling Game Parte 2’ estrena nuevo tráiler y confirma su fecha de estreno",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-17T08:59:37.223889+00:00"
-  },
-  {
-    "id": "item_1797497977_5",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete de Formación y Exámenes AWS Solutions Architect Associate con 80% de descuento",
-    "resumen": "Prepárate para la certificación oficial de Amazon Web Services con más de 100 lecciones y simuladores. Consíguelo en oferta temporal.",
-    "enlace": "https://sharewareonsale.com/s/aws-certified-solutions-architect-associate-courses-tests-bundle-83-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T08:57:56Z",
     "fecha": "2026-12-17T08:59:37.223889+00:00"
   }
 ]
