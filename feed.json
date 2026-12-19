@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797701882_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "AOMEI Backupper Home (Gratis con 100% de descuento)",
+    "resumen": "Consigue gratis esta completa herramienta de copias de seguridad para Windows para proteger archivos, clonar discos y restaurar el sistema. Descárgalo y activa la licencia desde la página de SharewareOnSale antes de que venza la oferta.",
+    "enlace": "https://sharewareonsale.com/s/free-aomei-backupper-home-100-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T17:37:33Z",
+    "fecha": "2026-12-19T17:38:02.492185+00:00"
+  },
+  {
     "id": "item_1797697726_2",
     "apartado": "Juegos y Ofertas",
     "titulo": "Un juego gratis al día en Epic Games: hoy 1000xRESIST",
@@ -863,17 +874,6 @@
     "titulo": "El manga 'Star Tripper' de Sakana Sakatsuki tendrá anime de televisión en 2027",
     "resumen": "La obra de ciencia ficción será adaptada por el estudio Ajiado y contará con Megumi Han en el papel principal.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/sakana-sakatsuki-star-tripper-manga-gets-tv-anime-in-2027/.244922",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T10:27:57.797066+00:00"
-  },
-  {
-    "id": "item_1797503277_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Telescopio Espacial Nancy Grace Roman: Novedades de la NASA",
-    "resumen": "Información oficial y avances sobre el telescopio espacial de próxima generación Nancy Grace Roman de la NASA.",
-    "enlace": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NZVYtamo1VEwtbm5IbW16RGFtMG5VdEJJcWhsWWdXdmxBNnQ4dk1jc3JRaWdIaC1UUkQ2ZkhjSkJ4NUQ5N0FiNHBGaFRvZFlXYklWZG15ZUppTEtxMndlSVpQcmwwQQ?oc=5",
     "urgente": false,
     "cupon": "",
     "expira": "",
