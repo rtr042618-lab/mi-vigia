@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797670090_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete de cursos para aprender a crear apps de iPhone con 66% de descuento",
+    "resumen": "Bundle formativo con 41 horas de contenido para aprender desarrollo en iOS, SwiftUI y Firebase desde cero. Disponible con descuento por tiempo limitado a través del portal de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/the-learn-to-create-an-iphone-app-bundle-97-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T08:46:55Z",
+    "fecha": "2026-12-19T08:48:10.145663+00:00"
+  },
+  {
+    "id": "item_1797670090_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de por vida a HostVerge Web Hosting [Tier 4] con 57% de descuento",
+    "resumen": "Alojamiento web de por vida con ancho de banda y sitios web ilimitados exclusivo para nuevos usuarios. Puedes adquirir la oferta con descuento temporal en la plataforma de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/hostverge-web-hosting-lifetime-subscription-tier-4-57-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T08:46:55Z",
+    "fecha": "2026-12-19T08:48:10.145663+00:00"
+  },
+  {
+    "id": "item_1797670090_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Cómo reclamar automáticamente los juegos gratis de Epic Games Store, Steam, Prime Gaming y otras plataformas",
+    "resumen": "Guía práctica que explica cómo configurar herramientas para automatizar el reclamo de juegos gratuitos en diversas plataformas sin perder ninguna promoción.",
+    "enlace": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUHg1RGZXamlqYTBaMGowTHlGTUw4Si1NaGM1c0xRTW9vV0NUTUJYQ0tkUWRaT0hLT2V6QXQ3SVFoNDVpZ2N5b2wtS1czZUpQLUpQd21jbVRKemY0blp1VG9PS2toU3ZOM28xQVJiZXhhaU9mak5EQXNGR0V3bkQ3VHozVWl1amNyTHlCZS1vYTlXSjYybzYzWg?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-19T08:48:10.145663+00:00"
+  },
+  {
     "id": "item_1797661039_0",
     "apartado": "NASA y Espacio",
     "titulo": "APOD: Panorama estenopeico mediante solarigrafía",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2026-12-18T08:57:56Z",
     "fecha": "2026-12-17T08:59:37.223889+00:00"
-  },
-  {
-    "id": "item_1797491442_7",
-    "apartado": "Anime y mangas",
-    "titulo": "El guionista de Real Account lanza 'Duel Masters Loop', un manga sobre viajes en el tiempo",
-    "resumen": "Una nueva historia sigue a un joven que viaja desde 2027 al año 2002 durante el nacimiento del juego de cartas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797491442_6",
-    "apartado": "Anime y mangas",
-    "titulo": "Kei Toume, autora de 'Sing Yesterday for Me', estrena el manga Aranagi-sama",
-    "resumen": "Comienza la serialización oficial de la obra basada en el popular capítulo unitario publicado por la autora en 2016.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
-  },
-  {
-    "id": "item_1797491442_5",
-    "apartado": "Anime y mangas",
-    "titulo": "Chun-Li de Street Fighter 6 y Cure Answer de Precure colaboran en un video de baile",
-    "resumen": "Capcom y Toei Animation se unen en un simpático crossover donde ambos personajes intercambian poses y coreografías.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-16/street-fighter-6-chun-li-dances-with-star-detective-precure-s-cure-answer/.244862",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T07:10:42.408667+00:00"
   }
 ]
