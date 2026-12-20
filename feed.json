@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797746392_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Foto Astronómica del Día: Solsticio, un año de atardeceres en California",
+    "resumen": "Fotografía astronómica de la NASA que captura el cambio de las puestas de sol a lo largo de todo un año para conmemorar el solsticio.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-20T05:59:52.869174+00:00"
+  },
+  {
     "id": "item_1797729941_0",
     "apartado": "Anime y mangas",
     "titulo": "‘Jujutsu Kaisen: The Culling Game Parte 2’ estrena nuevo tráiler y confirma fecha de estreno",
@@ -863,17 +874,6 @@
     "titulo": "BanG Dream! It's MyGo!!!!! // Ave Mujica revela tráiler principal",
     "resumen": "Se publica el tráiler principal del anime que anticipa ambos temas musicales de apertura. Puedes ver el adelanto ingresando al enlace.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/bang-dream-its-mygo-ave-mujica-anime-reveals-main-trailer/.244924",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T13:40:48.177957+00:00"
-  },
-  {
-    "id": "item_1797514848_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña: Reincarnated as a Sword Temporada 2 – Episodio 12",
-    "resumen": "Crítica del episodio 12 de la segunda temporada, evaluando el desenlace y la evolución de su historia. Disponible para lectura en la web.",
-    "enlace": "https://www.animenewsnetwork.com/review/reincarnated-as-a-sword-season-2/episode-12/.244911",
     "urgente": false,
     "cupon": "",
     "expira": "",
