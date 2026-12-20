@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797782498_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Los 5 sets de LEGO más esperados de 2027 según The Brick Fan",
+    "resumen": "Un repaso a los lanzamientos y sets de LEGO más anticipados de cara a 2027 para entusiastas y coleccionistas.",
+    "enlace": "https://www.thebrickfan.com/the-brick-fan-top-5-anticipated-lego-sets-of-2027/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-20T16:01:38.232707+00:00"
+  },
+  {
+    "id": "item_1797782498_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala su cuarto juego navideño: disponible gratis por 24 horas",
+    "resumen": "Epic Games ofrece gratis su cuarto título de la promoción navideña. Reclámalo directamente en la Epic Games Store dentro del plazo de 24 horas para conservarlo para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEdZQ1BvQ0U1aUdCWkYzWUZWSkx5clNucGl0V21IQzFLODN5TEhTaVliNWpwS2ptalBPS0pXenNuU2ZLMVYtdy1iMjd1RG1ZbzMwSVBjcTVtVWRpVGdERHV5Z1k3VXFlWldwd05SbFRPR09lcm5VOC1LZDVEakJhZS1JN0w3SllQN0ltRzlzMUtsWk9kRnlqQU9XQjh6TEh6TDN3NXdZdi1lcmxsUE1DeG9uSWZRWFJ2?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T15:59:41Z",
+    "fecha": "2026-12-20T16:01:38.232707+00:00"
+  },
+  {
     "id": "item_1797777082_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Nuevo juego misterioso gratis en Epic Games Store",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T15:19:33.186045+00:00"
-  },
-  {
-    "id": "item_1797518056_3",
-    "apartado": "Anime y mangas",
-    "titulo": "El elenco de doblaje se reúne para Gundam Seed FREEDOM ZERO",
-    "resumen": "Entrevista con los actores de voz originales Matt Hill, Samuel Vincent y Matthew Erickson sobre su trayectoria y regreso para la nueva entrega de la franquicia.",
-    "enlace": "https://www.animenewsnetwork.com/convention/2026/all-the-news-and-reviews-from-new-york-comic-con/getting-the-dub-cast-back-together-for-gundam-seed-freedom-zero/.243537",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T14:34:16.270349+00:00"
-  },
-  {
-    "id": "item_1797518056_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Molotov transmitirá Dragon Ball Daima con doblaje en francés",
-    "resumen": "La plataforma Molotov anuncia la emisión en directo y bajo demanda de los 20 episodios de Dragon Ball Daima doblados al francés a través del canal Gulli.",
-    "enlace": "https://www.animenewsnetwork.com/press-release/2026-12-17/molotov-announces-dragon-ball-daima-in-french-live-and-on-replay-through-gulli/.244448",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T14:34:16.270349+00:00"
   }
 ]
