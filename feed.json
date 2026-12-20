@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797785620_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Graveyard Keeper gratis en Epic Games Store",
+    "resumen": "Consigue gratis este simulador de gestión de cementerios medievales para PC. Inicia sesión en Epic Games Store y reclámalo para conservarlo para siempre.",
+    "enlace": "https://store.epicgames.com/es-MX/p/graveyard-keeper-fa5116",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-21T16:00:00.000Z",
+    "fecha": "2026-12-20T16:53:40.467252+00:00"
+  },
+  {
     "id": "item_1797782498_1",
     "apartado": "Libros y Juguetes",
     "titulo": "Los 5 sets de LEGO más esperados de 2027 según The Brick Fan",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "2026-12-18T16:00:00.000Z",
     "fecha": "2026-12-17T17:26:44.946315+00:00"
-  },
-  {
-    "id": "item_1797520773_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Esta semana en el anime: Hechiceros y magia",
-    "resumen": "Artículo editorial que repasa y recomienda diversas series de anime centradas en magos y fantasía. Puedes leer la columna completa directamente en el enlace.",
-    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-17/.244858",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T15:19:33.186045+00:00"
   }
 ]
