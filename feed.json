@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1797840330_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Curso de SEO para Google Imágenes: Optimización y posicionamiento web (75% de descuento)",
+    "resumen": "Descubre técnicas clave para posicionar tus imágenes y aumentar el tráfico orgánico de tu sitio web adquiriendo el curso con un 75% de descuento.",
+    "enlace": "https://sharewareonsale.com/s/google-image-seo-image-search-higher-website-page-ranking-93-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T08:00:51Z",
+    "fecha": "2026-12-21T08:05:30.289054+00:00"
+  },
+  {
+    "id": "item_1797840330_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Curso: Solución de problemas de rendimiento en Android (75% de descuento)",
+    "resumen": "Aprende a optimizar el rendimiento, consumo de batería, memoria y red en aplicaciones Android adquiriendo este curso en video con fuerte rebaja.",
+    "enlace": "https://sharewareonsale.com/s/troubleshooting-android-performance-video-84-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T08:00:51Z",
+    "fecha": "2026-12-21T08:05:30.289054+00:00"
+  },
+  {
+    "id": "item_1797840330_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Lorien Cleaner: Licencia de por vida para limpieza de PC (33% de descuento)",
+    "resumen": "Optimiza tu ordenador eliminando archivos basura y protegiendo tu privacidad con acceso vitalicio con descuento a través de la web promocional.",
+    "enlace": "https://sharewareonsale.com/s/lorien-cleaner-the-best-junk-cleaner-for-pc-with-lifetime-access-36-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T08:00:51Z",
+    "fecha": "2026-12-21T08:05:30.289054+00:00"
+  },
+  {
+    "id": "item_1797840330_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "G Cloud Mobile Backup: Plan ilimitado por 3 años (53% de descuento)",
+    "resumen": "Respalda y protege tus archivos móviles en la nube con almacenamiento ilimitado durante 3 años aprovechando esta oferta temporal.",
+    "enlace": "https://sharewareonsale.com/s/g-cloud-mobile-backup-unlimited-storage-plan-2-yr-subscription-47-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T08:00:51Z",
+    "fecha": "2026-12-21T08:05:30.289054+00:00"
+  },
+  {
+    "id": "item_1797840330_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "G Cloud Mobile Backup: Almacenamiento ilimitado por 3 años (74% de descuento)",
+    "resumen": "Consigue una suscripción de 3 años con almacenamiento ilimitado en la nube para respaldar y organizar tus archivos móviles de forma segura ingresando a la oferta de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/g-cloud-mobile-backup-1tb-plan-3-year-subscription-74-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T08:00:51Z",
+    "fecha": "2026-12-21T08:05:30.289054+00:00"
+  },
+  {
     "id": "item_1797835153_0",
     "apartado": "NASA y Espacio",
     "titulo": "Imagen Astronómica del Día (NASA): NGC 1365, la Gran Galaxia Espiral Barrada",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-17T20:34:43.914370+00:00"
-  },
-  {
-    "id": "item_1797532786_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store inicia su campaña navideña con el primer juego gratis por 24 horas",
-    "resumen": "Comienza la tradicional promoción de regalos diarios de Epic Games Store. Puedes reclamar el título sin costo desde su tienda oficial antes de que expire el plazo de 24 horas.",
-    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0laU0lJMEl4VV9FeFUtWDVBTW11REViUU9qb0t4ejhCS0pkS2VhNS1ZMGNnYVptencydElvNUFEY0RaZ0hCQl9GMEE3RTRUSGQxdEFmWGVhUk1EZTVlaUpPX2JRRzdHY3dkanpfbFVqRU5RNnFJUXZvSFlybDZzYXlsYW5kcWJjeGxJMzRlYnFZaWl3SFpEZWZuOVN6clNMeU9EX2kzYWZmTWFROU0tUg?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-18T18:37:52Z",
-    "fecha": "2026-12-17T18:39:46.711107+00:00"
-  },
-  {
-    "id": "item_1797528405_8",
-    "apartado": "Anime y mangas",
-    "titulo": "The Wrong Way to Use Healing Magic confirma el estreno de su temporada 2 para julio de 2027",
-    "resumen": "La adaptación al anime del popular isekai de comedia y magia confirma oficialmente la ventana de lanzamiento para su esperada continuación.",
-    "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXpoQVRpS1BJNEQya3JWUWJuWjhEamxvR2lUY29Vd19NVjdYV1liMXNOeHFUS1R0RHZEQ0Z0T0xSUGVaR3J3c0dXQlRyNzdhd2poZnFuYjZFdzRpeHg4TTF5TW9SdGlkVzM5ZmNpdVNtbXQ3cXNkS3Q2U0M4aWlkVVYwN1RqWHRxbFc0TTJoWUN2QW5TUXpXaVJ0a0pRTUNLTFdxWTNB?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T17:26:44.946315+00:00"
-  },
-  {
-    "id": "item_1797528405_7",
-    "apartado": "Anime y mangas",
-    "titulo": "La temporada 2 de The Fable presenta video promocional y tema de cierre",
-    "resumen": "El nuevo avance del anime muestra la canción de cierre 'DIAMOND', interpretada por la agrupación de rock OKAMOTO'S.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/the-fable-season-2-anime-2nd-promo-video-reveals-ending-theme-song/.244929",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T17:26:44.946315+00:00"
-  },
-  {
-    "id": "item_1797528405_6",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime Giant Ojosama anuncia nuevo miembro del elenco y tema de cierre",
-    "resumen": "La producción reveló que el actor Hiroki Tōchi interpretará a Orihito Fujido en la serie que se estrenará a inicios de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-17/giant-ojosama-anime-reveals-cast-member-ending-theme-song/.244926",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T17:26:44.946315+00:00"
-  },
-  {
-    "id": "item_1797528405_5",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de la tercera temporada del anime Grand Blue Dreaming",
-    "resumen": "Análisis sobre la esperada temporada 3 de Grand Blue Dreaming y la continuidad de su disparatado humor sobre buceo y vida universitaria.",
-    "enlace": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T17:26:44.946315+00:00"
   }
 ]
