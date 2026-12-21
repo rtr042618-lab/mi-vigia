@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1797888596_3",
+    "apartado": "Anime y mangas",
+    "titulo": "RisingJoy y Sockets se asocian para producir formatos de «microanime»",
+    "resumen": "Ambas compañías unen fuerzas para desarrollar proyectos de animación en formato ultracorto con miras a su estreno internacional en 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-20/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T21:29:56.502820+00:00"
+  },
+  {
+    "id": "item_1797888596_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "2026: Un año de ciencia extraordinaria – Repaso a los grandes hitos de la NASA",
+    "resumen": "Un balance detallado sobre los descubrimientos más revolucionarios y los logros científicos alcanzados por la agencia durante 2026.",
+    "enlace": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T21:29:56.502820+00:00"
+  },
+  {
+    "id": "item_1797888596_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA logra operar naves espaciales durante décadas con un solo tanque de combustible",
+    "resumen": "La misión LRO optimizó una maniobra clave, reduciendo drásticamente el gasto de propulsor y extendiendo la vida útil de las naves.",
+    "enlace": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T21:29:56.502820+00:00"
+  },
+  {
+    "id": "item_1797888596_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA proyecta el futuro centro de control para la base lunar",
+    "resumen": "Líderes de la NASA y el histórico director de vuelo Gene Kranz presentaron la visión del futuro centro de control para misiones en la Luna.",
+    "enlace": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T21:29:56.502820+00:00"
+  },
+  {
     "id": "item_1797886291_1",
     "apartado": "Anime y mangas",
     "titulo": "Parrot Analytics: El anime aportó más de 5.000 millones de dólares a Netflix en 2025",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797609795_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA premia 11 conceptos aeroespaciales innovadores del programa NIAC",
-    "resumen": "La agencia espacial financia propuestas futuristas que van desde terapias contra la radiación espacial hasta nuevas sondas de exploración planetaria.",
-    "enlace": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797609795_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Extensión gratuita para reclamar automáticamente juegos de Epic y Steam",
-    "resumen": "Conoce esta herramienta para navegadores que añade a tu biblioteca los juegos gratuitos que regalan periódicamente Epic Games y Steam.",
-    "enlace": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVlyTnJNdXBMMUVFb2F0VklncXdGSE1ZRXEyRDQ0a1FKMzdGR21LQkFxSklmaFhOdmo4VmdpWUtFT2xlTVpVVy1Zd1dJQ3YyT1VuV0tVRlcwMEhLbjlBQzMyZFlrWTc5NlBhQkM3N2tXb3Z1ZnIzZnZ4QVFuWW9QZTUtM3JmY0xnU0xWR0hZNkI0LWRqUmRQbFpFQlNXMzJNaGZ6cXIxeWRVcHRzRXpodUc3cUdmeDBGbmE0aU8xc0RuNWpmSGp1YXNPMWxWZElVYW1kc3RhSHl1d0hlSmFHdlFTWlRYdw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797609795_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "¡Juego gratis en Epic Games! Reclama PlateUp!",
-    "resumen": "Consigue gratis para siempre este divertido juego cooperativo de cocina y gestión de restaurantes directamente en la Epic Games Store.",
-    "enlace": "https://store.epicgames.com/es-MX/p/plateup-a99631",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T16:00:00.000Z",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797604730_1",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Por qué Tonga apuesta por la energía de volcanes submarinos",
-    "resumen": "Tonga explora el aprovechamiento de la energía geotérmica proveniente de volcanes submarinos para abastecer su red eléctrica.",
-    "enlace": "https://spectrum.ieee.org/tonga-offshore-geothermal",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T14:38:50.375980+00:00"
   }
 ]
