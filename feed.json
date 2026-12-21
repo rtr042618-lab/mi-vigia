@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797831791_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Revelado el nuevo set LEGO Marvel Avengers: Batalla de Mechas de Doctor Doom vs. Thor (67003)",
+    "resumen": "Se ha presentado oficialmente el nuevo set de combate de armaduras robóticas protagonizado por Doctor Doom y Thor. Descubre los detalles y el contenido del set a través del enlace.",
+    "enlace": "https://www.thebrickfan.com/lego-marvel-avengers-doomsday-mech-battle-doctor-doom-vs-thor-67003-revealed/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T05:43:11.736165+00:00"
+  },
+  {
     "id": "item_1797798918_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "¡Juego gratis en Epic Games Store! Graveyard Keeper, el simulador de gestión de cementerios",
@@ -863,17 +874,6 @@
     "titulo": "La NASA actualiza su arquitectura de exploración espacial",
     "resumen": "La agencia espacial publicó directrices clave para sincronizar sus misiones tripuladas con las prioridades de la Política Espacial Nacional.",
     "enlace": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T17:26:44.946315+00:00"
-  },
-  {
-    "id": "item_1797528405_3",
-    "apartado": "NASA y Espacio",
-    "titulo": "El telescopio Hubble captura la nebulosa Saco de Carbón del Norte",
-    "resumen": "Una nueva imagen del Hubble revela una poco común zona de formación estelar oscura y polvorienta en la constelación de Cygnus.",
-    "enlace": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
     "urgente": false,
     "cupon": "",
     "expira": "",
