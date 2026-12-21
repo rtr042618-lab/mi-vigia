@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1797891105_3",
+    "apartado": "Anime y mangas",
+    "titulo": "RisingJoy y Sockets colaboran para crear producciones de 'micro-anime'",
+    "resumen": "Alianza estratégica enfocada en desarrollar series animadas de formato corto con miras a un lanzamiento internacional para 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T22:11:45.157650+00:00"
+  },
+  {
+    "id": "item_1797891105_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Kadokawa se asocia con Mantra para implementar traducción de manga mediante IA",
+    "resumen": "La editorial busca agilizar la traducción oficial de sus obras a nivel global mediante una nueva herramienta de inteligencia artificial.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T22:11:45.157650+00:00"
+  },
+  {
+    "id": "item_1797891105_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA estrena la exhibición 'Moon Joy' de Artemis II en el Aeropuerto de Orlando",
+    "resumen": "Una muestra fotográfica temporal en el Aeropuerto Internacional de Orlando que exhibe imágenes exclusivas seleccionadas por los astronautas de Artemis II.",
+    "enlace": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T22:11:45.157650+00:00"
+  },
+  {
+    "id": "item_1797891105_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Arranca el Programa 1.000 Empresas de Empresas Polar",
+    "resumen": "Iniciativa orientada a brindar capacitación y asesoría para fortalecer el desarrollo de pequeñas y medianas empresas.",
+    "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOXlpOUlUR1ktUXdPN0F4d3pEMzBfLVNNb1Bfck96QzZaMkFhbDNIeTZkSVRKdGZmem9UbHRCMS1xYTNiclQyeFIzSVJSdTJyc1J4blllZGNFTkNiQTBKSXhYR3dXQXUxbFU2cnk4bGl2SU9nRjVBZl81UE9LNjlCXzlWaGpFUQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T22:11:45.157650+00:00"
+  },
+  {
     "id": "item_1797888596_3",
     "apartado": "Anime y mangas",
     "titulo": "RisingJoy y Sockets se asocian para producir formatos de «microanime»",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "2026-12-19T16:36:16Z",
     "fecha": "2026-12-18T16:40:00.210578+00:00"
-  },
-  {
-    "id": "item_1797609795_6",
-    "apartado": "NASA y Espacio",
-    "titulo": "LEAP: microrobots saltadores para explorar la luna Encélado",
-    "resumen": "Proyecto de pequeños robots rodantes y saltadores diseñados para desplazarse en entornos de microgravedad y analizar los géiseres de Encélado.",
-    "enlace": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797609795_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "MAGGIE: avión solar de despegue vertical para explorar Marte",
-    "resumen": "Diseño de una aeronave eléctrica de alta eficiencia capaz de volar grandes distancias en la tenue atmósfera marciana impulsada por energía solar.",
-    "enlace": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797609795_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "The Ribbon: vela solar sin estructura para estudiar los polos del Sol",
-    "resumen": "Propuesta de una vela difractiva flexible que elimina las restricciones mecánicas tradicionales para posicionar observatorios en los polos solares.",
-    "enlace": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
-  },
-  {
-    "id": "item_1797609795_3",
-    "apartado": "NASA y Espacio",
-    "titulo": "Misión de retorno de muestras de la atmósfera de Venus para astrobiología",
-    "resumen": "Estudio conceptual financiado por la NASA para recolectar y analizar partículas de las densas nubes de Venus en busca de biofirmas.",
-    "enlace": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T16:03:14.915990+00:00"
   }
 ]
