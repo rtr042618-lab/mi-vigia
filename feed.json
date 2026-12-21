@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797886291_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Parrot Analytics: El anime aportó más de 5.000 millones de dólares a Netflix en 2025",
+    "resumen": "Un informe revela que el anime generó ingresos multimillonarios en streaming, representando Netflix más del 62% del total global analizado.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T20:51:31.976881+00:00"
+  },
+  {
+    "id": "item_1797886291_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña: Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! – Episodio 12",
+    "resumen": "Análisis del episodio final que evalúa cómo la adaptación al anime logró desarrollar una serie completa de doce episodios a partir de una única novela.",
+    "enlace": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T20:51:31.976881+00:00"
+  },
+  {
     "id": "item_1797883669_14",
     "apartado": "Anime y mangas",
     "titulo": "Ranking de videojuegos en Japón: Professor Layton lidera las ventas semanales",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-18T14:38:50.375980+00:00"
-  },
-  {
-    "id": "item_1797604730_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Aumenta la evidencia: El telescopio Webb de la NASA detalla algunas de las primeras estrellas del universo",
-    "resumen": "El telescopio James Webb captó indicios de las primeras estrellas prístinas del universo, formadas solo por hidrógeno y helio.",
-    "enlace": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T14:38:50.375980+00:00"
-  },
-  {
-    "id": "item_1797588777_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Steam ofrece 12 juegos gratis para PC antes de las rebajas de Navidad",
-    "resumen": "Descubre una selección de 12 juegos gratuitos disponibles en la tienda de Steam para disfrutar en PC; solo debes acceder a sus fichas y añadirlos a tu biblioteca.",
-    "enlace": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOamFabURaMEdxVzBoOUU3TG1EMGtuMmM5elNzWEphRUg1d2MzMXRfSnVGeXF1V2FFSm1DeGhjanZ4TVJLTWhlT3hpNjJSejdpR3E4RHdXWS1oS2ZlTzdXNzcwREY3bzlmWnpYTC1BZkZIeEd4QVZBSTFxWjlrZGZXWlZuN3ZhT0wxNGk5YnRJd2RPMWEtelU2UTFSNXF3bW1qVEpLd2E5MHRvVTd2YlM0YXBUMmdFRXVGeEtHVTRMUmdXUGZhcEJBatIB4wFBVV95cUxQSGlleDI3eHpwZnJsMWtoV1NZVGtGVVVLdUVkajFTbmlsTjNxSDFQVUE1VmV0eUpad3dOU3FRbGVDTUVJNkFzRFFKNnlndlJnOFpDT0RIYnhwWnpzdlJXZkdiVjJyMUM3cFp0OVFNSmhQRkk2UkE0dkFaNmxBNjdYWEZSLW9lNk5KMUtSd1NlVWU4Szk0X183V2JPMWo4VzNaUGY2N01RVjllTlAydm82eHlEV2NVV3pqYXZjV2FSM1l3a1ZrclVLNE80di1kRS13cGJtcElrNDY5U0F2M1hPcmhDdw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-25T10:10:58Z",
-    "fecha": "2026-12-18T10:12:57.179224+00:00"
   }
 ]
