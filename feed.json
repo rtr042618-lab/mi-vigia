@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797895594_1",
+    "apartado": "Anime y mangas",
+    "titulo": "BookWalker amplía su catálogo digital con obras destacadas de HERO'S INC.",
+    "resumen": "La tienda añade títulos como Idol Liberty, Bitter & Sweet, SWORDGAI y SOUL ReVIVER para lectura digital.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T23:26:34.628198+00:00"
+  },
+  {
+    "id": "item_1797895594_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga de terror 'Hai Kochira Kaiki-bu Desu' de Shima Shinya concluirá en enero",
+    "resumen": "La obra sobrenatural estrenada a finales de 2025 se prepara para su desenlace definitivo el próximo mes.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-20/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T23:26:34.628198+00:00"
+  },
+  {
     "id": "item_1797893403_0",
     "apartado": "NASA y Espacio",
     "titulo": "La NASA adjudica contratos para expandir el desarrollo de una base lunar",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-19T17:56:06Z",
     "fecha": "2026-12-18T17:56:49.310413+00:00"
-  },
-  {
-    "id": "item_1797614376_1",
-    "apartado": "Anime y mangas",
-    "titulo": "The Apothecary Diaries: Horario y enlace para ver el nuevo episodio en Crunchyroll",
-    "resumen": "Consulta los detalles de emisión, fecha y plataforma disponible para ver el episodio 12 de la serie en streaming.",
-    "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNV3dZajRJaEdiN3BhaWhwalpJTjhTTUpfQUxxSUVldkxJemU2aDVCSi1ZeVFXaU1jVzB1UTJ0U0pLeW51RUw3ZWl5dWNNZk1mUGp2ZFVrbnAzWGVPQzg3UTZDQ0c1UnRFMklqRnUtNTdzOEtIdmV3YjJrZElpVXdqdUR3YndXR2NveFBuR20yQkZLUmR3b1BodkZXRWJrSTdZTDVBV3ZlX2d0VEhzd3F5MVhTdmdvVF9ZdXVHcGlfb0FQRUpxajJmaGlkS2h6amxNQ1dhcXlZbmVIT2dKYW1pR2JSZWtVbXUyUkJfLU5YXzJRRTBHMEZiemR1OVR5QTM5ZDR3SlI4dzlEUXlOZ3RhOQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T17:19:36.822040+00:00"
-  },
-  {
-    "id": "item_1797614376_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Oficina de Tecnología de Ciencias de la Tierra de la NASA (ESTO)",
-    "resumen": "Descubre cómo este programa de la NASA financia e impulsa nuevas tecnologías para monitorear y comprender los sistemas de nuestro planeta.",
-    "enlace": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T17:19:36.822040+00:00"
   }
 ]
