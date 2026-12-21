@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797860417_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Witch Watch: Se revela tráiler oficial y ventana de estreno para la temporada 2",
+    "resumen": "La adaptación al anime del manga de comedia y magia Witch Watch comparte su nuevo avance promocional detallando su mes de estreno.",
+    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekNZWG9FS2EyRGxMam9NOUVxcHBveGJqSEhNQUxyOVdjZkFCLS1xUWVZMUFCTUtVc2NhUndHdFZNUlJkaVQ5OHRNWmcxSzNyR3ZZQWo3YWdGSjdOOUFBQ1M1NkFETVItekZ4MFkwZm56b1R2UFVaSjNwa2VxX0pibWtXTVdzU1pwNVM2SkwxdHZUSHh6OUoxV1ZB?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T13:40:17.766084+00:00"
+  },
+  {
+    "id": "item_1797860417_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Dark Gathering: La temporada 2 del anime presenta teaser y mes de estreno",
+    "resumen": "La serie de terror sobrenatural Dark Gathering confirma su regreso con un primer adelanto en video y ventana de lanzamiento para su segunda entrega.",
+    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWhnVFJTSEZpYkozclkyRWdvUTJUREE0Si0tVTJMZmRVS0x4YTNfeEw5V0h0WWV5UldqWGZneExCLXZNYWFFSzZOTnYyVm9tREdJLTZjRm91R2lwNEZHeVY5ZmlnZ3lPNmJOMzBZYnZ1TWJoTWFDeUlkSWRaNFlrS3ZaR1pROFBYbzRKTkJaTUVmUUNzSlhHcHdYaTQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T13:40:17.766084+00:00"
+  },
+  {
     "id": "item_1797850808_1",
     "apartado": "Cursos y Software Gratis",
     "titulo": "MobiKin Assistant para Android 5.4.67 (Licencia Gratis)",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-18T01:07:04.006455+00:00"
-  },
-  {
-    "id": "item_1797544811_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Convocatoria abierta de la NASA para enviar nombres al espacio rumbo a Saturno",
-    "resumen": "Campaña participativa gratuita para enviar tu nombre grabado en la próxima misión hacia el entorno de Saturno. Regístrate en la página de la NASA para asegurar tu lugar en la nave.",
-    "enlace": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOXFIbEtVckhxSGJwQ2tFWlE4Q0U5VFFMLW1tYzF1SjRGOEpkZkVjbjhGSmlJc0ZYZnd6ZFFUcXBWS1pKbWQxNW85M1pXZVBxTkI2RkhUenkyQUhzbFZFYXBoaTR2WEtRbWFpTnNyTHoxZkJlZmwxV0lqU1ZLWWRYeWNZNC1FUlZIakpaSVZNY256ZDJYLVlIRUxQSTFGUXJuRFp1ZnYyR3AtUm5zd205dEgybUtFVktMVThfaHNLbmtXRFZ3a1VUcmlfai1NZ2lURGx1elZqaDliaHIxbzRnUGNBTlkzRnlvWG9FZnJ0Vk90Zw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T21:59:53Z",
-    "fecha": "2026-12-17T22:00:11.143016+00:00"
-  },
-  {
-    "id": "item_1797544811_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Titán, la luna más grande de Saturno, con la NASA",
-    "resumen": "La NASA abre registro público y gratuito para incluir nombres en un microchip que viajará a Titán. Puedes inscribirte desde el portal oficial de la misión y obtener tu pase conmemorativo.",
-    "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZndVT3B6ZFhSVW5VSHNUVkVFV1R3VDB4eW9GVWtVQ2p5SXIxYnRhaERDZXhWZjBrVkx6elJ0ZHJCZldvSERGT1FQUmx4M2RIdnZRT21fSzB2Ni1JNWY5ajdpYXI1QkZRT1VYZkxwSVd1aUNrQS1oNm5kSGxfSHRlNEVzQU0?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T21:59:53Z",
-    "fecha": "2026-12-17T22:00:11.143016+00:00"
   }
 ]
