@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797835153_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen Astronómica del Día (NASA): NGC 1365, la Gran Galaxia Espiral Barrada",
+    "resumen": "La NASA destaca una impresionante vista de NGC 1365, una majestuosa galaxia espiral barrada ubicada a 56 millones de años luz. Puedes contemplar la fotografía y su explicación científica en la web de APOD.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-21T06:39:13.271725+00:00"
+  },
+  {
     "id": "item_1797831791_0",
     "apartado": "Libros y Juguetes",
     "titulo": "Revelado el nuevo set LEGO Marvel Avengers: Batalla de Mechas de Doctor Doom vs. Thor (67003)",
@@ -863,17 +874,6 @@
     "titulo": "Reseña de la tercera temporada del anime Grand Blue Dreaming",
     "resumen": "Análisis sobre la esperada temporada 3 de Grand Blue Dreaming y la continuidad de su disparatado humor sobre buceo y vida universitaria.",
     "enlace": "https://www.animenewsnetwork.com/review/grand-blue-dreaming-season-3/anime-series/.243617",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-17T17:26:44.946315+00:00"
-  },
-  {
-    "id": "item_1797528405_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA actualiza su arquitectura de exploración espacial",
-    "resumen": "La agencia espacial publicó directrices clave para sincronizar sus misiones tripuladas con las prioridades de la Política Espacial Nacional.",
-    "enlace": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
     "urgente": false,
     "cupon": "",
     "expira": "",
