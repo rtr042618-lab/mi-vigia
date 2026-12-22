@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797982305_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Misuho Kobota lanza un nuevo manga de fantasía e isekai FIRE",
+    "resumen": "Se ha estrenado la obra 'Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai!', una nueva historia de fantasía ya disponible para los lectores.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T23:31:45.178312+00:00"
+  },
+  {
     "id": "item_1797980388_0",
     "apartado": "NASA y Espacio",
     "titulo": "La NASA programa el traslado y pruebas de carga para Artemis III",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-21T05:43:11.736165+00:00"
-  },
-  {
-    "id": "item_1797798918_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "¡Juego gratis en Epic Games Store! Graveyard Keeper, el simulador de gestión de cementerios",
-    "resumen": "Reclama gratis Graveyard Keeper en la Epic Games Store por tiempo limitado. Inicia sesión con tu cuenta y añádelo a tu biblioteca para quedártelo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNeUZyaDBPQ09QOFNxeGF1czVDT0ptVzJHdm9PS3VPamtwZjhYa1BiMWRQME1VWmhMTFJkSXl5NWlMY0V2cFpLRC1QQ1ZFX2RSbXd5NnJQVmZMam56TTFOZGxJMHFXbVBVbzAza3B3YzcwWE5HdlkzVHNYYkttd2pNRFNsM2dRVE1MZTMyb01pdGgydjIzTXF5d0dwOEJLd25hYU83RUp5QldiWEFYdl9OdldISGlMd2xFbTVZRHloMjE2YTVCTF9lZmliTUgtLVVIb0lBTFFjVjRLSHdPZEhGejFnemV6Uks4aWVSQ9IB8gFBVV95cUxNVzF6VmQyQTNTUFE2d2Q0SWYydjAxcWhVNU5UNjkyaVBwODFGRjVyaTV2STNBeEJOTDMzSGU2aGFjNlNvSzZGWV96a1hvdGhNVVJjYzVZY3RUSURMNlR3X1VIak1UVFp0MURnX0VQV3NnR2ZrNkF1SlotZmFjckxxY292a0VYVVZGVTFRejg1MFhNR2N3c3RpVjVCTHczSHQzeDFDQWNqV3VwTXRhREg3eDZmMVgtMGtTMkh1YjZDOEZOZlUyeUZoWnB0bnNRdmFNNUFjLXFMSENuQk54dmRfOW8xWlVza1hfNl9Ea3hMWkZOdw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T20:33:47Z",
-    "fecha": "2026-12-20T20:35:18.334168+00:00"
   }
 ]
