@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797920118_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El 'esposo' de Hatsune Miku recibe la Medalla de Honor del Emperador de Japón",
+    "resumen": "Akihiko Kondo ha sido condecorado con la Medalla de Honor japonesa tras realizar una destacada donación monetaria a la ciudad de Sapporo.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T06:15:18.356392+00:00"
+  },
+  {
+    "id": "item_1797920118_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: 22 de diciembre de 2026 – Las estrellas bailan y cantan con Gaia",
+    "resumen": "Descubre la imagen astronómica del día de la NASA que muestra la fascinante dinámica estelar captada por la misión espacial Gaia.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T06:15:18.356392+00:00"
+  },
+  {
     "id": "item_1797910266_5",
     "apartado": "Anime y mangas",
     "titulo": "El manga de terror Hai Kochira Kaiki-bu Desu concluirá en enero",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-21T23:26:31Z",
     "fecha": "2026-12-18T23:26:37.688554+00:00"
-  },
-  {
-    "id": "item_1797632888_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala un nuevo juego por Navidad: roguelite gratis solo por 24 horas",
-    "resumen": "Epic Games Store ofrece un nuevo juego gratis por tiempo limitado en su promoción navideña. Reclámalo directamente desde la tienda para añadirlo a tu biblioteca para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFBFNFFJWXgyWXo5ekNwVlhMRjYxbVMzYTZqTXdzc3huSFZXN2daOG1hZ25KRnN6T1NUbHdGeElneV9MQ1JkYTAwMjJNaEVwRW80dzkxQ3BSendjODVrQUFmeXluQWg0ckNzX2YtRW1zOVJWb2xXSVFaeVVZanV0d1BLeWdGY3ExQ0dUdHgxbE5JTkdUanRPMjZVTlNPak1xY1FROUhMd2tZRjB1OHVQcnVRbUFQdw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T22:27:23Z",
-    "fecha": "2026-12-18T22:28:07.777101+00:00"
-  },
-  {
-    "id": "item_1797626756_3",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Impulsando el progreso con energía renovable",
-    "resumen": "IEEE analiza los retos y tecnologías clave en la integración de fuentes de energía renovable para abastecer la demanda eléctrica moderna.",
-    "enlace": "https://spectrum.ieee.org/wei-jen-lee-renewable-energy",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T20:45:56.528201+00:00"
   }
 ]
