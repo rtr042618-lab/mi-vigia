@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797964623_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life' continuará con el arco 'THUG'",
+    "resumen": "Se ha presentado una nueva imagen promocional confirmando la continuación de la serie con la adaptación del arco 'Hangure'.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T18:37:03.583535+00:00"
+  },
+  {
+    "id": "item_1797964623_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Juego gratis para PC con excelentes reseñas disponible por tiempo muy limitado",
+    "resumen": "Están regalando un aclamado título para PC con valoraciones muy positivas por pocas horas. Reclámalo desde la plataforma indicada en la noticia antes de que expire la oferta.",
+    "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU3p4Q3RjdGtpLVhxOGNSREJwcmJLWXRiZWxlUElobG04aWVFZW1rQVg5VzNkang5UFVpMG1lWnFlbUJpQ1FicjNmM2xxUTU5MTBQLTdGS29kNVMwZnhJeGFuMEt4VjBIRDg4OERaTTZ6cVk4X09WUEhTTmVRUDJsM1BpcWZHYldHZ2IxdU1sX2JKV29tVHFhcGN1TkJHMHg1Sm5XUlBsVGF0RW5kLXFFVFc4alowNXdnS2lIV3g3MDVBbk4xdjY2V25wX2ZaTnVBZTRsOFBkMGl3cFVRR0dISkdsa2pRb0FOT2tYOFJSX2Z3N2hfS3c?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T18:36:10Z",
+    "fecha": "2026-12-22T18:37:03.583535+00:00"
+  },
+  {
     "id": "item_1797962256_11",
     "apartado": "Anime y mangas",
     "titulo": "La película live-action de Zelda estrena tráiler y confirma nuevos actores",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-21T09:03:31Z",
     "fecha": "2026-12-20T09:03:47.187406+00:00"
-  },
-  {
-    "id": "item_1797746392_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto Astronómica del Día: Solsticio, un año de atardeceres en California",
-    "resumen": "Fotografía astronómica de la NASA que captura el cambio de las puestas de sol a lo largo de todo un año para conmemorar el solsticio.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-20T05:59:52.869174+00:00"
-  },
-  {
-    "id": "item_1797729941_0",
-    "apartado": "Anime y mangas",
-    "titulo": "‘Jujutsu Kaisen: The Culling Game Parte 2’ estrena nuevo tráiler y confirma fecha de estreno",
-    "resumen": "La esperada continuación del popular anime revela un nuevo adelanto promocional y confirma oficialmente la fecha para su estreno. Puedes consultar todos los detalles en la noticia.",
-    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTlk4N0d3eGZQTXctaHNvMDU5bEZrV2xqWmlDLVFwLTd0MjNoZlNMV2thdlp3TWxMMmhKTTZDdXJkekl4WWNoOUh0dkJ3TFJDUVJ1UW5MRjQ3UDJyZ3AxYWVGSVYyMVFhYlVpTHdrbzJIRGxBM0pvSVBESkxudkh6UWFHYzhTZjczOGV6ZnU5Q1V0a2ZJaXE1VXA3TmlGRHFkbXFaYmxTdG5tY0VndWxXaHJsc1RpM3RvTGtyVU5rVDFnRUFlRjRBUmpqbzZadFd5d0FtNDBDZzI?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-20T01:25:41.929134+00:00"
   }
 ]
