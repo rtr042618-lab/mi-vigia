@@ -1,5 +1,137 @@
 [
   {
+    "id": "item_1797962256_11",
+    "apartado": "Anime y mangas",
+    "titulo": "La película live-action de Zelda estrena tráiler y confirma nuevos actores",
+    "resumen": "Nintendo y Sony presentan el primer avance de la adaptación de acción real de The Legend of Zelda revelando a Ganondorf e Impa.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_10",
+    "apartado": "Anime y mangas",
+    "titulo": "This Week in Anime: Especial navideño con fantasmas del pasado",
+    "resumen": "Columna semanal que revisa momentos memorables del anime inspirándose en el clásico navideño de Charles Dickens.",
+    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_9",
+    "apartado": "Anime y mangas",
+    "titulo": "El webtoon 'Nano Machine' galardonado en los Korea Content Awards 2026",
+    "resumen": "La popular obra surcoreana gana el Premio del Presidente en la categoría de cómics por su éxito e impacto cultural.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_8",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña del episodio 9 del anime 'Psyren'",
+    "resumen": "Análisis del noveno capítulo de la adaptación al anime de Psyren y el impacto visual de sus escenas de acción.",
+    "enlace": "https://www.animenewsnetwork.com/review/psyren/episode-9/.245115",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Crítica de la serie de anime 'A Livid Lady's Guide to Getting Even'",
+    "resumen": "Reseña que analiza la narrativa y el desarrollo del conflicto de venganza que impulsa la trama de la protagonista.",
+    "enlace": "https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_6",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "El futuro de la IA podría revivir viejos conceptos neuronales",
+    "resumen": "Un análisis técnico sobre cómo las redes neuronales recurrentes podrían recuperar protagonismo frente a los modelos basados en Transformers.",
+    "enlace": "https://spectrum.ieee.org/recurrent-neural-network",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_5",
+    "apartado": "Libros y Juguetes",
+    "titulo": "LEGO anuncia oficialmente el set 'Lamine Yamal – Soccer Highlights'",
+    "resumen": "La marca de bloques presenta un nuevo set de colección dedicado a los momentos cumbre del futbolista Lamine Yamal.",
+    "enlace": "https://www.thebrickfan.com/lego-editions-lamine-yamal-soccer-highlights-43036-officially-announced/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_4",
+    "apartado": "NASA y Espacio",
+    "titulo": "Impresionante captura de la Gran Nube de Magallanes por la NASA",
+    "resumen": "El telescopio espacial Nancy Grace Roman revela una nueva y detallada vista estrellada de la galaxia satélite de la Vía Láctea.",
+    "enlace": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "VCap Downloader PRO gratis con 100% de descuento",
+    "resumen": "Descarga de forma gratuita esta herramienta para capturar audio y vídeo de internet a través de la promoción de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/free-vcap-downloader-pro-100-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T17:56:19.671Z",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games regala Dungeon Clawler por tiempo limitado",
+    "resumen": "Consigue sin coste este título que combina mecánicas de máquina de gancho con roguelike en Epic Games Store.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVm5lRmJSdHp0QTRONGJ5Y1JSN1RHRUpvOUFTSFdxTHRjUXRCWnE3cWxVNkhPMmNtOVVrTDZYNG5IZFNhM0hqWkJMNlF4T1EtUzRvU3k3OWpnZ2tTb0h5MEZFcEV1QUllV29qOVgxdWhrTk1EMElHOTB2dmsxVklWU0RoV3J6QUpiWkNXVGRpSUM2UmlyUVBkQ1NTODNSU2NLb3pmb19sc0ZqMlZpZ3dlOGFOeDVDRWxEZnJaaE9YNFE4WWFMWDNjYTJQa0tYVUxLU3B0MkIzN2tsVldzQkFEUzByY9IB6AFBVV95cUxNaTNXOFFYZEJBcVN3WTdGc0RIUnFJTFJCcjdVcjlKb0JWZmpVYkU4dXpyT0I2djUzOTFTRUphNTRFNloxYl8yMnI2eGVXbm0wRzgxczZfeXlfMkZ2YnM1eXJSZkY3YVgtejk3cEx0dVkzRWtmYzdVeUx3Njg0MWVwMnRRTFBTMjFWRmxYdVFoWXZNaXJUWktlSUViamdvY0xacmg1ZXR4d25HdEFxckhLY1VqZ3czQjR3dnYwdmFzMHR6NEMwa01uMS1PTG9TMWhvTmhnWGIzaHJLTHBabVVBZ3JROTFwMnVx?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T16:00:00.000Z",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962256_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Dungeon Clawler es el nuevo juego gratis de Epic Games",
+    "resumen": "Añade gratis Dungeon Clawler a tu biblioteca de Epic Games Store antes de que expire la promoción de 24 horas.",
+    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS1gwMER0Q1FhMmxtcDJSOExJdjIyM1F0WDZpMTMyc2doSGRGN3lIQ1VndGgxOGxhdXJ1Z1REUko5RU1zWDBOVVVJTGk4ZjFpRUNiV3RHaUZoakhNZkdkT0lqZTB1bnZyajNDTnoxWXh5WUNZNmtHcHVtVE12UkI1OFp5N0JEQUZFVlMyQWh3OVdCY09CYXlVMVk3SlNBaExDdGt5SHhtMWZKaGVWeWVCZkM0bmZlN3NscG9SVkFDOVNHdVVrMFMzSEd0MXJwMFRDVHJUNVBGSkpLY1lsVmlLVUNOTU5pZlJsRGRFMGRxOHlHSF9DUW5aNdIB_gFBVV95cUxQWkV5cGdvTWRVTmVsSTRnT0xFcGRzQjJqcTVOZ1V0N2dGSWFEaEJsNWxkNk5DbDJST1BlWmRVWHdGdWdBS04xYTdGQWFyV0xDN3MtSWFMSzNHemc5Vkl6bnFBckFBa0hzVW9zOWIwTlJab3FlUTNYTlRrRnJacUtrZVNMaWM2VGdXVjNkYk5mOHdjUlN6QlY2aXQxdndwc3pBWkp0MF9nRDl6TFItNmp5Z1BFdUgzM0tBdXA1cFFfd3V1ZDUzai1XTGNFdGdFX2xCXy1BUDZUdk1MdEh2dmo1aXp3THBEd05ia2tPd0ExMHNlVHNPZ0hVM0FrQ2NlUQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T16:00:00.000Z",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
+    "id": "item_1797962255_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Dungeon Clawler gratis en Epic Games Store",
+    "resumen": "Reclama gratis este roguelike de construcción de mazos basado en máquinas de gancho directamente desde la Epic Games Store.",
+    "enlace": "https://store.epicgames.com/es-MX/p/dungeon-clawler-e9f16f",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T16:00:00.000Z",
+    "fecha": "2026-12-22T17:57:35.731299+00:00"
+  },
+  {
     "id": "item_1797946390_0",
     "apartado": "Anime y mangas",
     "titulo": "La serie de acción real generada por IA del webtoon 'The Long Way of the Warrior' se estrenará a nivel mundial el 24 de diciembre",
@@ -746,137 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-20T01:25:41.929134+00:00"
-  },
-  {
-    "id": "item_1797717305_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Consigue gratis por tiempo limitado el nuevo juego multijugador de los creadores de Vampire Survivors",
-    "resumen": "Los creadores de Vampire Survivors lanzan un nuevo título multijugador que puedes descargar gratis por tiempo limitado. Reclámalo cuanto antes a través del enlace antes de que pase a ser de pago.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSFQzUWpMcTJYbDVIQzdqRkhwbVdrR3kzY1FXbHl4NWZEWjdPODZMLVF6bFVaWVlEQUh6VEd2ODUxLVpHUW5VXzk3VEVTY21HSHVsckdlVVlQUjh2ZGRhZmJuWFFOMVJKQUcyUF9NLVJTZVR4MFFfa0owRGY2S05nQlpXRzcyTXhDZjZXM2Y2eXlyV0FGYl9keHNQem5tVURTRVJia0Y4Mzg1dklkQkJiN3hHZmlMNlM4c2tnY21DT3R1eUROUi10MlRaUFZWSEE0VUhhZE0zLTJRRWczeDEyWWZR?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T21:54:58Z",
-    "fecha": "2026-12-19T21:55:05.017214+00:00"
-  },
-  {
-    "id": "item_1797715360_0",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "California obliga a las grandes tecnológicas a etiquetar contenidos para revelar deepfakes",
-    "resumen": "Nuevas normativas en California exigirán identificar y etiquetar el contenido multimedia generado por inteligencia artificial. Consulta los detalles de la ley en el enlace.",
-    "enlace": "https://spectrum.ieee.org/california-deepfake-law",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-19T21:22:40.382658+00:00"
-  },
-  {
-    "id": "item_1797706093_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Oferta en Walmart para el set LEGO Icons de la Máquina del Tiempo de Volver al Futuro (10300)",
-    "resumen": "Consigue una bonificación de Walmart Cash al adquirir el emblemático set del DeLorean de Volver al Futuro a través de la tienda en línea de Walmart.",
-    "enlace": "https://www.thebrickfan.com/lego-icons-back-to-the-future-time-machine-10300-walmart-cash-deal/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-19T18:48:13.338980+00:00"
-  },
-  {
-    "id": "item_1797706093_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Los creadores de Vampire Survivors regalan por sorpresa su nuevo juego inspirado en Crash Bash",
-    "resumen": "Poncle ofrece gratis por tiempo limitado su nuevo título de fiesta. Puedes reclamarlo sin costo directamente en la plataforma indicada antes de que finalice la promoción.",
-    "enlace": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPSXJDdERFakhIOGVwSHFrX1lPMGhUM2l6bV9QSVlZakFkYldIZUVpdEJBd1Y3WVV3TnhFYWNpZlZySllzX2R5NGMzNl81WGpaaWFIM2xMc2JIY2o2dkZpbWJnNlJWeHBKbjJPOVR0TTM4TjZ4MDJoUEE2WFc5dk81ZUlsN1ZhNXk3VjE0MWtpU3dSSDRha2ZnSzg2QW12bjFJdWVMQml4bVVkX0VueVpOUjk0Nzhtb0R0VS1nVzMxckFDcjlOMllCMkZWNS03NW5xaUpEVXVVMlRmODhyNTlILWV3UW1tWjhyM3lIQWtVZ3NmTFItSTE2eDRRVnNJNE05XzZZbnhHVFJDLXcxWWc?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T18:47:20Z",
-    "fecha": "2026-12-19T18:48:13.338980+00:00"
-  },
-  {
-    "id": "item_1797701882_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "AOMEI Backupper Home (Gratis con 100% de descuento)",
-    "resumen": "Consigue gratis esta completa herramienta de copias de seguridad para Windows para proteger archivos, clonar discos y restaurar el sistema. Descárgalo y activa la licencia desde la página de SharewareOnSale antes de que venza la oferta.",
-    "enlace": "https://sharewareonsale.com/s/free-aomei-backupper-home-100-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T17:37:33Z",
-    "fecha": "2026-12-19T17:38:02.492185+00:00"
-  },
-  {
-    "id": "item_1797697726_2",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Un juego gratis al día en Epic Games: hoy 1000xRESIST",
-    "resumen": "Epic Games Store regala hoy 1000xRESIST solo durante 24 horas. Inicia sesión en tu cuenta de Epic para añadirlo gratis a tu colección.",
-    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9RZzlIN1pMczRFbDJYMGZoTnFiWml3SUs2UTd0dlNEOXhiMEk3X3JsT0gzOFJIUUpYYnVxTEtRbG5vSXJhMFFVNzdBTk1iTGJyNURJMGY2VmRYQmtiM3VPc3pPTnJfNDZTTDRtd0s0SDhxRS1za29DRHNB?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T16:00:00.000Z",
-    "fecha": "2026-12-19T16:28:45.840713+00:00"
-  },
-  {
-    "id": "item_1797697726_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Tercer juego misterioso gratis por Navidad en Epic Games Store",
-    "resumen": "Epic Games activa su nuevo juego gratuito por tiempo limitado de 24 horas como parte de su campaña navideña. Consíguelo directamente desde su tienda.",
-    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbU14SDM2SUp4UmpyRVRWRDN0NE54T1MtVlFlTVdXbE1oUFJlZXg3cEtReVJEZnBWY0p6QzIzancwZTQwUXJqdUZidUV6RjU0S29kWVNsQWVqYWswT1NVUFVmTno1SWk1VmtXazNFTjR6ZzZDSDJxbmVyTWQ3X0ZoTlpNZFpBTWQ1bWItc1lqaWYtU1RPa3h2enlPSkcydGdUTUk0dnJkRHpRRFk3YU53?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T16:00:00.000Z",
-    "fecha": "2026-12-19T16:28:45.840713+00:00"
-  },
-  {
-    "id": "item_1797697726_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "1000xRESIST gratis en Epic Games Store",
-    "resumen": "Reclama gratis la aclamada aventura narrativa de ciencia ficción 1000xRESIST en la Epic Games Store y quédatelo para siempre en tu biblioteca.",
-    "enlace": "https://store.epicgames.com/es-MX/p/1000xresist-fd0537",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T16:00:00.000Z",
-    "fecha": "2026-12-19T16:28:45.840713+00:00"
-  },
-  {
-    "id": "item_1797695942_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Actualización de LEGO Ideas del 19 de diciembre",
-    "resumen": "Repaso de las últimas novedades en LEGO Ideas, destacando ocho nuevos proyectos de la comunidad que han alcanzado la fase de revisión.",
-    "enlace": "https://www.thebrickfan.com/lego-ideas-december-19-update/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-19T15:59:02.905061+00:00"
-  },
-  {
-    "id": "item_1797692322_0",
-    "apartado": "Anime y mangas",
-    "titulo": "‘Jujutsu Kaisen: The Culling Game Parte 2’ estrena nuevo tráiler y confirma su fecha de estreno",
-    "resumen": "Se ha revelado un nuevo avance oficial confirmando la fecha de estreno de la esperada continuación. Puedes ver el tráiler y conocer todos los detalles a través de la noticia.",
-    "enlace": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTlk4N0d3eGZQTXctaHNvMDU5bEZrV2xqWmlDLVFwLTd0MjNoZlNMV2thdlp3TWxMMmhKTTZDdXJkekl4WWNoOUh0dkJ3TFJDUVJ1UW5MRjQ3UDJyZ3AxYWVGSVYyMVFhYlVpTHdrbzJIRGxBM0pvSVBESkxudkh6UWFHYzhTZjczOGV6ZnU5Q1V0a2ZJaXE1VXA3TmlGRHFkbXFaYmxTdG5tY0VndWxXaHJsc1RpM3RvTGtyVU5rVDFnRUFlRjRBUmpqbzZadFd5d0FtNDBDZzLSAewBQVVfeXFMTWZJRXREdmRyQ0NjaDA4dWVRVWNmZVJpc04zdUMxUFg2NG9aQ1dpellidU03MllzZUlSNGd2ZTl3R3ZrbUE5RWdFNHBFUmdCcXBWUmR3Q2VTWm9PcFRoX1dKUXJtSURQNFdVaGtfQ2libnctQ05XMVFxZXh0WWRYVFgyZGxodjkwT3VWc2w5clV1cUJCOGdmV2V1YlhsUFNFQ2EzMVEwM0dRbHk0bXRoQmRrZmhuQXAwY2hLWjR1ak56R0VuamlBenNwbThiY0c1cmVraUxrZ1E3NTNxbmxOX3FVdW0tUkJxUWtkdWY?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-19T14:58:42.443839+00:00"
-  },
-  {
-    "id": "item_1797681527_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Curso de Monitor/a de Tiempo Libre Infantil y Juvenil en Benidorm",
-    "resumen": "Formación oficial para dinamizar actividades juveniles e infantiles impartida a través del portal ciudadano. Consulta requisitos y formaliza tu inscripción antes de agotar las plazas.",
-    "enlace": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTlB5ekpGQU1MOENHZTZlM0dlODZHZ1ZybVdKT2JOdWpVYkQwWXBiTW43WUJIWDA5SUZsQlUxZjlFbi1qTVpzWDdDM3hPZlQzbmJuX0tUSVNFM1E3TU0xREVsajd2LTJMZF9xMUlzcEJ6YnZwWDQwdC12QThTX1MzUVdnQXpNYzhZeTFB?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T11:57:48Z",
-    "fecha": "2026-12-19T11:58:47.335852+00:00"
-  },
-  {
-    "id": "item_1797676208_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Oficial: La temporada 4 de 'Jujutsu Kaisen' confirma su estreno para 2027",
-    "resumen": "Se ha confirmado de forma oficial el regreso del aclamado anime 'Jujutsu Kaisen' con su cuarta temporada programada para estrenarse en 2027.",
-    "enlace": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZFQ4OGV1Wkg2WU1wVW01ZFdhNTRaRU1yU1k4b1ZYSXNnT3pqREJXWjJpTU11NDExYVh0eGlSVWFpd01mdEZoN0NlcHdqRko5LWdoVjd2ek1WU3hSc1NuZG85Q0Y1aURlb1o5c1kxZmw3NFFYYTNINGpwZ3FWVlBsMHVlYTlBWWdvMkhYTzBDRnhORXZpOGdRZDg5N2ZOTG1FYmR4SlBjdUdfX05mQ2I0VWZQSlM0ZmV0SEVsTTRKeDRzS1NwZ0lGVG9rcjA4bTczUWlMSHhvcUhYQ1F4T19IRjFRQmE2UjNiTElrQi1Xcy0wbWdsUUYyRC1R0gH_AUFVX3lxTFBUbGdKRVk4V1VnOXJRaHNpX2JCQ1JPV3R6ZExqeDNJWkVTTGVaYUlIZnJhS0M1RlB0d0RodGFxeF9YQlR6QjBPTldUbGZEN3RzUHc5cG5IbW1CUU9QenREa1pES1FFRjkxZXZZbDVQcDFWdG5SSWNzeEhoM2hPYXdKVFdNZnF6dXp0ZUplZFNFWm5lZnE5NGR3SU81dDZHWTluZ2ZtVC02WFRwWllKdnQ3MWZoQWUzT3pUTlg5OUxBOGxINjdOSkNKYU83TUU2c2hSTGVUVms3Z3ZTMTVqdURoUFcwZE1rT3VfM1R3djF1bkg1U2tic0Z6MV9ZUE1pQQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-19T10:30:08.222750+00:00"
   }
 ]
