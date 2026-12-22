@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1797967976_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El segundo adelanto del anime Aoharu Once More Light revela su tema de cierre",
+    "resumen": "Los actores de voz principales interpretarán la canción final producida por Tonbi para la serie animada.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T19:32:56.584107+00:00"
+  },
+  {
+    "id": "item_1797967976_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La película del 10.º aniversario de Aikatsu Stars suma a Anna Nagase a su elenco",
+    "resumen": "La actriz de voz Anna Nagase dará vida al nuevo personaje llamado Spica en la próxima película de la franquicia.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T19:32:56.584107+00:00"
+  },
+  {
+    "id": "item_1797967976_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Yaiba: Samurai Legend Temporada 2 llegará a Hulu el 9 de enero y a Netflix el 15 de mayo",
+    "resumen": "La segunda temporada del anime se estrenará en streaming a través de Hulu y posteriormente en Netflix.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T19:32:56.584107+00:00"
+  },
+  {
     "id": "item_1797964623_1",
     "apartado": "Anime y mangas",
     "titulo": "El anime 'The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life' continuará con el arco 'THUG'",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2026-12-21T14:31:03Z",
     "fecha": "2026-12-20T14:31:22.044006+00:00"
-  },
-  {
-    "id": "item_1797773599_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Steam ofrece cuatro juegos gratis para PC con zombis, mercenarios y acción",
-    "resumen": "Descubre cuatro títulos gratuitos disponibles en Steam que puedes reclamar y añadir directamente a tu biblioteca de PC.",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnBJeElQY3E3Ry1HWDV4YTFpeDRKbk53TElmekNGRDV2N0RTdjdNd0NHdG5DTHBKYk9fMGNNME5rU0Q5S2kxUGF3ZnJOeGlLTFM2NXBfSTE5UThWYV9mX1dFekNNMUw5Wk8tV1RnOXRzY1FENUJKOXkyZFRtOFdDcE5CYUw5SWU1QjhhTTl6bzdhSlotdTRzOUtkSFJXTlB4eE5VZGxLVC1vanZyUDJNQ0ZKRjc5dHPSAdIBQVVfeXFMT0s4ZDhzQm5MenRRa04zMjJMWVBNRFlPVlFydGVva2dVWmpKOEFhTjhEY19DWlBYaHJMOTM0TUJnOXJVMjVUQ3dWTmRLSmJ3NVZGRkZpWDY1ZjBRN2VnbXBGYzNwUVRPRDVvUzBNNnE1QWoyMDU1eUdueTktS2J0cGR4S0kyUExQc0NzX2pOVVp6cHRzeERiOHZweENfLThwSkF4NkxoLWFCNzFIS3NEUVNNQVZXRVFwNjNOM2RXYnRLbzN0QTBHM1YwZDBEYTdaTWNn?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-27T13:31:11Z",
-    "fecha": "2026-12-20T13:33:19.239831+00:00"
-  },
-  {
-    "id": "item_1797759790_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Juego aclamado con 86 en Metacritic gratis en Epic Games Store por tiempo limitado",
-    "resumen": "Epic Games regala por unas horas uno de los títulos mejor valorados de 2024. Reclámalo gratis directamente desde la tienda o el cliente de Epic Games Store antes de que finalice la oferta.",
-    "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNXViRXZzUklqUEtnNUg4a3BsOFlGaVFSVk1aMFdnWUNXM2M4c0hZUmtsU2ZNQjluTi04MWJOTnRWN0ZRc0J0ci1WRDREUXR5SXVFcjhqdmFEQy1WS0ZfX2F4c3NQWFB4RDcweUlVTmQ4UHVZOUgzc1NucTFoY1c4RjM3dVJKZVpXVDlxRmpFcUllczlUdWp3aDZxejZuekpNbkVQTTROSEYySTdnNkJMODU0VzF2X2FldDBpWE1aTV9tTW1EZ1FjdjV5QjdETER3aEhfNWM4R2NRZEVmZjZHdHlhVkV3bVpuWVNv?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T16:00:00Z",
-    "fecha": "2026-12-20T09:43:10.296227+00:00"
-  },
-  {
-    "id": "item_1797757427_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Colección de Tipografías Display Gratis",
-    "resumen": "Consigue gratis este paquete con 19 fuentes artesanales y de estilo único. Accede al enlace en Giveaway of the Day para descargarlo por tiempo limitado.",
-    "enlace": "https://www.giveawayoftheday.com/display-fonts-collection/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T09:03:31Z",
-    "fecha": "2026-12-20T09:03:47.187406+00:00"
   }
 ]
