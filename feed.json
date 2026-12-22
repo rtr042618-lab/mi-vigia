@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1797942433_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El webcómic 'Not Your Typical Reincarnation Story' tendrá adaptación al anime para televisión",
+    "resumen": "Se anunció la adaptación animada a cargo de los estudios 100studio y NAMU Animation, bajo la dirección de Chihiro Kumano.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T12:27:13.218546+00:00"
+  },
+  {
     "id": "item_1797930957_6",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Curso de Administración de Google Cloud Platform (75% de Descuento)",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-19T09:28:09.558313+00:00"
-  },
-  {
-    "id": "item_1797672489_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Leawo DVD Ripper 13.0.2.0 gratis para PC",
-    "resumen": "Herramienta para descifrar y convertir discos DVD a múltiples formatos de video. Descárgala gratis por tiempo limitado desde Giveaway of the Day.",
-    "enlace": "https://www.giveawayoftheday.com/leawo-dvd-ripper-13-0-2-0/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-20T09:26:53Z",
     "fecha": "2026-12-19T09:28:09.558313+00:00"
   }
 ]
