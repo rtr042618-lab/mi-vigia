@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1797910266_5",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga de terror Hai Kochira Kaiki-bu Desu concluirá en enero",
+    "resumen": "La obra de Shima Shinya llega a su desenlace definitivo durante las publicaciones del mes de enero tras un año de emisión.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T03:31:06.580367+00:00"
+  },
+  {
+    "id": "item_1797910266_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Pausa temporal para dos mangas de Kuzushiro por motivos de salud",
+    "resumen": "Las obras The Moon on a Rainy Night y A Mangaka's Weirdly Wonderful Workplace entran en pausa, con fecha de regreso prevista para febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T03:31:06.580367+00:00"
+  },
+  {
+    "id": "item_1797910266_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Finaliza el manga Monthly Trilemma de Madoka Kashihara y Roku Tachibana",
+    "resumen": "La obra concluye su publicación regular y se confirma que el tomo final saldrá al mercado el próximo 18 de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T03:31:06.580367+00:00"
+  },
+  {
+    "id": "item_1797910266_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "Envía tu nombre a Saturno gratis con la NASA: guía paso a paso",
+    "resumen": "Inscríbete gratis en la campaña oficial de la NASA para incluir tu nombre en la próxima misión espacial hacia Saturno y obtén tu pase de abordaje conmemorativo.",
+    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON05MMTlYeXk0eV9EbnhqVHAybUlQenRoa3BoOEoyUEN2emJiR2g1THRQSGE2UkhnemotdGR4NFRPNEJpa093VjVkck1aeVpFekl2Z3JDemNSTGxtNmtGRnB1QlhoVHAtRThVVVBtMXRhWE9ZZXNBV0hVOEN1ZWxIVU94bzU2OFhGTkt5ZklWYi05UTNOT2tUeFZHZ3pWNURCaVpreV83aUlfWnpraEJrM3FR?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-29T03:29:31Z",
+    "fecha": "2026-12-22T03:31:06.580367+00:00"
+  },
+  {
+    "id": "item_1797910266_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Curiosity documenta formaciones sedimentarias en Valle Grande, Marte",
+    "resumen": "El rover Curiosity comparte sus últimos avances y fotografías geológicas explorando el cráter Gale durante la temporada de invierno marciano.",
+    "enlace": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T03:31:06.580367+00:00"
+  },
+  {
+    "id": "item_1797910266_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala 9 juegos y 3 paquetes de contenido por Navidad",
+    "resumen": "Consigue varios títulos y complementos gratuitos de forma directa en la Epic Games Store por tiempo limitado durante la temporada navideña.",
+    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRU5CSzNQb3k1QS1YRG1UTWJ6dmNMalNxRmRUcEhhR2lKTlpGbXBNTnFWeU1mRTJGbWp0U0JqRlhWc1FIdTdFNlpncmc1X01VeDRET0RKd2NteGJPMHJVSFJjeDk3UEkyTUdjcTlrTWZDNlNoWW5oOTNLS0Z4aVZZOE1xZlg5cy01bF9zZXVYYkhqa1QzbEUxMVVhU1FWSXI1Q05WdFRJelYzNUJZMy1NeQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-23T03:29:31Z",
+    "fecha": "2026-12-22T03:31:06.580367+00:00"
+  },
+  {
     "id": "item_1797895594_1",
     "apartado": "Anime y mangas",
     "titulo": "BookWalker amplía su catálogo digital con obras destacadas de HERO'S INC.",
@@ -812,71 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-18T20:45:56.528201+00:00"
-  },
-  {
-    "id": "item_1797626756_2",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Guía de compras LEGO para enero de 2027: ¡Lluvia de nuevos lanzamientos!",
-    "resumen": "Descubre la lista completa de novedades y próximos lanzamientos de sets LEGO programados para llegar a las tiendas.",
-    "enlace": "https://www.thebrickfan.com/lego-january-2027-shopping-guide-new-release-galore/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T20:45:56.528201+00:00"
-  },
-  {
-    "id": "item_1797626756_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA lleva las comunicaciones cuánticas a los cielos",
-    "resumen": "Expertos de la NASA lograron transmitir partículas individuales de luz entre un avión y una estación terrestre para avanzar en redes cuánticas seguras.",
-    "enlace": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T20:45:56.528201+00:00"
-  },
-  {
-    "id": "item_1797626756_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Misión apoyada por la NASA probará tecnologías de propulsor criogénico",
-    "resumen": "Un próximo lanzamiento desde Nueva Zelanda pondrá a prueba la demostración de vuelo LOXSAT para avanzar en la propulsión necesaria para el espacio profundo.",
-    "enlace": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T20:45:56.528201+00:00"
-  },
-  {
-    "id": "item_1797616609_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "La misión Dragonfly de la NASA se prepara para analizar Titán elemento por elemento",
-    "resumen": "Nuevos instrumentos científicos llegan a los laboratorios para el ensamblaje del dron Dragonfly que explorará la luna Titán de Saturno.",
-    "enlace": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T17:56:49.310413+00:00"
-  },
-  {
-    "id": "item_1797616609_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Celebraciones festivas a bordo de la Estación Espacial Internacional",
-    "resumen": "Astronautas de la NASA y de la Agencia Espacial Canadiense posan para un retrato navideño desde el módulo Unity de la EEI.",
-    "enlace": "https://www.nasa.gov/image-article/space-station-festivities/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-18T17:56:49.310413+00:00"
-  },
-  {
-    "id": "item_1797616609_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala un divertido juego cooperativo para PC con 94% de reseñas positivas",
-    "resumen": "Reclama este aclamado juego cooperativo totalmente gratis en la Epic Games Store para añadirlo a tu biblioteca de PC por tiempo limitado.",
-    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaGI1V0lnbzMtNS1fMnpnbE5fY0Q2dzZRWkxVcTNwTUpuMml6YTVDZGUtRTNleWJRM1hYSDJKSmRKc2c5dFB3cEdEeHR3YWJsa0xoSDBzZEJmeFRZbjJHXzVQWjZSNER3WVE4azNDVTd3WmQ2VkZPT3VZRUd0SHc2SDM0MlpLRzYtcVhqZUtLY25PSDZvUXpydlJEbTZQczFKekxnMVZMc1hYVDVNbWdmTngwRk9xUEFCUVNXUzgtdU42c29iUXh3NndnSkhuSHBkaVZsRlZpM1ozekJWQ0wteExJRENGNTJSRl9kNWQteUlKdTZUSjhraU1CbTJIbDhNb3VFeEQwNFZudw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-19T17:56:06Z",
-    "fecha": "2026-12-18T17:56:49.310413+00:00"
   }
 ]
