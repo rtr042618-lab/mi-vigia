@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1797978243_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Inio Asano y Yoshikazu Yasuhiko lanzarán nuevos mangas el 23 de marzo",
+    "resumen": "Ambos autores publicarán nuevas historias para la revista conjunta de Kodansha y PARCO titulada 'On the Corner'. Estarán disponibles para su lectura tras el lanzamiento editorial en marzo.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T22:24:03.337319+00:00"
+  },
+  {
+    "id": "item_1797978243_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA transmitirá caminatas espaciales para reparar el sistema térmico de la EEI",
+    "resumen": "La NASA emitirá en directo varias caminatas espaciales destinadas a arreglar el sistema de refrigeración de la Estación Espacial Internacional. Puedes seguir las transmisiones gratuitas en sus canales oficiales.",
+    "enlace": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-22T22:24:03.337319+00:00"
+  },
+  {
     "id": "item_1797973844_2",
     "apartado": "Anime y mangas",
     "titulo": "Mari Okazaki estrena un nuevo manga derivado de 'Kowloon Walled City'",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-20T19:15:39.742112+00:00"
-  },
-  {
-    "id": "item_1797788598_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Regalan aclamado juego de PC por tiempo limitado (menos de 24 horas)",
-    "resumen": "Están regalando un juego de PC con miles de reseñas positivas por menos de 24 horas. Accede a la promoción a través del enlace para reclamarlo gratis y conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbHlpSElscWx1UG5NZzE1T1BjVkp4UDF5ZU50T0JEcDh5XzJ3MUJZSVRXQUV5bnpYQzZZWFBVaXNrWHhBMTRNQUpIY0tKelVJNThzTkgwam1peHR5ZUg0LVRQc1haanF5WWliY1NtRUR1aE15VW10OGdCWGRoME95dVNVbjFqWmlCNXI1ZDJiNTZneUhvRWllME9WQUJnR0xrTDF4UXpneGtGUkRqSVFSemdaLWduSzZ6R0hQMWlidjN4TnNuV1g3eWFVMU5OZ0FnRnhhWWt0TV9zaWN0bE5uNW5aeE1uQmMxMXBLWDU2T3VtWnRUZ1VRTHpocWhvWTdDbkE?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T17:42:42Z",
-    "fecha": "2026-12-20T17:43:18.387964+00:00"
-  },
-  {
-    "id": "item_1797785620_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Graveyard Keeper gratis en Epic Games Store",
-    "resumen": "Consigue gratis este simulador de gestión de cementerios medievales para PC. Inicia sesión en Epic Games Store y reclámalo para conservarlo para siempre.",
-    "enlace": "https://store.epicgames.com/es-MX/p/graveyard-keeper-fa5116",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-21T16:00:00.000Z",
-    "fecha": "2026-12-20T16:53:40.467252+00:00"
   }
 ]
