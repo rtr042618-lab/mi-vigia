@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1798018668_7",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: El cuerpo perdido en el remanente de supernova SNR G156.2+5.7",
+    "resumen": "Imagen astronómica del día de la NASA que explora los restos y enigmas tras la explosión de una supernova en el espacio profundo.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_6",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete integral de desarrollo Raspberry Pi y Arduino (83% de descuento)",
+    "resumen": "Colección de 9 cursos para crear proyectos de electrónica, Linux, C++ y programación con fuerte descuento por tiempo limitado.",
+    "enlace": "https://sharewareonsale.com/s/the-all-in-one-raspberry-pi-arduino-developer-bundle-83-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T09:33:09Z",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_5",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete de cursos Raspberry Pi y Python Hacker (74% de descuento)",
+    "resumen": "Más de 20 horas de formación práctica en Python 3, Raspberry Pi y Arduino para aprender desarrollo y hacking con gran rebaja.",
+    "enlace": "https://sharewareonsale.com/s/the-2022-complete-raspberry-pi-python-hacker-bundle-97-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T09:33:09Z",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Familio Private Backup Platform (55% de descuento)",
+    "resumen": "Plataforma privada y segura para guardar recuerdos, fotos y contactos familiares con licencia de por vida en oferta limitada.",
+    "enlace": "https://sharewareonsale.com/s/familio-private-backup-platform-lifetime-subscription-86-discount",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de por vida a AdLock Ad Blocker (94% de descuento)",
+    "resumen": "Bloqueador integral de anuncios, ventanas emergentes y rastreadores para todos tus dispositivos con un descuento masivo por tiempo limitado.",
+    "enlace": "https://sharewareonsale.com/s/adlock-ad-blocker-lifetime-subscription-60-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T09:33:09Z",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "MockGo GPS Location Spoofer para iPhone (49% de descuento)",
+    "resumen": "Herramienta para simular ubicaciones GPS en iPhone sin necesidad de jailbreak con suscripción de por vida rebajada por tiempo limitado.",
+    "enlace": "https://sharewareonsale.com/s/mockgo-jailbreak-free-iphone-gps-location-spoofer-lifetime-subscription-49-discount",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Ashampoo COLOR #8 gratis",
+    "resumen": "Software de optimización y edición creativa de imágenes con herramientas automáticas y filtros. Puedes obtener tu licencia gratuita temporalmente en la web de la promoción.",
+    "enlace": "https://www.giveawayoftheday.com/ashampoo-color-8/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-24T09:33:09Z",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
+    "id": "item_1798018668_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "CopyShelf para Windows gratis",
+    "resumen": "Un potente gestor de portapapeles para Windows disponible gratis por tiempo limitado. Descárgalo desde el enlace y sigue las instrucciones del archivo adjunto.",
+    "enlace": "https://www.giveawayoftheday.com/copyshelf/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-24T09:33:09Z",
+    "fecha": "2026-12-23T09:37:48.013487+00:00"
+  },
+  {
     "id": "item_1798004870_5",
     "apartado": "Anime y mangas",
     "titulo": "That Time I Got Reincarnated as a Slime anuncia calendario de temporada y primer vistazo a Clayman's Revenge",
@@ -790,93 +878,5 @@
     "cupon": "",
     "expira": "2026-12-24T20:04:55.593Z",
     "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_2",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Nuevo regalo de Epic Games: La adictiva mezcla de Balatro y Mahjong",
-    "resumen": "Análisis del nuevo juego gratuito de Epic Games que sorprende con su fórmula adictiva. Consíguelo gratis desde la tienda de Epic por tiempo limitado.",
-    "enlace": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa0RNdnVpeXc1RUhDVHlNZ0tKRWVhQlBPSktMNmQ0MWNLRTBJVDRGVTNxS0l5aHh0V2FvSnc3M1pKZ3BVTVdZM0pmdGdjdW5CTVBtR3kyV01peTRVd1VEUW9ReW9SdjAxTnQwUTF3NXVXRVRYUlhGbm1WZzdWaEhyUThjWVhVWVpfb3VacGJBU3NkbjNLbnRXSmUtcXZOY281TElHUEZDVkxfQldVNDBWT3NCbGhRSlUwTUxGeGVHczU1SHN0TjY5bUIxdWQtVjdTTFdCMGt2WjJVUE9TYWg2bGtKMnZIdWJpYjFWNjA0aEFpbEo5b2V5T1ZrRdIBgAJBVV95cUxQRFBGZ3JNR0RzVGphZTBGcWc2aEpDOW9mX2VJU0lkcnRZcVNyeTgwc2tsUjM5cEVEMk5mUWN2WEZ6b2JscGxsaWtsV21KX3F4dGo0VFFoR2EtM21ESjJIWllFOXplYWo3SUR5Y3hHZkMzdkU5OW9icFc2T2VYR1diSGZkSGpQZmp1UHUzeHo4S19BSm1MTTZxSTZzbGRfRnpHa2JhV2JXWWhEYy1xQW5CY0dJNFA4bnVIQ2gyb1F6LWZaSVZ4RjVaY0xWSmw5VzVoQzEyZWt4bVhRSDdsaGZmLW1hTk9lVWNnNDd4b0VDVFVaXzRJZmU1bHI1dHZMeXBm?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T16:00:00.000Z",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883668_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Demonic Mahjong: El nuevo regalo roguelike de Epic Games Store",
-    "resumen": "Reportaje sobre el nuevo título gratuito en Epic Games Store que fusiona mecánicas clásicas de mesa con roguelike. Disponible para añadir a tu biblioteca.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN2hlY3U3WHZXeTVfT3hnWXdDams4TDJyMkd3VFdYaDA1T1hHb2tKZVZ6RHR6TkJrcmJtTEV5SlUxNHN6TUxYelVqeDY3b1Byc18xVVhVUldTMjBqNF9KZDcxb2pEQXJVTVJjR3BnbURaaTQzbmlJVEoxRlRaQlNQd2E3T19sUDZVdmdQWjFZSVRCeWJLbXdqTWgxNm1uZU84QUE3SjEtUGVjTFFpcW1jS0RGWjg5ekZ1b3VNYXlxQkR6SENQdEU3UlhmUjZEMDIwX1gxUkR3c1ozRlJrQVhzTkhmWdIB6AFBVV95cUxQakdQRVBkWHJ5bUNldVFPWFoyR3JGX2xZRDVRalE0aGhuVGVGdlB2MVNkeXYxdm91OVVoeEtFeW5zNkE1WmNnUXVBZk9YME1ORmtWa0tubEZCUkRBc0EteHhLT2tvZmZQSEhxLTVkcnd2a3ozSC1oTE9YNEtid0xTOU5jNXN0UzA2LTNqNjF3SkxzdVFOeXJJT0Y5aFVCTjN4QUdfSG40Uk1PMlBDZDJfMUl3ZlY3WjJqRHpfa0ozTTZ1R3owTlFRUzNQVjFRb2RQX2djTHF1RTNkWEpneWwtcVNhWWxmZkh6?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T16:00:00.000Z",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883668_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "[GRATIS] Demonic Mahjong en Epic Games Store",
-    "resumen": "Juego que combina mahjong tradicional con mecánicas roguelike. Reclámalo gratis directamente en la Epic Games Store antes de que expire.",
-    "enlace": "https://store.epicgames.com/es-MX/p/demonic-mahjong-b2778d",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T16:00:00.000Z",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797860417_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Witch Watch: Se revela tráiler oficial y ventana de estreno para la temporada 2",
-    "resumen": "La adaptación al anime del manga de comedia y magia Witch Watch comparte su nuevo avance promocional detallando su mes de estreno.",
-    "enlace": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekNZWG9FS2EyRGxMam9NOUVxcHBveGJqSEhNQUxyOVdjZkFCLS1xUWVZMUFCTUtVc2NhUndHdFZNUlJkaVQ5OHRNWmcxSzNyR3ZZQWo3YWdGSjdOOUFBQ1M1NkFETVItekZ4MFkwZm56b1R2UFVaSjNwa2VxX0pibWtXTVdzU1pwNVM2SkwxdHZUSHh6OUoxV1ZB?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T13:40:17.766084+00:00"
-  },
-  {
-    "id": "item_1797860417_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Dark Gathering: La temporada 2 del anime presenta teaser y mes de estreno",
-    "resumen": "La serie de terror sobrenatural Dark Gathering confirma su regreso con un primer adelanto en video y ventana de lanzamiento para su segunda entrega.",
-    "enlace": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaWhnVFJTSEZpYkozclkyRWdvUTJUREE0Si0tVTJMZmRVS0x4YTNfeEw5V0h0WWV5UldqWGZneExCLXZNYWFFSzZOTnYyVm9tREdJLTZjRm91R2lwNEZHeVY5ZmlnZ3lPNmJOMzBZYnZ1TWJoTWFDeUlkSWRaNFlrS3ZaR1pROFBYbzRKTkJaTUVmUUNzSlhHcHdYaTQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T13:40:17.766084+00:00"
-  },
-  {
-    "id": "item_1797850808_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "MobiKin Assistant para Android 5.4.67 (Licencia Gratis)",
-    "resumen": "Herramienta de gestión y respaldo de datos para dispositivos Android disponible gratis por tiempo limitado en Giveaway of the Day. Descarga e instala antes de que termine la promoción.",
-    "enlace": "https://www.giveawayoftheday.com/mobikin-assistant-for-android-5-4-67/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T10:58:52Z",
-    "fecha": "2026-12-21T11:00:07.964251+00:00"
-  },
-  {
-    "id": "item_1797850808_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Ya disponible gratis el nuevo juego misterioso de Epic Games Store: Graveyard Keeper",
-    "resumen": "Reclama gratis en Epic Games Store este RPG de gestión de cementerios medievales con estética pixel art. Solo inicia sesión y añádelo a tu biblioteca para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVjFLNGszUmRLa0ZkTHNoQjRGb0Y4ejhjTEljcjRCdzFIVDcwSHlQMkhlZ0h0Z2JyTG00SjREQ0NPSm1wOVBRZ0tza3RvTW1YSktuSC1qaXozeGVCeFVUaXk3UzJ1cGF5Q2JlY3drMUtibFB6XzFSUzZscU44Z3pRaDdfdEZ0MW1FX3g2YjQ1R05uUHJaR0lZXzN3aWMyX0kxNm8zZThaNVhuMThMX0NHOTRUaGlXYkdZU3p3aDlVaVE4OXVIYVo1elhHTVRaS0xCdURTVXFYQzNzOTdYajZMR3RmSXE5RmJwbEV2UjBET3DSAfYBQVVfeXFMTXNmd3BRWU9mOFdhVWFmSUhpUFRzc2RaeWlKSUs0cmtRMzFZY0lXYllKcV9XdkMtbzRONnlPVWEtNkVDY09pa3hGZ2NLSi1FVm5nQXVSU0N1Q3c2ajVDNmViM3dTckM4d0VLdEFvdVlySWh2TzdpdTdCb0VLUlNINm9ndWxTTDNEVzR2eXJxWFhXUThNMkxJVEhfTmI0T3hiUDUtTzc3WG5xazYxOVQ0VjhVY2tzSm9FSUIzSlgyLTNNU2JibmlGZmF2dktvck9tLUEtTkdMQ0c1YjhUdkg2aGhqZ3JrSWJMUWJkUXZObmdhTW5VN3Fn?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-22T10:58:52Z",
-    "fecha": "2026-12-21T11:00:07.964251+00:00"
-  },
-  {
-    "id": "item_1797840330_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Curso de SEO para Google Imágenes: Optimización y posicionamiento web (75% de descuento)",
-    "resumen": "Descubre técnicas clave para posicionar tus imágenes y aumentar el tráfico orgánico de tu sitio web adquiriendo el curso con un 75% de descuento.",
-    "enlace": "https://sharewareonsale.com/s/google-image-seo-image-search-higher-website-page-ranking-93-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T08:00:51Z",
-    "fecha": "2026-12-21T08:05:30.289054+00:00"
   }
 ]
