@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1798067356_4",
+    "apartado": "Anime y mangas",
+    "titulo": "SPY×FAMILY confirma fecha de estreno para su temporada 4 y su segunda película en 2027",
+    "resumen": "La franquicia continuará las aventuras de los Forger con una cuarta entrega televisiva y un nuevo largometraje cinematográfico.",
+    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjJ1WWF4cnVzVjFqbWtlSkNEdmhwSW81Qm1mR1ByLThHWUZiVW56YjFrU25Edy0zc3ZSbHZyZWh1QVo4aThhMlVKSkVfRXBBN1BrTm04MDVLUHVBWjZKVlgtRmc4OUQtUUREUG8tXzZJQm9oaERUdS0wejBib08zOHlGWXZPdWg4R1pGQkFtZ1NsUkdMdVVONnF5d0lqTlp4bjV6cGd0ZWg2dVlEWTdrMjJONGVpMjNESDdrM3pUc2c5c1FwdGpISVdQNUhoRFh2RDF1RmF0WXg3RkNxa3c?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T23:09:16.612099+00:00"
+  },
+  {
+    "id": "item_1798067356_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Bocchi the Rock! estrenará un nuevo manga spin-off",
+    "resumen": "La obra derivada 'Bocchi the Rock! Another Story SIDEROS RISING' debutará oficialmente el 22 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T23:09:16.612099+00:00"
+  },
+  {
+    "id": "item_1798067356_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Cells at Work! tendrá un spin-off centrado en la medicina tradicional china",
+    "resumen": "El nuevo manga derivado titulado 'Cells at Work! Oriental' comenzará su publicación el próximo 17 de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T23:09:16.612099+00:00"
+  },
+  {
+    "id": "item_1798067356_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Lanzamientos de anime y manga en Norteamérica (20-26 de diciembre)",
+    "resumen": "Repaso de las novedades en formato físico y digital para la semana, incluyendo Kaguya-sama y nuevas entregas de manga.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T23:09:16.612099+00:00"
+  },
+  {
+    "id": "item_1798067356_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El juego Inazuma Eleven RE retrasa su lanzamiento",
+    "resumen": "El remake previsto originalmente para 2026 en Switch, Switch 2, PS5 y PC ha pospuesto su fecha de estreno oficial.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/inazuma-eleven-re-game-delays-release/.245182",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T23:09:16.612099+00:00"
+  },
+  {
     "id": "item_1798057211_0",
     "apartado": "Anime y mangas",
     "titulo": "La revista CoroCoro Ichiban! cesa su publicación",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-22T03:31:06.580367+00:00"
-  },
-  {
-    "id": "item_1797910266_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Envía tu nombre a Saturno gratis con la NASA: guía paso a paso",
-    "resumen": "Inscríbete gratis en la campaña oficial de la NASA para incluir tu nombre en la próxima misión espacial hacia Saturno y obtén tu pase de abordaje conmemorativo.",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON05MMTlYeXk0eV9EbnhqVHAybUlQenRoa3BoOEoyUEN2emJiR2g1THRQSGE2UkhnemotdGR4NFRPNEJpa093VjVkck1aeVpFekl2Z3JDemNSTGxtNmtGRnB1QlhoVHAtRThVVVBtMXRhWE9ZZXNBV0hVOEN1ZWxIVU94bzU2OFhGTkt5ZklWYi05UTNOT2tUeFZHZ3pWNURCaVpreV83aUlfWnpraEJrM3FR?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T03:29:31Z",
-    "fecha": "2026-12-22T03:31:06.580367+00:00"
-  },
-  {
-    "id": "item_1797910266_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Curiosity documenta formaciones sedimentarias en Valle Grande, Marte",
-    "resumen": "El rover Curiosity comparte sus últimos avances y fotografías geológicas explorando el cráter Gale durante la temporada de invierno marciano.",
-    "enlace": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T03:31:06.580367+00:00"
-  },
-  {
-    "id": "item_1797910266_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala 9 juegos y 3 paquetes de contenido por Navidad",
-    "resumen": "Consigue varios títulos y complementos gratuitos de forma directa en la Epic Games Store por tiempo limitado durante la temporada navideña.",
-    "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRU5CSzNQb3k1QS1YRG1UTWJ6dmNMalNxRmRUcEhhR2lKTlpGbXBNTnFWeU1mRTJGbWp0U0JqRlhWc1FIdTdFNlpncmc1X01VeDRET0RKd2NteGJPMHJVSFJjeDk3UEkyTUdjcTlrTWZDNlNoWW5oOTNLS0Z4aVZZOE1xZlg5cy01bF9zZXVYYkhqa1QzbEUxMVVhU1FWSXI1Q05WdFRJelYzNUJZMy1NeQ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T03:29:31Z",
-    "fecha": "2026-12-22T03:31:06.580367+00:00"
-  },
-  {
-    "id": "item_1797895594_1",
-    "apartado": "Anime y mangas",
-    "titulo": "BookWalker amplía su catálogo digital con obras destacadas de HERO'S INC.",
-    "resumen": "La tienda añade títulos como Idol Liberty, Bitter & Sweet, SWORDGAI y SOUL ReVIVER para lectura digital.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T23:26:34.628198+00:00"
-  },
-  {
-    "id": "item_1797895594_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga de terror 'Hai Kochira Kaiki-bu Desu' de Shima Shinya concluirá en enero",
-    "resumen": "La obra sobrenatural estrenada a finales de 2025 se prepara para su desenlace definitivo el próximo mes.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-20/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T23:26:34.628198+00:00"
   }
 ]
