@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1798004870_5",
+    "apartado": "Anime y mangas",
+    "titulo": "That Time I Got Reincarnated as a Slime anuncia calendario de temporada y primer vistazo a Clayman's Revenge",
+    "resumen": "Se revelaron las fechas de emisión para las siguientes partes de la serie principal junto con elenco y tráiler de su spin-off.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T05:47:50.293403+00:00"
+  },
+  {
+    "id": "item_1798004870_4",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime de Suikoden revela nuevo adelanto y fija el estreno de su segunda parte para el 5 de enero",
+    "resumen": "Se han presentado nuevos temas musicales interpretados por FictionJunction y Reini de cara a la continuación de la serie.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T05:47:50.293403+00:00"
+  },
+  {
+    "id": "item_1798004870_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga Shin Ikki Tousen inspirará el nuevo anime Ikki Tousen Archetype Advent en 2027",
+    "resumen": "La nueva producción reinterpretará el arco de Toutaku, el primer arco argumental adaptado en el anime original.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T05:47:50.293403+00:00"
+  },
+  {
+    "id": "item_1798004870_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga Makai no Gijō finalizará en su próximo capítulo",
+    "resumen": "La obra de Norifusa Mita y Osamu Uoto sobre un hombre recluido que entra en política por venganza llega a su fin.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/norifusa-mita-osamu-uoto-makai-no-gijo-manga-ends-in-next-chapter/.245121",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T05:47:50.293403+00:00"
+  },
+  {
+    "id": "item_1798004870_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Pragmata anuncia colaboración con Nissin Cup Noodles para vestir a Diana",
+    "resumen": "El nuevo juego de Capcom incluirá trajes inspirados en fideos instantáneos Cup Noodles regulares y de mariscos para la protagonista.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-22/dress-up-diana-in-nissin-cup-noodles-in-new-pragmata-collaboration/.245126",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T05:47:50.293403+00:00"
+  },
+  {
+    "id": "item_1798004870_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "8 nuevos juegos de Steam que ahora son gratis en PC y sin límite de acceso",
+    "resumen": "Una selección de 8 títulos que han pasado a estar disponibles sin coste alguno en Steam para jugar en PC.",
+    "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX1pHeHdBVlc1czNFcG44RDVWOFVZZDFQWktkQW9KSG5nemh2VnhzQkFCNk4wU0trNFY2Z0lGQ3hLSDNha085M3hfOUhEbHg1bHBjb0NKOTlEQWpnSHNGN2ZwOVluQjg4bDR5Q2pSaTY2MDNWNWpUXzFtTmNoeXhoYTBWbWtKbEJJVHNuOWV1TW5XbW8wNWV5ZmpXMU9HbnI0cG5rNW5XcnZmemhESFhrdTktVkVvdjcw0gHTAUFVX3lxTFAzVXE5MXpva3N4UmRzaHR5QWk5bkIzNE5tdEZ2T3FEMTdCX1A2WFB1V2RaTXR2cmxQSzdxbS1rcmMzV0xTWnlYVUR2OGc3SEt2UWltTEVnUXM4VVdaM1V1VElOSk9fV091ajdMNmstNzQxUkZCdWJUOTBOaUdvY05OTzFNX0IwdFRQVV9uN0ZJN1ZqSnk5TzJuLWJwcWdnUE1FOUZLTnBFZTBEbWUtc0JxUmF1MkNwakY0WkVhZTltV1hnaTRyNGNNTWVOcXUzdXh5ajA?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T05:47:50.293403+00:00"
+  },
+  {
     "id": "item_1797982305_0",
     "apartado": "Anime y mangas",
     "titulo": "Misuho Kobota lanza un nuevo manga de fantasía e isekai FIRE",
@@ -812,71 +878,5 @@
     "cupon": "",
     "expira": "2026-12-28T08:00:51Z",
     "fecha": "2026-12-21T08:05:30.289054+00:00"
-  },
-  {
-    "id": "item_1797840330_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Curso: Solución de problemas de rendimiento en Android (75% de descuento)",
-    "resumen": "Aprende a optimizar el rendimiento, consumo de batería, memoria y red en aplicaciones Android adquiriendo este curso en video con fuerte rebaja.",
-    "enlace": "https://sharewareonsale.com/s/troubleshooting-android-performance-video-84-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T08:00:51Z",
-    "fecha": "2026-12-21T08:05:30.289054+00:00"
-  },
-  {
-    "id": "item_1797840330_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Lorien Cleaner: Licencia de por vida para limpieza de PC (33% de descuento)",
-    "resumen": "Optimiza tu ordenador eliminando archivos basura y protegiendo tu privacidad con acceso vitalicio con descuento a través de la web promocional.",
-    "enlace": "https://sharewareonsale.com/s/lorien-cleaner-the-best-junk-cleaner-for-pc-with-lifetime-access-36-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T08:00:51Z",
-    "fecha": "2026-12-21T08:05:30.289054+00:00"
-  },
-  {
-    "id": "item_1797840330_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "G Cloud Mobile Backup: Plan ilimitado por 3 años (53% de descuento)",
-    "resumen": "Respalda y protege tus archivos móviles en la nube con almacenamiento ilimitado durante 3 años aprovechando esta oferta temporal.",
-    "enlace": "https://sharewareonsale.com/s/g-cloud-mobile-backup-unlimited-storage-plan-2-yr-subscription-47-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T08:00:51Z",
-    "fecha": "2026-12-21T08:05:30.289054+00:00"
-  },
-  {
-    "id": "item_1797840330_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "G Cloud Mobile Backup: Almacenamiento ilimitado por 3 años (74% de descuento)",
-    "resumen": "Consigue una suscripción de 3 años con almacenamiento ilimitado en la nube para respaldar y organizar tus archivos móviles de forma segura ingresando a la oferta de SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/g-cloud-mobile-backup-1tb-plan-3-year-subscription-74-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T08:00:51Z",
-    "fecha": "2026-12-21T08:05:30.289054+00:00"
-  },
-  {
-    "id": "item_1797835153_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Imagen Astronómica del Día (NASA): NGC 1365, la Gran Galaxia Espiral Barrada",
-    "resumen": "La NASA destaca una impresionante vista de NGC 1365, una majestuosa galaxia espiral barrada ubicada a 56 millones de años luz. Puedes contemplar la fotografía y su explicación científica en la web de APOD.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T06:39:13.271725+00:00"
-  },
-  {
-    "id": "item_1797831791_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Revelado el nuevo set LEGO Marvel Avengers: Batalla de Mechas de Doctor Doom vs. Thor (67003)",
-    "resumen": "Se ha presentado oficialmente el nuevo set de combate de armaduras robóticas protagonizado por Doctor Doom y Thor. Descubre los detalles y el contenido del set a través del enlace.",
-    "enlace": "https://www.thebrickfan.com/lego-marvel-avengers-doomsday-mech-battle-doctor-doom-vs-thor-67003-revealed/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T05:43:11.736165+00:00"
   }
 ]
