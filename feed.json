@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798057211_0",
+    "apartado": "Anime y mangas",
+    "titulo": "La revista CoroCoro Ichiban! cesa su publicación",
+    "resumen": "La revista infantil de manga CoroCoro Ichiban! llegará a su fin; su último número saldrá a la venta el próximo 19 de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/corocoro-ichiban-magazine-ceases-publication/.245147",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T20:20:11.135470+00:00"
+  },
+  {
     "id": "item_1798054899_0",
     "apartado": "Anime y mangas",
     "titulo": "HIDIVE transmitirá el anime de Historie",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-21T23:26:34.628198+00:00"
-  },
-  {
-    "id": "item_1797893403_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA adjudica contratos para expandir el desarrollo de una base lunar",
-    "resumen": "La NASA seleccionó a Voyager Technologies para transportar la carga útil LID-1 al polo sur de la Luna, marcando el inicio de la infraestructura para su futura base lunar.",
-    "enlace": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T22:50:03.159634+00:00"
   }
 ]
