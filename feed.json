@@ -1,5 +1,148 @@
 [
   {
+    "id": "item_1798043299_12",
+    "apartado": "Anime y mangas",
+    "titulo": "'From Far Away' revela canciones temáticas para su segunda parte en nuevo tráiler",
+    "resumen": "El anime comparte adelantos de sus próximos temas de apertura y cierre antes de continuar su emisión.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_11",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Sekiro: No Defeat' presenta nuevo avance y fecha de estreno",
+    "resumen": "La adaptación televisiva revela su tema de apertura y confirma su emisión para el 6 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/sekiro-no-defeat-tv-anime-new-video-reveals-opening-song-january-6-debut/.245139",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_10",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña del episodio 12 de 'Nia Liston: The Merciless Maiden'",
+    "resumen": "Análisis narrativo del episodio más reciente de la serie, destacando su ritmo y construcción de mundo.",
+    "enlace": "https://www.animenewsnetwork.com/review/nia-liston-the-merciless-maiden/episode-12/.245146",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Los peores animes de la temporada de otoño 2026",
+    "resumen": "Un balance crítico sobre las producciones de anime menos destacadas y con más tropiezos creativos del trimestre.",
+    "enlace": "https://www.animenewsnetwork.com/seasonal/2026/fall/.244125",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_8",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Latair the Earth' confirma su segunda temporada",
+    "resumen": "Se oficializa la continuación de la serie animada con el regreso del elenco de voces principal.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_7",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "¿Puede la microfluídica resolver la refrigeración en los centros de datos?",
+    "resumen": "Análisis sobre el uso de canales microfluídicos para enfriar servidores de alta potencia impulsados por inteligencia artificial.",
+    "enlace": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_6",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Cómo proteger la Tierra frente a las tormentas solares",
+    "resumen": "Investigadores desarrollan nuevas tecnologías e infraestructuras para mitigar el impacto electromagnético de la actividad solar extrema.",
+    "enlace": "https://spectrum.ieee.org/guarding-from-solar-storms",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_5",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Posible retraso del set LEGO Año de la Cabra del Zodiaco Chino (50028)",
+    "resumen": "Reportes indican posibles demoras en el lanzamiento y disponibilidad del nuevo set promocional temático de LEGO.",
+    "enlace": "https://www.thebrickfan.com/lego-chinese-zodiac-year-of-the-goat-50028-delayed/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_4",
+    "apartado": "NASA y Espacio",
+    "titulo": "Navidad en órbita terrestre baja",
+    "resumen": "Astronautas a bordo de la Estación Espacial Internacional comparten imágenes y celebraciones de las fiestas decembrinas desde el espacio.",
+    "enlace": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "El rover Curiosity de la NASA se convierte en la misión operativa más longeva en Marte",
+    "resumen": "Curiosity supera el récord histórico de permanencia operativa en la superficie marciana tras haber operado durante más de 5.112 días marcianos.",
+    "enlace": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Juegos gratis por tiempo limitado para PC en Steam: rol, supervivencia y estrategia",
+    "resumen": "Descubre y reclama varios títulos de PC sin costo en Steam añadiéndolos a tu biblioteca digital antes de que vuelvan a ser de pago.",
+    "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ2pHZnhaOC1wZWxQTHhGUUM1TjZlaTk0VFFDcWdXVXFDaUhhdzBtTzEya2dpZ1lGMTV5THhlREtkUjIydFk0WWNWQ3JQcGJfT1FDaTFOV3VxWDllZlpxb1pVM1c5ajBQQjRrUC1QMDJGa2QxS0VUN0JPTFhsbWdrZ0pnS2ZNX2pfejlXbUROZS0taWMwUkwxcVNzR2V6ZGp6NUZMMnZIMzBZWTdYUzlabkFfdmZUdTN0aFRHdmFoZkU5amJFLUdmMDNwY1DSAecBQVVfeXFMUHpjQk5tUDZXbWJKZVE5bFFmUm9kTGRyQlVDVUxfUmhLdXFGcGNlSFRHenVrSlhSdWpPdldKaXd6bWFpbmNVaHN0WDQydzYwTlZpamxvMS1xaGJiTnRuN3JCMXhUUGFkNS1yN0piUU0tRmc5djAwNV9hS29pbjQxaTg1QnZOVHFvX3otaDBzUy1tS1JOLWlicC1TbXNtaXFsMnl2NndLRlM1REdDNVNsOXVwTWNaVUlUUWZhRGdPMnZ1OG1lZFNCTC1adC1fX2xoVHNQNG9zOWF3bEJRY2FBak9wQnlaNm1J?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T16:18:33.106Z",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043299_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "'Dungeon Clawler' es el juego gratuito del día en Epic Games Store",
+    "resumen": "Reclama este roguelike de construcción de mazos gratis en Epic Games Store accediendo a su ficha antes de que expire la oferta diaria.",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbjZvMlNpQTY3am5Pd1ktMC1IN3FZRTZMVzJEcTcxdjVicUk4YWRNUnB3X2pVMFJfby1LQ0lGNjBaTTA1LTlyZWFUbEkzQUlRS0d6ZEx4b3J3ZGd3Vm9DZzc2SHAzLUhfRDZyUnRxZU1SQnQyTUFvMklpSVNpS1BWd2g1TjRZVGtmdERFRHJURy1SWVBYcWRhY2JxV2ZpQnpESkVrck9GTnU4U0lKMWhVVmp1WkZGNzBRRHc?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-24T16:00:00.000Z",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
+    "id": "item_1798043298_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue gratis 'Fortune Seller' en la Epic Games Store",
+    "resumen": "Reclama 'Fortune Seller' a coste cero para tu biblioteca de PC ingresando con tu cuenta en Epic Games Store antes de que finalice la promoción.",
+    "enlace": "https://store.epicgames.com/es-MX/p/fortune-seller-218103",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-24T16:00:00.000Z",
+    "fecha": "2026-12-23T16:28:18.865513+00:00"
+  },
+  {
     "id": "item_1798018668_7",
     "apartado": "NASA y Espacio",
     "titulo": "APOD: El cuerpo perdido en el remanente de supernova SNR G156.2+5.7",
@@ -735,148 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-21T20:51:31.976881+00:00"
-  },
-  {
-    "id": "item_1797886291_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña: Hello, I Am a Witch and My Crush Wants Me to Make a Love Potion! – Episodio 12",
-    "resumen": "Análisis del episodio final que evalúa cómo la adaptación al anime logró desarrollar una serie completa de doce episodios a partir de una única novela.",
-    "enlace": "https://www.animenewsnetwork.com/review/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/episode-12/.245097",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:51:31.976881+00:00"
-  },
-  {
-    "id": "item_1797883669_14",
-    "apartado": "Anime y mangas",
-    "titulo": "Ranking de videojuegos en Japón: Professor Layton lidera las ventas semanales",
-    "resumen": "Professor Layton and The New World of Steam debuta en los primeros puestos de ventas físicas y digitales en territorio japonés.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_13",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña: Ranma ½ Temporada 3 – Episodio 12",
-    "resumen": "Comentario del episodio 12 de la tercera temporada del anime de Ranma ½ y el regreso del personaje Shampoo.",
-    "enlace": "https://www.animenewsnetwork.com/review/ranma-season-3/episode-12/.245074",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_12",
-    "apartado": "Anime y mangas",
-    "titulo": "Ryōichi Ikegami lanzará su nuevo manga 'Ryo!' en verano de 2027",
-    "resumen": "El reconocido autor de manga Ryōichi Ikegami prepara una nueva obra titulada Ryo! que comenzará a publicarse a mediados de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_11",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña: A Certain Dark Item – Episodio 10",
-    "resumen": "Crítica y desglose de los acontecimientos del décimo episodio de A Certain Dark Item centrados en el personaje Mugino.",
-    "enlace": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-10/.245072",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_10",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña: From Far Away – Episodio 12",
-    "resumen": "Análisis del duodécimo episodio de la serie de anime From Far Away y el impacto del despertar en sus protagonistas.",
-    "enlace": "https://www.animenewsnetwork.com/review/from-far-away/episode-12/.245095",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_9",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Empresas biomédicas compiten por crear implantes cocleares totalmente invisibles",
-    "resumen": "Nuevas investigaciones en tecnología médica buscan integrar implantes cocleares bajo la piel para mejorar la estética y comodidad de los pacientes.",
-    "enlace": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_8",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Los fabricantes de chips de memoria de China competirán en el mercado global en 2027",
-    "resumen": "Análisis sobre la acelerada expansión de la industria china de semiconductores y su proyección para competir a escala mundial en 2027.",
-    "enlace": "https://spectrum.ieee.org/chinese-memory-industry",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_7",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "La feria virtual de empleo de IEEE conecta a 11.000 ingenieros con oportunidades laborales",
-    "resumen": "El evento virtual organizado por IEEE reunió a profesionales de la ingeniería con empresas internacionales en búsqueda de talento especializado.",
-    "enlace": "https://spectrum.ieee.org/career",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_6",
-    "apartado": "NASA y Espacio",
-    "titulo": "Datos del telescopio Hubble ayudan a descifrar el interior del planeta enano Haumea",
-    "resumen": "Observaciones astronómicas del Hubble aportan nueva información para entender la estructura interna del peculiar planeta enano con forma ovoide.",
-    "enlace": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "Las últimas imágenes de Marte de la sonda Odyssey de la NASA muestran un paisaje repleto de cráteres",
-    "resumen": "Tras 25 años recopilando datos sobre la composición y hielo de Marte, la misión orbital Mars Odyssey concluye su labor científica.",
-    "enlace": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "El propulsor Super Heavy de SpaceX se traslada a la plataforma de lanzamiento",
-    "resumen": "El primer propulsor Super Heavy llegado a Florida fue trasladado al Complejo de Lanzamiento 39A para iniciar pruebas previas al despegue.",
-    "enlace": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
-  },
-  {
-    "id": "item_1797883669_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "AI Automator para Windows con 100% de descuento",
-    "resumen": "Herramienta para programar y ejecutar flujos de trabajo con modelos de lenguaje locales o por API. Descárgala gratis en SharewareOnSale durante la promoción.",
-    "enlace": "https://sharewareonsale.com/s/free-ai-automator-100-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T20:04:55.593Z",
-    "fecha": "2026-12-21T20:07:48.365887+00:00"
   }
 ]
