@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798133820_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña del manga 'A Lullaby from Hell'",
+    "resumen": "Un análisis sobre la obra de terror 'A Lullaby from Hell', advirtiendo y explorando su contenido explícito y sangriento.",
+    "enlace": "https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T17:37:00.438337+00:00"
+  },
+  {
+    "id": "item_1798133820_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala gratis Sea of Stars solo por hoy",
+    "resumen": "Consigue gratis para PC el aclamado JRPG Sea of Stars en Epic Games Store. Inicia sesión en tu cuenta y reclámalo antes de que termine la promoción diaria.",
+    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORG42Sk81SklOb2lXRUM3blVMV1ZBRE5BMGJrZ2UyNUFrUmgzSHN0eUJobE5GUkxQU29hRXVqeTVvVzNDaS1JWmlkTHFxR0VIbUFyUHJuWHN5cF84T3pfVWRIZEQzZnBMckNkTk9PUUdOWnVfLTdqM05YaTZqQmE1X1g1bkN4a2tSTm53cXR2Zk9CYS1PYWFIYWNSWk1KSHk5bGQ1dVdKRkF1NFNGWndudER5dm1sd0hqYXJKOVdJRG41VEl0anlITE16QkhkT2hrT1NFUU9hMXRtclQxSVHSAeMBQVVfeXFMT1FOUDhCWWhwMkxNNUE4UDZBQVU2M1ZBZmhRYW5qVkJiYTloblZOVjdveEctSkd6eTNtS0pkNDVSdWpBVk5nNmxBM2loeExPNll4NlZlZ3dpNUhEbjNIUktuaXNiN1F3eGY3UjlZNzNKNmxvbEVqLWVYQVpYWHZBdndiTW5IN2wyQi03OUhJcGZ6VHIwY3lDT21uV2J4R0hWUjdDN0dVUFpUYWpDc0kyaEZtMzItYlpnUUNsTDBUMXgtUXp3M29RaFA0SDQzNUdIR2xNT0xoWERwNmtxakVUYXBhSjA?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T17:35:57Z",
+    "fecha": "2026-12-24T17:37:00.438337+00:00"
+  },
+  {
     "id": "item_1798129118_6",
     "apartado": "Anime y mangas",
     "titulo": "Reportaje especial: The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-22T22:59:48.862449+00:00"
-  },
-  {
-    "id": "item_1797978243_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Inio Asano y Yoshikazu Yasuhiko lanzarán nuevos mangas el 23 de marzo",
-    "resumen": "Ambos autores publicarán nuevas historias para la revista conjunta de Kodansha y PARCO titulada 'On the Corner'. Estarán disponibles para su lectura tras el lanzamiento editorial en marzo.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T22:24:03.337319+00:00"
-  },
-  {
-    "id": "item_1797978243_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA transmitirá caminatas espaciales para reparar el sistema térmico de la EEI",
-    "resumen": "La NASA emitirá en directo varias caminatas espaciales destinadas a arreglar el sistema de refrigeración de la Estación Espacial Internacional. Puedes seguir las transmisiones gratuitas en sus canales oficiales.",
-    "enlace": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T22:24:03.337319+00:00"
   }
 ]
