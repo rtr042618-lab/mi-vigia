@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798122753_0",
+    "apartado": "Anime y mangas",
+    "titulo": "The World's Strongest Witch: Reseña del episodio 12",
+    "resumen": "Análisis del episodio final de temporada de The World's Strongest Witch, destacando su tono tierno y entretenido pese a dejar cabos sueltos.",
+    "enlace": "https://www.animenewsnetwork.com/review/the-world-strongest-witch/episode-12/.245188",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T14:32:33.096206+00:00"
+  },
+  {
     "id": "item_1798113309_3",
     "apartado": "Anime y mangas",
     "titulo": "El anime de TV 'Arcanadea' revela su vídeo promocional principal y sus temas musicales",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-22T18:37:03.583535+00:00"
-  },
-  {
-    "id": "item_1797964623_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Juego gratis para PC con excelentes reseñas disponible por tiempo muy limitado",
-    "resumen": "Están regalando un aclamado título para PC con valoraciones muy positivas por pocas horas. Reclámalo desde la plataforma indicada en la noticia antes de que expire la oferta.",
-    "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU3p4Q3RjdGtpLVhxOGNSREJwcmJLWXRiZWxlUElobG04aWVFZW1rQVg5VzNkang5UFVpMG1lWnFlbUJpQ1FicjNmM2xxUTU5MTBQLTdGS29kNVMwZnhJeGFuMEt4VjBIRDg4OERaTTZ6cVk4X09WUEhTTmVRUDJsM1BpcWZHYldHZ2IxdU1sX2JKV29tVHFhcGN1TkJHMHg1Sm5XUlBsVGF0RW5kLXFFVFc4alowNXdnS2lIV3g3MDVBbk4xdjY2V25wX2ZaTnVBZTRsOFBkMGl3cFVRR0dISkdsa2pRb0FOT2tYOFJSX2Z3N2hfS3c?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T18:36:10Z",
     "fecha": "2026-12-22T18:37:03.583535+00:00"
   }
 ]
