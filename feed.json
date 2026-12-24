@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798139847_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Sea of Stars gratis por tiempo limitado en Epic Games Store",
+    "resumen": "Consigue gratis el galardonado RPG retro Sea of Stars en Epic Games Store. Inicia sesión en tu cuenta y reclámalo para conservarlo para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3BCenhDSmZKYVpaMHRLbG92OTljNl8yT01FcF9xOWg1dUJtVC12MXN5RTFzWVdOWVN0YlprOFJHQ2RYU19KTEhjdnU0ajR1NGM0OC1aWjFWVFNTc3FOeUExa21xeUs3SFotZDVIdjlobUhfaFotSFd0RlpwSFoxSUhXNjZ5aVVLREY2SUtBcUxRSUNlNW8wQk9Mb05qTlNFSlIyUjRlaGNHdGlNQkJjV2VrNkprMm8?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T16:00:00Z",
+    "fecha": "2026-12-24T19:17:27.215222+00:00"
+  },
+  {
     "id": "item_1798133820_1",
     "apartado": "Anime y mangas",
     "titulo": "Reseña del manga 'A Lullaby from Hell'",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-22T23:31:45.178312+00:00"
-  },
-  {
-    "id": "item_1797980388_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA programa el traslado y pruebas de carga para Artemis III",
-    "resumen": "El cohete SLS se trasladará a la plataforma 39B del Centro Espacial Kennedy para realizar pruebas de carga de combustible. Puedes seguir la cobertura oficial a través de las plataformas de la NASA.",
-    "enlace": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T22:59:48.862449+00:00"
   }
 ]
