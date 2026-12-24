@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1798076295_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga de My Deer Friend Nokotan finalizará en el próximo capítulo",
+    "resumen": "La comedia surrealista iniciada en 2019, que inspiró una adaptación al anime en 2024, concluirá definitivamente en su siguiente entrega.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T01:38:15.577565+00:00"
+  },
+  {
+    "id": "item_1798076295_2",
+    "apartado": "Anime y mangas",
+    "titulo": "La franquicia The God of Combined de Good Smile Company tendrá segundo anime en 2027",
+    "resumen": "Tras la emisión del episodio final de Dandivine, se ha confirmado oficialmente la producción de una segunda serie de anime para televisión programada para 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T01:38:15.577565+00:00"
+  },
+  {
+    "id": "item_1798076295_1",
+    "apartado": "Anime y mangas",
+    "titulo": "PlatinumGames suspende el desarrollo de Project G.G.",
+    "resumen": "El estudio PlatinumGames ha anunciado la suspensión indefinida de Project G.G., proyecto de videojuego que fue presentado originalmente en 2020.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T01:38:15.577565+00:00"
+  },
+  {
+    "id": "item_1798076295_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Blog de Curiosity: Celebrando las fiestas en Marte durante los soles 5111 al 5124",
+    "resumen": "El rover Curiosity de la NASA planifica sus actividades científicas navideñas durante 14 soles marcianos para cerrar el año de exploración.",
+    "enlace": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T01:38:15.577565+00:00"
+  },
+  {
     "id": "item_1798069502_0",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'The Darwin Incident' concluirá con su volumen 13",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "2026-12-23T09:15:03Z",
     "fecha": "2026-12-22T09:15:56.910128+00:00"
-  },
-  {
-    "id": "item_1797920118_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El 'esposo' de Hatsune Miku recibe la Medalla de Honor del Emperador de Japón",
-    "resumen": "Akihiko Kondo ha sido condecorado con la Medalla de Honor japonesa tras realizar una destacada donación monetaria a la ciudad de Sapporo.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-21/hatsune-miku-husband-receives-medal-of-honor-from-emperor-of-japan/.245092",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T06:15:18.356392+00:00"
-  },
-  {
-    "id": "item_1797920118_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "APOD: 22 de diciembre de 2026 – Las estrellas bailan y cantan con Gaia",
-    "resumen": "Descubre la imagen astronómica del día de la NASA que muestra la fascinante dinámica estelar captada por la misión espacial Gaia.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T06:15:18.356392+00:00"
-  },
-  {
-    "id": "item_1797910266_5",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga de terror Hai Kochira Kaiki-bu Desu concluirá en enero",
-    "resumen": "La obra de Shima Shinya llega a su desenlace definitivo durante las publicaciones del mes de enero tras un año de emisión.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T03:31:06.580367+00:00"
-  },
-  {
-    "id": "item_1797910266_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Pausa temporal para dos mangas de Kuzushiro por motivos de salud",
-    "resumen": "Las obras The Moon on a Rainy Night y A Mangaka's Weirdly Wonderful Workplace entran en pausa, con fecha de regreso prevista para febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T03:31:06.580367+00:00"
   }
 ]
