@@ -1,5 +1,82 @@
 [
   {
+    "id": "item_1798129118_6",
+    "apartado": "Anime y mangas",
+    "titulo": "Reportaje especial: The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All",
+    "resumen": "Análisis sobre la adaptación de la popular obra, destacando su enfoque musical y dinámica romántica.",
+    "enlace": "https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
+    "id": "item_1798129118_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Esta semana en el anime: Especial de Navidad y retrospectiva",
+    "resumen": "Columna semanal que revisa lanzamientos recientes y momentos destacados del anime bajo una temática navideña.",
+    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-24/.245160",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
+    "id": "item_1798129118_4",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Los robots humanoides dan un paso atrás con las piernas",
+    "resumen": "Artículo que analiza la tendencia en robótica de sustituir piernas bípedas por ruedas para mejorar la eficiencia industrial.",
+    "enlace": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
+    "id": "item_1798129118_3",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Oferta en set LEGO Fortnite Rave Cave (77082) en Amazon",
+    "resumen": "Descuento especial por tiempo limitado en el set oficial de LEGO Fortnite disponible directamente desde Amazon.",
+    "enlace": "https://www.thebrickfan.com/lego-fortnite-rave-cave-77082-amazon-deal-december-2026/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T16:13:09.661Z",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
+    "id": "item_1798129118_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Fortune Seller gratis por tiempo limitado en Epic Games Store",
+    "resumen": "Añade gratis Fortune Seller a tu biblioteca de Epic Games accediendo a su tienda antes de que expire la oferta del día.",
+    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXdtMmx6ZVRmSnJreW5RcUtpVC1IRW43TFlld2duOUF1Wk9DdnhrLUNVOFhJMVlYNEJ4aU5yZmZMU0ExNTNvQ253aVdqUjE3dlNMVF9MYzU4YUNfZ25rQVR6WGo2c2Iwa0VuRFZvYTFWMEJUMkpMd0dZWFFSb1l6WG9FVzVtbFVLeS1OY9IBkgFBVV95cUxQV0hVdkRSTTd5aGdhTS05RHVBeThWVmZna2x3ZVFYTmowX0hGcE9qTTBJT0E3cThfbG4wcjBSQUhPZVNjU1Q2SXhfQmFKa0Y1QmgzOG9tWjlfRWtiNnQ0YVFlV3J0cENfYlJncVlKa2RKRVJlQk05ODUtQTFJV2JzZVJ3aXhMVDFpeTA0S3FpZzVmZw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T16:00:00.000Z",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
+    "id": "item_1798129118_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store: todos los juegos gratis de Navidad 2026 y cómo conseguirlos",
+    "resumen": "Guía informativa que recopila el calendario y los títulos que Epic Games regala a diario durante las fiestas navideñas.",
+    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0hpdVI5YV9mWmhGVS1TZllOZWRKYnhfTWF2Yk9zdTVNMllvTGc5QTRoeXVJdmh5dFc4NS10Y2NMRV93ZkxWcEpsZWlhcXZGYUFGNWdnMm5TUDdkb0JMOXdwU3pxdW1uWVI0dm42UHlrVUFjb3RLRVJaZ2I1dndmeGJYa2oxUXgtU3c?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
+    "id": "item_1798129118_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Sea of Stars: Sunset Edition gratis en Epic Games Store",
+    "resumen": "Reclama gratis este aclamado juego de rol clásico en Epic Games Store antes de que termine el plazo para quedártelo para siempre.",
+    "enlace": "https://store.epicgames.com/es-MX/p/sea-of-stars-sunset-edition-c9cf97",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T16:00:00.000Z",
+    "fecha": "2026-12-24T16:18:38.182095+00:00"
+  },
+  {
     "id": "item_1798122753_0",
     "apartado": "Anime y mangas",
     "titulo": "The World's Strongest Witch: Reseña del episodio 12",
@@ -801,82 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-22T22:24:03.337319+00:00"
-  },
-  {
-    "id": "item_1797973844_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Mari Okazaki estrena un nuevo manga derivado de 'Kowloon Walled City'",
-    "resumen": "La autora lanza la obra derivada titulada 'Kowloon Jyōsai: Tatsuki Dai Ittō', con estreno programado para el 23 de diciembre.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T21:10:44.840619+00:00"
-  },
-  {
-    "id": "item_1797973844_1",
-    "apartado": "Anime y mangas",
-    "titulo": "La serie de imagen real 'My Noisy Roommate' confirma a dos nuevos miembros de su reparto",
-    "resumen": "Los actores Yūki Hayama y Rintarō Hinotsu se suman formalmente al elenco de la próxima adaptación en acción real.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-my-noisy-roommate-series-reveals-2-more-cast-members/.245108",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T21:10:44.840619+00:00"
-  },
-  {
-    "id": "item_1797973844_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La era dorada de la NASA: Un histórico 2026 de la Luna a Marte",
-    "resumen": "Resumen de los principales hitos espaciales de 2026, destacando la misión Artemis II y los nuevos planes para la Luna y Marte.",
-    "enlace": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T21:10:44.840619+00:00"
-  },
-  {
-    "id": "item_1797967976_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El segundo adelanto del anime Aoharu Once More Light revela su tema de cierre",
-    "resumen": "Los actores de voz principales interpretarán la canción final producida por Tonbi para la serie animada.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/aoharu-once-more-light-anime-2nd-teaser-promo-video-reveals-ending-theme-song/.245132",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T19:32:56.584107+00:00"
-  },
-  {
-    "id": "item_1797967976_1",
-    "apartado": "Anime y mangas",
-    "titulo": "La película del 10.º aniversario de Aikatsu Stars suma a Anna Nagase a su elenco",
-    "resumen": "La actriz de voz Anna Nagase dará vida al nuevo personaje llamado Spica en la próxima película de la franquicia.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/aikatsu-stars-10th-anniversary-film-casts-anna-nagase/.245128",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T19:32:56.584107+00:00"
-  },
-  {
-    "id": "item_1797967976_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Yaiba: Samurai Legend Temporada 2 llegará a Hulu el 9 de enero y a Netflix el 15 de mayo",
-    "resumen": "La segunda temporada del anime se estrenará en streaming a través de Hulu y posteriormente en Netflix.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T19:32:56.584107+00:00"
-  },
-  {
-    "id": "item_1797964623_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life' continuará con el arco 'THUG'",
-    "resumen": "Se ha presentado una nueva imagen promocional confirmando la continuación de la serie con la adaptación del arco 'Hangure'.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life-anime-continues-with-thug-arc/.245133",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T18:37:03.583535+00:00"
   }
 ]
