@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798149864_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Los animes más esperados de 2027: estrenos y nuevas temporadas",
+    "resumen": "Una recopilación con las series de animación japonesa más anticipadas y sus fechas previstas de estreno para 2027. Consulta el listado completo a través del enlace.",
+    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jeTlUSERIZU1ROGYwMjhBTG9ySmpnS1c2bW1IMHFKSnJsNU0zak1idjNVSjB1ZnJjbjFRa1FoYmROR0YzMGRKOEdDTnFaRUl5c2hVd0p0b256MXd3eVZDWkpmd0l0dmszYndYVEIwVHg1aVdBRENhVzFKS2JpZ9IBfkFVX3lxTE14TW5oSEUxcF9UM3BJbmRPLWREZENHUVNPQ3JMVlAzeWtVZFo2R3AzR01yNWJNUE1tTkdYU1BlT21ablFSajU0TVFkREs2MUQ3MXdGbWpNMzNyQUdUT3hVa3BZdHNDS2sySzY4azdXR1YxakVIbVhRdmVTWEttZw?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T22:04:24.035329+00:00"
+  },
+  {
     "id": "item_1798139847_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Sea of Stars gratis por tiempo limitado en Epic Games Store",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-23T05:47:50.293403+00:00"
-  },
-  {
-    "id": "item_1797982305_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Misuho Kobota lanza un nuevo manga de fantasía e isekai FIRE",
-    "resumen": "Se ha estrenado la obra 'Isekai Fire Heimin Shōjo wa Konse koso Nonbiri Inkyo ga Shitai!', una nueva historia de fantasía ya disponible para los lectores.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T23:31:45.178312+00:00"
   }
 ]
