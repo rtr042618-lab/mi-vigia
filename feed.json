@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798082680_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Animadores de Jujutsu Kaisen y Chainsaw Man debaten sobre la producción de anime en la era de la IA",
+    "resumen": "Yūji Tokuno e Hisaaki Okui reflexionan sobre el impacto de la inteligencia artificial generativa y las animaciones hechas por fans antes de los estrenos oficiales.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-23/2-jujutsu-kaisen-chainsaw-man-animators-discuss-making-anime-in-generative-ai-era/.245124",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T03:24:40.738201+00:00"
+  },
+  {
+    "id": "item_1798082680_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Shiki Yamori y Nana Sorano lanzan un nuevo manga de comedia romántica culinaria",
+    "resumen": "Una nueva comedia romántica sobre una amante de la gastronomía y las aplicaciones de citas se estrenará el 28 de diciembre.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T03:24:40.738201+00:00"
+  },
+  {
+    "id": "item_1798082680_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Hana Hasumi estrena la adaptación al manga de la novela 'Roze to Uso'",
+    "resumen": "Se lanzó oficialmente la adaptación al manga de la novela de Takako Midori, disponible para lectura en plataformas editoriales japonesas.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T03:24:40.738201+00:00"
+  },
+  {
     "id": "item_1798076295_3",
     "apartado": "Anime y mangas",
     "titulo": "El manga de My Deer Friend Nokotan finalizará en el próximo capítulo",
@@ -844,39 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-29T09:15:03Z",
-    "fecha": "2026-12-22T09:15:56.910128+00:00"
-  },
-  {
-    "id": "item_1797930957_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "AdGuard VPN: 5 Años de Cobertura con 87% de Descuento",
-    "resumen": "Servicio de VPN con cifrado avanzado y alta velocidad para proteger tu privacidad en línea. Adquiere el plan con gran descuento en la página de la oferta.",
-    "enlace": "https://sharewareonsale.com/s/adguard-vpn-1-yr-subscription-72-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T09:15:03Z",
-    "fecha": "2026-12-22T09:15:56.910128+00:00"
-  },
-  {
-    "id": "item_1797930957_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Festival de Regalos Navideños 2026 (SwifDoo PDF y más)",
-    "resumen": "Evento especial con licencias de software gratuitas por tiempo limitado, incluyendo SwifDoo PDF. Descarga el paquete y sigue las instrucciones del archivo incluido.",
-    "enlace": "https://www.giveawayoftheday.com/christmas-2026-giveaway-party/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T09:15:03Z",
-    "fecha": "2026-12-22T09:15:56.910128+00:00"
-  },
-  {
-    "id": "item_1797930957_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "UnHackMe 19.0 Gratis para Windows",
-    "resumen": "Herramienta especializada en detectar y eliminar rootkits, troyanos y malware rebelde. Descárgala y actívala gratis durante el periodo de la promoción.",
-    "enlace": "https://www.giveawayoftheday.com/unhackme-19-0/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-23T09:15:03Z",
     "fecha": "2026-12-22T09:15:56.910128+00:00"
   }
 ]
