@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1798113309_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime de TV 'Arcanadea' revela su vídeo promocional principal y sus temas musicales",
+    "resumen": "Se publica el tráiler principal de la serie animada que adelanta el opening de Sou y el ending interpretado por SILENT SIREN.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/arcanadea-tv-anime-main-promotional-video-previews-theme-songs/.245202",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T11:55:09.984376+00:00"
+  },
+  {
+    "id": "item_1798113309_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "El telescopio Hubble capta a una estrella despojando a su planeta de su atmósfera",
+    "resumen": "Astrónomos descubrieron mediante el Hubble cómo el intenso campo magnético de una estrella arrastra y canaliza los gases atmosféricos de un exoplaneta.",
+    "enlace": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T11:55:09.984376+00:00"
+  },
+  {
+    "id": "item_1798113309_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Los creadores de ChatGPT desarrollan dos videojuegos gratuitos que sorprenden por su apartado gráfico",
+    "resumen": "OpenAI presenta dos títulos creados en tiempo récord mediante inteligencia artificial; están disponibles para jugar sin costo como demostración técnica.",
+    "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd3RZR1RPek1weURzTDE3azI2MTJHQkpsWTNiNmV1QUxiTnRtV0FiYW9xazdXU3dxZ3dyc0J3Y2FwVk0tdzNjNFk1SFdvVEJlaEZaYVk0bGRjYUh2aHhWYjJIU25lMGE1NXY5eDE5ekxTRWd4bElMdm8tZmxoR0RaaW9sQ2VJal9aa0JTdEZYeVpyWHJab2NXX3dlalU3c1Q4N1pKTnl6TFpHcDk3UVIxVUtYUXVDbDNoazQ0SmZvekpzMW5VdkJZQ2Jkc3RvNW5sRGhuM2U5by1najU4TGs3ZHdreFRvV05JZHBnM1Z30gHzAUFVX3lxTE51M0dsYU1mYVhqUlhEc0I0ZG9FWHdpX3ZJMGhjakNQUUpRTDdZNEt2dTBUY3RTYXJZZDVvMV9salNvNEtkRWVLMEIxQ3pLYVBIRnRNTjNqaWRfbHpXclJOMjRmNkFya2tzVWlBSjMyM3B0aTJBQkFaLWRHNXBvWTd6cy1VMnc1YlpUNUctaGRoNUFjUk1IeWozWlh1QTR6aDZaZURsMGJvWkJsWlBkN2t1YWRvdDItTFhjZzRHYkRSaVFkTHVCOElKOEZBZU55ZGV4RW9kVHlBSERQS1FhTTM0eTdyallpY0hRRnhCbkFvZmdWOA?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T11:55:09.984376+00:00"
+  },
+  {
+    "id": "item_1798113309_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Descubre una extensión para no perderte ningún juego gratis en Steam, Epic y más",
+    "resumen": "Herramienta para navegadores que te alerta y recopila automáticamente todos los juegos gratuitos disponibles en plataformas como Steam, Epic Games y Prime Gaming.",
+    "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVHlteVhYcEtrbXdrUDZNTDdpcUtkaXRoOEVFWm54MWItZXZNU3VfdmNsNU1iTEljSjI4SjF4Qk1tSW43elpPaW9KRjhiNDVkVkN4LW1lX2FMY2tvWXhkVFhmaXFxdUZOTFBwTDRndm1VQkp4ekhGSlNhMVV4Ukx0R0VoaGRwQ2xCeEtvQWVBOU9uREV5MXU1ZTVuVUxMTF9SdFc0MWdvdUU0S2xrS2dwM0RLYzFOUEl3NXRTaGpCX2pCQXRMVXNzN1VfenVTTmNtb19maWVOQ0tHeXdBSW1jeml4N3p6R3VOWGfSAe8BQVVfeXFMTkYzY0ZqazROdklidDhpODJRa2dLaHZrYk1qSjZDbnBNZEFxUVhIVlFXeWh6S1FpdjNJQXBfTDBpckN5LVVGUTNxNllGQ3BURmxqUUJpOHpxUDBRSWpFVEpUUUQ5RHFESzVSY29tbUt2cVRqYWFYV0htclNOS21JdFF3eWF6dFNlZ0Z3czRJdEp3NGdtRXIyVVlia1M4U2poR2ZOZEZST1pweTV5UUhhSXNrRW9qVmNwaEpEZ2N2eTA0UHFlS3hFUkw0ZlN0NGJXTU1MdWdpZ0RPdHBTTGlEaEl6QVBzdHd0b1RJRzVrU28?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T11:55:09.984376+00:00"
+  },
+  {
     "id": "item_1798107308_4",
     "apartado": "Anime y mangas",
     "titulo": "El anime 'Otherworldly Munchkin' suma a Ruriko Aoki y Makoto Furukawa al elenco",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "2026-12-23T18:36:10Z",
     "fecha": "2026-12-22T18:37:03.583535+00:00"
-  },
-  {
-    "id": "item_1797962256_11",
-    "apartado": "Anime y mangas",
-    "titulo": "La película live-action de Zelda estrena tráiler y confirma nuevos actores",
-    "resumen": "Nintendo y Sony presentan el primer avance de la adaptación de acción real de The Legend of Zelda revelando a Ganondorf e Impa.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_10",
-    "apartado": "Anime y mangas",
-    "titulo": "This Week in Anime: Especial navideño con fantasmas del pasado",
-    "resumen": "Columna semanal que revisa momentos memorables del anime inspirándose en el clásico navideño de Charles Dickens.",
-    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-22/.245088",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_9",
-    "apartado": "Anime y mangas",
-    "titulo": "El webtoon 'Nano Machine' galardonado en los Korea Content Awards 2026",
-    "resumen": "La popular obra surcoreana gana el Premio del Presidente en la categoría de cómics por su éxito e impacto cultural.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/nano-machine-webtoon-wins-comics-category-president-award-at-2026-korea-content-awards/.245076",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña del episodio 9 del anime 'Psyren'",
-    "resumen": "Análisis del noveno capítulo de la adaptación al anime de Psyren y el impacto visual de sus escenas de acción.",
-    "enlace": "https://www.animenewsnetwork.com/review/psyren/episode-9/.245115",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
   }
 ]
