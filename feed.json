@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1798107308_4",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Otherworldly Munchkin' suma a Ruriko Aoki y Makoto Furukawa al elenco",
+    "resumen": "Ambos actores de voz darán vida a una guardabosques elfa y a un clérigo humano en la próxima adaptación al anime.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T10:15:08.189300+00:00"
+  },
+  {
+    "id": "item_1798107308_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Mera×Death: Shinigami to Boku no Ijō na Koi' de Monster Strike presenta su tercer video",
+    "resumen": "La esperada adaptación animada lanzó un nuevo avance previo a su estreno oficial programado para el 5 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-posts-3rd-video/.245195",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T10:15:08.189300+00:00"
+  },
+  {
+    "id": "item_1798107308_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Ghibli Park se expandirá con un área dedicada a 'Nausicaä del Valle del Viento'",
+    "resumen": "El parque temático iniciará la Fase 3 de su plan de expansión a partir de 2030 con una zona inspirada en el clásico de Hayao Miyazaki.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T10:15:08.189300+00:00"
+  },
+  {
+    "id": "item_1798107308_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'The Demons Are Planning Something Good' revela más elenco, equipo y estreno en abril",
+    "resumen": "Se han confirmado las incorporaciones de Hiroyuki Yoshino, Shūichirō Umeda y Hikaru Tōno al elenco principal de esta nueva producción.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-24T10:15:08.189300+00:00"
+  },
+  {
+    "id": "item_1798107308_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "SnippyText 1.0.44 para Windows gratis",
+    "resumen": "Herramienta para expandir texto y gestionar snippets que te evita escribir lo mismo repetidamente. Consíguelo gratis por tiempo limitado en Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/snippytext/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-25T10:14:52Z",
+    "fecha": "2026-12-24T10:15:08.189300+00:00"
+  },
+  {
     "id": "item_1798093143_6",
     "apartado": "Anime y mangas",
     "titulo": "El manga Shinigami-san wa Yomei Hantoshi tendrá adaptación al anime en abril",
@@ -822,61 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Crítica de la serie de anime 'A Livid Lady's Guide to Getting Even'",
-    "resumen": "Reseña que analiza la narrativa y el desarrollo del conflicto de venganza que impulsa la trama de la protagonista.",
-    "enlace": "https://www.animenewsnetwork.com/review/a-livid-lady-guide-to-getting-even/anime-series/.243962",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_6",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "El futuro de la IA podría revivir viejos conceptos neuronales",
-    "resumen": "Un análisis técnico sobre cómo las redes neuronales recurrentes podrían recuperar protagonismo frente a los modelos basados en Transformers.",
-    "enlace": "https://spectrum.ieee.org/recurrent-neural-network",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_5",
-    "apartado": "Libros y Juguetes",
-    "titulo": "LEGO anuncia oficialmente el set 'Lamine Yamal – Soccer Highlights'",
-    "resumen": "La marca de bloques presenta un nuevo set de colección dedicado a los momentos cumbre del futbolista Lamine Yamal.",
-    "enlace": "https://www.thebrickfan.com/lego-editions-lamine-yamal-soccer-highlights-43036-officially-announced/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "Impresionante captura de la Gran Nube de Magallanes por la NASA",
-    "resumen": "El telescopio espacial Nancy Grace Roman revela una nueva y detallada vista estrellada de la galaxia satélite de la Vía Láctea.",
-    "enlace": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-22T17:57:35.731299+00:00"
-  },
-  {
-    "id": "item_1797962256_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "VCap Downloader PRO gratis con 100% de descuento",
-    "resumen": "Descarga de forma gratuita esta herramienta para capturar audio y vídeo de internet a través de la promoción de SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/free-vcap-downloader-pro-100-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-25T17:56:19.671Z",
     "fecha": "2026-12-22T17:57:35.731299+00:00"
   }
 ]
