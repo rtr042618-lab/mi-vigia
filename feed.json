@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798180520_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte I)",
+    "resumen": "Recopilación de ilustraciones y saludos navideños oficiales de franquicias populares como Bleach, Solo Leveling, Persona y Medalist.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T06:35:20.269919+00:00"
+  },
+  {
+    "id": "item_1798180520_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: Región de formación estelar S106: El ángel de nieve celestial",
+    "resumen": "La NASA comparte la Imagen Astronómica del Día destacando la nebulosa bipolar S106, cuya forma asemeja la figura de un ángel en el cosmos.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T06:35:20.269919+00:00"
+  },
+  {
     "id": "item_1798173750_0",
     "apartado": "Anime y mangas",
     "titulo": "El anime «Promise Me the Spotlight» estrena su primer video promocional",
@@ -852,28 +874,6 @@
     "titulo": "That Time I Got Reincarnated as a Slime anuncia calendario de temporada y primer vistazo a Clayman's Revenge",
     "resumen": "Se revelaron las fechas de emisión para las siguientes partes de la serie principal junto con elenco y tráiler de su spin-off.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T05:47:50.293403+00:00"
-  },
-  {
-    "id": "item_1798004870_4",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime de Suikoden revela nuevo adelanto y fija el estreno de su segunda parte para el 5 de enero",
-    "resumen": "Se han presentado nuevos temas musicales interpretados por FictionJunction y Reini de cara a la continuación de la serie.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/suikoden-anime-new-video-reveals-2nd-part-january-5-start-new-theme-songs/.245122",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T05:47:50.293403+00:00"
-  },
-  {
-    "id": "item_1798004870_3",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Shin Ikki Tousen inspirará el nuevo anime Ikki Tousen Archetype Advent en 2027",
-    "resumen": "La nueva producción reinterpretará el arco de Toutaku, el primer arco argumental adaptado en el anime original.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/shin-ikki-tousen-manga-gets-ikki-tousen-archetype-advent-anime-in-2027/.245149",
     "urgente": false,
     "cupon": "",
     "expira": "",
