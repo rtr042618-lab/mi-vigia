@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798209442_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Los animes más esperados para la temporada de invierno de 2027",
+    "resumen": "Repaso de los estrenos de anime más destacados de la temporada invernal de 2027, incluyendo producciones como Dengeki Daisy y Bless. Puedes consultar la guía completa y las series a seguir en el enlace.",
+    "enlace": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T14:37:22.227363+00:00"
+  },
+  {
     "id": "item_1798191185_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Una extensión te permite reclamar automáticamente juegos gratis de Steam, Epic Games y GOG",
@@ -863,17 +874,6 @@
     "titulo": "Paquete integral de desarrollo Raspberry Pi y Arduino (83% de descuento)",
     "resumen": "Colección de 9 cursos para crear proyectos de electrónica, Linux, C++ y programación con fuerte descuento por tiempo limitado.",
     "enlace": "https://sharewareonsale.com/s/the-all-in-one-raspberry-pi-arduino-developer-bundle-83-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T09:33:09Z",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_5",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete de cursos Raspberry Pi y Python Hacker (74% de descuento)",
-    "resumen": "Más de 20 horas de formación práctica en Python 3, Raspberry Pi y Arduino para aprender desarrollo y hacking con gran rebaja.",
-    "enlace": "https://sharewareonsale.com/s/the-2022-complete-raspberry-pi-python-hacker-bundle-97-discount",
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-30T09:33:09Z",
