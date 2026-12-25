@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798191185_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Una extensión te permite reclamar automáticamente juegos gratis de Steam, Epic Games y GOG",
+    "resumen": "Descubre una herramienta para navegadores diseñada para añadir a tus bibliotecas las promociones y títulos gratuitos de las principales tiendas de PC sin intervención manual.",
+    "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWG9EU000cXdEWGVQS0tRXzVNOFFTcE5wZFZOVWdmUUY1aW5KSTUtVnJld1BWb1hJNmh1TV9yUWZScWM1ZGZmWE5zZ2xzYllOekRkZk5uaXZmNWUyMmVxOVU5dVhSbjJhaVg0NEJpMkliSlZpbUQzbXlsYzBWcWFXYk9QcktBLVZBM19fc2ZiNWctVmU2ZzJGWGdBbmY2QXNLWG9qc1FldHE4M0p0LTBHVDlTMXUybzAzb2R1bFpzazZoZ3A5Zm9neThrMW9WVi0yYUFwRmpocndzX0wzNEpnYTZ4UEgtbHY1TndqYnNSZlEwMnVmR2JfbXM3U0pVaDhsRFR0QWlGVEVfOEdwT3BOSnJQWVNlQQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T09:33:05.910611+00:00"
+  },
+  {
     "id": "item_1798188442_3",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Suscripción de 1 año a Shells™ Personal Cloud Computer (73% de descuento)",
@@ -866,17 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-30T09:33:09Z",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Familio Private Backup Platform (55% de descuento)",
-    "resumen": "Plataforma privada y segura para guardar recuerdos, fotos y contactos familiares con licencia de por vida en oferta limitada.",
-    "enlace": "https://sharewareonsale.com/s/familio-private-backup-platform-lifetime-subscription-86-discount",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
     "fecha": "2026-12-23T09:37:48.013487+00:00"
   }
 ]
