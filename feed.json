@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1798188442_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de 1 año a Shells™ Personal Cloud Computer (73% de descuento)",
+    "resumen": "Ejecuta un escritorio virtual completo en la nube desde cualquier dispositivo en minutos. Disponible con un descuento del 73% por tiempo limitado.",
+    "enlace": "https://sharewareonsale.com/s/shells-personal-cloud-computer-1-yr-subscription-plus-plan-73-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-01T08:43:56Z",
+    "fecha": "2026-12-25T08:47:22.369236+00:00"
+  },
+  {
+    "id": "item_1798188442_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Curso Introductorio de Desarrollo para macOS (89% de descuento)",
+    "resumen": "Aprende desarrollo para Mac creando una app del clima y un clon de Slack con proyectos guiados. Accede a la oferta con gran descuento en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/intro-to-macos-development-90-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-01T08:43:56Z",
+    "fecha": "2026-12-25T08:47:22.369236+00:00"
+  },
+  {
+    "id": "item_1798188442_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Plan Starter de Surfshark VPN con 76% de descuento",
+    "resumen": "Navega de forma segura y accede a tus contenidos en dispositivos ilimitados con servidores optimizados. Promoción por tiempo limitado para nuevos usuarios.",
+    "enlace": "https://sharewareonsale.com/s/surfshark-vpn-2-yr-subscription-76-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-01T08:43:56Z",
+    "fecha": "2026-12-25T08:47:22.369236+00:00"
+  },
+  {
+    "id": "item_1798188442_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Christmas Elf 3.6 para Windows (Gratis)",
+    "resumen": "Decora por completo tu escritorio de Windows con motivos y efectos navideños. Consíguelo gratis desde la web de la promoción antes de que termine el día.",
+    "enlace": "https://www.giveawayoftheday.com/christmas-elf-3-6/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T08:43:56Z",
+    "fecha": "2026-12-25T08:47:22.369236+00:00"
+  },
+  {
     "id": "item_1798185114_0",
     "apartado": "Anime y mangas",
     "titulo": "El anime 'Booty Royale: Never Go Down Without a Fight!' presenta su tema musical en un nuevo video",
@@ -833,50 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Suscripción de por vida a AdLock Ad Blocker (94% de descuento)",
-    "resumen": "Bloqueador integral de anuncios, ventanas emergentes y rastreadores para todos tus dispositivos con un descuento masivo por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/adlock-ad-blocker-lifetime-subscription-60-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T09:33:09Z",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "MockGo GPS Location Spoofer para iPhone (49% de descuento)",
-    "resumen": "Herramienta para simular ubicaciones GPS en iPhone sin necesidad de jailbreak con suscripción de por vida rebajada por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/mockgo-jailbreak-free-iphone-gps-location-spoofer-lifetime-subscription-49-discount",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Ashampoo COLOR #8 gratis",
-    "resumen": "Software de optimización y edición creativa de imágenes con herramientas automáticas y filtros. Puedes obtener tu licencia gratuita temporalmente en la web de la promoción.",
-    "enlace": "https://www.giveawayoftheday.com/ashampoo-color-8/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T09:33:09Z",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "CopyShelf para Windows gratis",
-    "resumen": "Un potente gestor de portapapeles para Windows disponible gratis por tiempo limitado. Descárgalo desde el enlace y sigue las instrucciones del archivo adjunto.",
-    "enlace": "https://www.giveawayoftheday.com/copyshelf/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T09:33:09Z",
     "fecha": "2026-12-23T09:37:48.013487+00:00"
   }
 ]
