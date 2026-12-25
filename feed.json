@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798185114_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Booty Royale: Never Go Down Without a Fight!' presenta su tema musical en un nuevo video",
+    "resumen": "El sitio web oficial de la adaptación al anime del manga de Rui Takatō ha revelado un adelanto en video que permite escuchar su tema musical principal.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T07:51:54.850580+00:00"
+  },
+  {
     "id": "item_1798180520_1",
     "apartado": "Anime y mangas",
     "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte I)",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "2026-12-24T09:33:09Z",
     "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798004870_5",
-    "apartado": "Anime y mangas",
-    "titulo": "That Time I Got Reincarnated as a Slime anuncia calendario de temporada y primer vistazo a Clayman's Revenge",
-    "resumen": "Se revelaron las fechas de emisión para las siguientes partes de la serie principal junto con elenco y tráiler de su spin-off.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-22/that-time-i-got-reincarnated-as-a-slime-anime-season-4-reveals-debuts-for-parts-4-5-clayman-revenge-/.245127",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T05:47:50.293403+00:00"
   }
 ]
