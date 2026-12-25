@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798240691_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Seven Seas licencia el manga 'A Big Rabbit Has Taken a Liking to Me?!' y 17 obras más",
+    "resumen": "La editorial Seven Seas anuncia la adquisición de los derechos para publicar 18 nuevos títulos de manga y novelas ligeras en occidente a partir de 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-25/seven-seas-licenses-a-big-rabbit-has-taken-a-liking-to-me-manga-17-more-titles/.244636",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T23:18:11.585576+00:00"
+  },
+  {
+    "id": "item_1798240691_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala 5 juegos y 3 contenidos adicionales por Navidad",
+    "resumen": "Epic Games Store ofrece varios títulos y recompensas gratis por tiempo limitado durante su promoción navideña. Reclámala en su tienda web o aplicación para conservarlos en tu biblioteca permanentemente.",
+    "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQc3RORklkTWkyZkRJV2t4ZzByamUzNEZMdHJGUEN5NEZUZ1k2c2gxNGhMQ3RyTWJqdEJvUlAycDEtaFJad0w2bk5pUXhxdlRTZVI3blJGV1ladmZSM0tFbjRVRXhyWXM4cjZpSUM2OGlGOFNnbndlTXR5RVl1a3NMNUcxd3R5YmswbUotVnJTMm9Md0xSdGh1TVZFRy1lWUk3UHRHYVRwWF9KUFFYTG55Sk1xMXFNNW5QbC1ZTGVwczI0SFk?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T23:14:55Z",
+    "fecha": "2026-12-25T23:18:11.585576+00:00"
+  },
+  {
     "id": "item_1798231632_1",
     "apartado": "Anime y mangas",
     "titulo": "Gran final de temporada de Black Clover: fecha, hora y dónde ver el episodio 13",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-23T18:59:53.450435+00:00"
-  },
-  {
-    "id": "item_1798052393_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala hoy un juego narrativo de lectura de tarot",
-    "resumen": "Reclama gratis este original juego desde la tienda de Epic Games antes de que termine la promoción diaria para conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQV3BEVjZseko1dTRaNExWMmoyQTVjb3BmNUxSTmFDdGcyMWVOYjNISmVXSTlnbFRqcnRvalFVUFd0YVBuTXRmN0xqcm1mdkV6Vk5TTDJRajI3SHFNTFRsNkJqdURlVFNfMlpDS0lkNDR3WmpOMVRKdkpOZTlFRllpV1l2MmpIczVRb3JlZmNYUXI2NklhWU5ocUlIM09LQ1dNWWFIR1p6U1pWeGZiRnU4allNTk1TNnhBelZsbmtab1hUck03QXEzY0diWG1DS2FlcGxOVk1QODFicmRVU2tUYWUtc9IB6AFBVV95cUxNTGJOQXhiN2l2UTR0ZmVoTVVjODFOY3hNc1gyRGdjMXFvWXBlWXF4dHZudDZfRy1ySGQ4d0hfQnVRZEo2anp3dFlQNjBadmwwdnFYNFRMOGtPNGdEWDZ5cmhFbVNDQW1yQVczR3FxWHNQandOVUZaMi1vWEVLSHhObGt4Nlg0SndUN0VJcW9nWEVJTm5aMk1OWjE3a21vZ09jS1gxek9JdXRPYUNISzhjZHZLZ2FkYXYxVFBxTm9TZHNoUWFJZy1jVDdDZFMtSjFtTnlWNkpwejlSdHZSdDRNTGlxMm1Ka3Yz?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-24T18:58:04Z",
-    "fecha": "2026-12-23T18:59:53.450435+00:00"
-  },
-  {
-    "id": "item_1798043299_12",
-    "apartado": "Anime y mangas",
-    "titulo": "'From Far Away' revela canciones temáticas para su segunda parte en nuevo tráiler",
-    "resumen": "El anime comparte adelantos de sus próximos temas de apertura y cierre antes de continuar su emisión.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/from-far-away-anime-new-video-reveals-2nd-part-theme-songs/.245162",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T16:28:18.865513+00:00"
   }
 ]
