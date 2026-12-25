@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798224075_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte IV)",
+    "resumen": "Una recopilación de ilustraciones y mensajes festivos oficiales de diversas franquicias de anime como Re:ZERO, Dr. Stone y Bunny Girl Senpai.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iv/.245227",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T18:41:15.626852+00:00"
+  },
+  {
+    "id": "item_1798224075_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue Deathloop GRATIS para PC en Epic Games Store por tiempo limitado",
+    "resumen": "Epic Games regala el aclamado juego de acción Deathloop por Navidad. Inicia sesión en la Epic Games Store y reclámalo para conservarlo permanentemente en tu biblioteca.",
+    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQaWxjM244RVVGWlAwaHVDZTVoYkstSzl4eWY2T01vZ2dWZVZoTVRjdUgxTlRDLXhJbkhvU2VhRnNCcmVIeGRCLTlHclR6aTlHQmpHSUZFVTlzbmRFYjR0ZVlKQUxnaU5hcTV5WWVKTElJREdKNjdJNHBXOFBWeWloU2JabFVieER2NzNjMHdiR0ZpQVJRaVRUMmN4TFhCdnRzTTFqTTZlRUw1blRqbURaejViN3hMT2NFWVdzWDZxZ3MzLVJPRzNJZlYtZGRuWmpOdFQ4YkdSTlUyVlBIczg3d1J1ajY1d0xETnpiS1RDNkZVU1VuUnhudUh5cmc0cl9CNVHSAYcCQVVfeXFMTjBMVzlsLS1oNlBxWkFpdW83MkhVUXU5U29jMExVOXIyLW53cC00cmQ0RFN1TUZBelNXWHNMa1d1dzAxV0JsN0hQRzBQWllNM2lnWWRyNFVGWGhrWktFMkptVWdYUHNiUk5SaGdoSW9VU3FoTDdkaXk4YlQ3S0dTa0ZLT2lGVFhEY05aeG9oaFRPUUptZHVEM2wtZ0J1Q3E1WElvb1lBNjZHSkc0QklrRTB2Yi1PaE82YjM3elcxalE5RHM2ZEQtV2RndU9kemlyRUJ0clpwZ2Y0Rlc3MTJ0bHRIaXdGV3Y0NkRhVEpXb1MwQWVJT1lidUlwVWVEblEzdzBtSUI1eG8?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T18:39:47Z",
+    "fecha": "2026-12-25T18:41:15.626852+00:00"
+  },
+  {
     "id": "item_1798221838_6",
     "apartado": "Anime y mangas",
     "titulo": "Nuevo vídeo de I Lost My Adventurer's License revela el tema de cierre de Mono no Aware",
@@ -852,28 +874,6 @@
     "titulo": "Los peores animes de la temporada de otoño 2026",
     "resumen": "Un balance crítico sobre las producciones de anime menos destacadas y con más tropiezos creativos del trimestre.",
     "enlace": "https://www.animenewsnetwork.com/seasonal/2026/fall/.244125",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T16:28:18.865513+00:00"
-  },
-  {
-    "id": "item_1798043299_8",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Latair the Earth' confirma su segunda temporada",
-    "resumen": "Se oficializa la continuación de la serie animada con el regreso del elenco de voces principal.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/latair-the-earth-anime-gets-2nd-season/.245165",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T16:28:18.865513+00:00"
-  },
-  {
-    "id": "item_1798043299_7",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "¿Puede la microfluídica resolver la refrigeración en los centros de datos?",
-    "resumen": "Análisis sobre el uso de canales microfluídicos para enfriar servidores de alta potencia impulsados por inteligencia artificial.",
-    "enlace": "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
     "urgente": false,
     "cupon": "",
     "expira": "",
