@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798216481_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Firefly Wedding' estrenará su segunda temporada en 2027",
+    "resumen": "Se confirma oficialmente la producción de la segunda temporada de la serie con el regreso del director Takahiro Kamei.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-25T16:34:41.020009+00:00"
+  },
+  {
+    "id": "item_1798216481_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "[EPIC GAMES] Consigue DEATHLOOP gratis para PC",
+    "resumen": "Reclama gratis y para siempre el aclamado shooter de bucle temporal DEATHLOOP directamente desde la Epic Games Store.",
+    "enlace": "https://store.epicgames.com/es-MX/p/deathloop",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-26T16:00:00.000Z",
+    "fecha": "2026-12-25T16:34:41.020009+00:00"
+  },
+  {
     "id": "item_1798209442_0",
     "apartado": "Anime y mangas",
     "titulo": "Los animes más esperados para la temporada de invierno de 2027",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-24T16:00:00.000Z",
     "fecha": "2026-12-23T16:28:18.865513+00:00"
-  },
-  {
-    "id": "item_1798018668_7",
-    "apartado": "NASA y Espacio",
-    "titulo": "APOD: El cuerpo perdido en el remanente de supernova SNR G156.2+5.7",
-    "resumen": "Imagen astronómica del día de la NASA que explora los restos y enigmas tras la explosión de una supernova en el espacio profundo.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
-  },
-  {
-    "id": "item_1798018668_6",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete integral de desarrollo Raspberry Pi y Arduino (83% de descuento)",
-    "resumen": "Colección de 9 cursos para crear proyectos de electrónica, Linux, C++ y programación con fuerte descuento por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/the-all-in-one-raspberry-pi-arduino-developer-bundle-83-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T09:33:09Z",
-    "fecha": "2026-12-23T09:37:48.013487+00:00"
   }
 ]
