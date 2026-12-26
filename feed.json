@@ -1,5 +1,115 @@
 [
   {
+    "id": "item_1798307981_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones navideñas de la industria del anime 2026 (Parte VI)",
+    "resumen": "Imágenes y arte navideño conmemorativo compartido por autores y estudios de Chainsaw Man, Frieren y Cardcaptor Sakura.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vi/.245235",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307981_8",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime de Black Clover tendrá una temporada final",
+    "resumen": "Se confirma oficialmente la producción de la temporada final tras la emisión del desenlace de la segunda temporada.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-26/black-clover-anime-gets-final-season/.245241",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307981_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones navideñas de la industria del anime 2026 (Parte VII)",
+    "resumen": "Galería de tarjetas de felicitación de series como Demon Slayer, Kaiju No. 8, Solo Leveling y Monster Hunter.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-vii/.245239",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307981_6",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones navideñas de la industria del anime 2026 (Parte VIII)",
+    "resumen": "Recopilación de ilustraciones y mensajes festivos oficiales de franquicias como My Hero Academia, Fairy Tail y Beastars.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-viii/.245240",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307981_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de la novela ligera Nia Liston: The Merciless Maiden (Volúmenes 9-11)",
+    "resumen": "Análisis de la evolución de Nia Liston al dejar Altoire en busca de nuevos retos de escala continental.",
+    "enlace": "https://www.animenewsnetwork.com/review/nia-liston/the-merciless-maiden/volumes-9-11/.244799",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307981_4",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Actualización de proyectos en LEGO Ideas del 26 de diciembre",
+    "resumen": "Repaso semanal con las nuevas propuestas y creaciones de la comunidad que buscan alcanzar los 10,000 votos en LEGO Ideas.",
+    "enlace": "https://www.thebrickfan.com/lego-ideas-december-26-update/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307981_3",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Tres llamativos juegos para PC disponibles gratis por tiempo limitado",
+    "resumen": "Descarga gratis varios títulos para PC, incluido un popular juego de ritmo, reclamándolos en sus respectivas tiendas antes de que expire la promoción.",
+    "enlace": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNV1FGbkk5WjVHOVZOR29VcFFaajMyRWhsQkYwTXhjdVQ4OHkzbVBYOGdxcjFqN2N2bHZ1b0dCNEthbTdaYVZDUjRidFF0ZVZOT1ZSUVQxdkF5ZHEzUmxCSS1YS1Q3bGQ2Z25jOG43OG52VmVQTTBvSU5La1RqNDdsU1hKMG5zMUktdE9PcERDMmhRcERfZjVWaFpiQmZIeFNHeEJsMDFLUVN1Vy1obDY1NEdFSERnOU9hY1BqZzZzcXI4NDRjbXJkSG95VUZkSURjclpRU3lzWW9QSzBGOGdMdW5wc1dvR3hVZ0FDakE3OFFYYWFfUlRZcFVOWl9FY04ySXFqNUVSNGRKUQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-27T17:57:13.630Z",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307980_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games regala un aclamado juego valorado en 28 euros solo por hoy",
+    "resumen": "Aprovecha la oferta flash de 24 horas en Epic Games Store para reclamar sin costo un título sobresaliente en Steam y conservarlo para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUjYxRW10RkJubmdzU0E0LVlPaXNmTWRrcGVnSmdSQkIzWklEY0NuMmZEUUVLMnNlMnEwOFRvS0dQRXdQcnQ1aC1GVUJfSktOZ3lNNTdUN2hoTGxFb0E3ODRJem1oQWk3NGdsdFhNU3FwSTVud3p4RG9peW45TThBQ3M0ckloTm5adGktN0NlbGMtdnktOW84dzRLbkkyYUFFNWlnd2JEQ3lwZWIxaXEyamMtQmd1NG1JMUVUWGFKTVlQNk9LNG1qOWFsOE1jV1c5TVREY1lyRzFfM0dYa0k2V1NSa9IB6AFBVV95cUxQVktpLU90OHpxQ3c3RkV2QVBkZTdtay1mMHRCV3BVamJfUzFNbW94OWxoVy11ZWZFWVFncHRWZnFycFNDNjBBdGFrUzdCVmFXUlpZaG1vdWlxUmlqN19BYzZ5ajQzc2s5QU9nRWlVRzhpQWRlMnlCUGhUUDBkSWQ5LWVzRU1mOXF4VHlKZ3VyWEpYazdORC1zWFYxWmxqWGZDVTJJQU1ydU5JcnVqZmE0M0dkSHItR1E1ODF6MjRvak84NE9aWU1obFh3UFRPUHFVZFB2c04tOU9EY2h2NTRDUGpUUjhiY3Zf?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-27T16:00:00.000Z",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307980_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store estrena su décimo juego gratis navideño por 24 horas",
+    "resumen": "Añade a tu biblioteca el nuevo juego misterioso de la promoción navideña de Epic Games de forma gratuita durante las próximas 24 horas.",
+    "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU1Q1T1lGUHJQZW9SeTJEUTZHWl9wc0xZUUo1dURObGstc3cxQ3p6MEw2Y1UxcWk1NFRDY1dBc3RWSjdXUUFKTDZicF9hd25XR1oxZVBfVktWLVRQTUdBM01wdng0WjVNQld5aVBtT1FOaHNmZlU1cUNOVmhhbFh5Y1RJQ05Ed2pyQXk3ZEtTemFzYmlKUUppSkRDRFEwa3pLV2p2N2Z3Ql9YS1ZZQjY0?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-27T16:00:00.000Z",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
+    "id": "item_1798307980_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "¡Consigue UNBEATABLE gratis en Epic Games Store!",
+    "resumen": "Reclama para siempre esta aventura musical de ritmo y acción desde la tienda de Epic Games antes de que finalice la promoción diaria.",
+    "enlace": "https://store.epicgames.com/es-MX/p/unbeatable-e0ea49",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-27T16:00:00.000Z",
+    "fecha": "2026-12-26T17:59:40.130466+00:00"
+  },
+  {
     "id": "item_1798285471_0",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Curso gratuito de jardinería con certificado de profesionalidad en Arahal",
@@ -768,115 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-24T01:38:15.577565+00:00"
-  },
-  {
-    "id": "item_1798076295_2",
-    "apartado": "Anime y mangas",
-    "titulo": "La franquicia The God of Combined de Good Smile Company tendrá segundo anime en 2027",
-    "resumen": "Tras la emisión del episodio final de Dandivine, se ha confirmado oficialmente la producción de una segunda serie de anime para televisión programada para 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T01:38:15.577565+00:00"
-  },
-  {
-    "id": "item_1798076295_1",
-    "apartado": "Anime y mangas",
-    "titulo": "PlatinumGames suspende el desarrollo de Project G.G.",
-    "resumen": "El estudio PlatinumGames ha anunciado la suspensión indefinida de Project G.G., proyecto de videojuego que fue presentado originalmente en 2020.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T01:38:15.577565+00:00"
-  },
-  {
-    "id": "item_1798076295_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Blog de Curiosity: Celebrando las fiestas en Marte durante los soles 5111 al 5124",
-    "resumen": "El rover Curiosity de la NASA planifica sus actividades científicas navideñas durante 14 soles marcianos para cerrar el año de exploración.",
-    "enlace": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T01:38:15.577565+00:00"
-  },
-  {
-    "id": "item_1798069502_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'The Darwin Incident' concluirá con su volumen 13",
-    "resumen": "La obra iniciada en 2020 llegará a su final en su decimotercer tomo tras haber inspirado una adaptación al anime emitida a inicios de 2026.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/the-darwin-incident-manga-ends-with-13th-volume/.245157",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T23:45:02.205150+00:00"
-  },
-  {
-    "id": "item_1798067356_4",
-    "apartado": "Anime y mangas",
-    "titulo": "SPY×FAMILY confirma fecha de estreno para su temporada 4 y su segunda película en 2027",
-    "resumen": "La franquicia continuará las aventuras de los Forger con una cuarta entrega televisiva y un nuevo largometraje cinematográfico.",
-    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcjJ1WWF4cnVzVjFqbWtlSkNEdmhwSW81Qm1mR1ByLThHWUZiVW56YjFrU25Edy0zc3ZSbHZyZWh1QVo4aThhMlVKSkVfRXBBN1BrTm04MDVLUHVBWjZKVlgtRmc4OUQtUUREUG8tXzZJQm9oaERUdS0wejBib08zOHlGWXZPdWg4R1pGQkFtZ1NsUkdMdVVONnF5d0lqTlp4bjV6cGd0ZWg2dVlEWTdrMjJONGVpMjNESDdrM3pUc2c5c1FwdGpISVdQNUhoRFh2RDF1RmF0WXg3RkNxa3c?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T23:09:16.612099+00:00"
-  },
-  {
-    "id": "item_1798067356_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Bocchi the Rock! estrenará un nuevo manga spin-off",
-    "resumen": "La obra derivada 'Bocchi the Rock! Another Story SIDEROS RISING' debutará oficialmente el 22 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T23:09:16.612099+00:00"
-  },
-  {
-    "id": "item_1798067356_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Cells at Work! tendrá un spin-off centrado en la medicina tradicional china",
-    "resumen": "El nuevo manga derivado titulado 'Cells at Work! Oriental' comenzará su publicación el próximo 17 de febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T23:09:16.612099+00:00"
-  },
-  {
-    "id": "item_1798067356_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Lanzamientos de anime y manga en Norteamérica (20-26 de diciembre)",
-    "resumen": "Repaso de las novedades en formato físico y digital para la semana, incluyendo Kaguya-sama y nuevas entregas de manga.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/north-american-anime-manga-releases-december-20-26/.245104",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T23:09:16.612099+00:00"
-  },
-  {
-    "id": "item_1798067356_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El juego Inazuma Eleven RE retrasa su lanzamiento",
-    "resumen": "El remake previsto originalmente para 2026 en Switch, Switch 2, PS5 y PC ha pospuesto su fecha de estreno oficial.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/inazuma-eleven-re-game-delays-release/.245182",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T23:09:16.612099+00:00"
-  },
-  {
-    "id": "item_1798057211_0",
-    "apartado": "Anime y mangas",
-    "titulo": "La revista CoroCoro Ichiban! cesa su publicación",
-    "resumen": "La revista infantil de manga CoroCoro Ichiban! llegará a su fin; su último número saldrá a la venta el próximo 19 de febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/corocoro-ichiban-magazine-ceases-publication/.245147",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T20:20:11.135470+00:00"
   }
 ]
