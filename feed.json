@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798285471_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Curso gratuito de jardinería con certificado de profesionalidad en Arahal",
+    "resumen": "Abierto el plazo de inscripción para un curso formativo gratuito de jardinería con titulación oficial en Arahal. Consulta los requisitos e inscríbete antes de que se agoten las plazas limitadas.",
+    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOT1k5eHhBUmtCZGh6UnpVUEdvM0tMZkRrSmRoZk5hQ1JIVkRfQjBqT2stbkhzbkIyNDNVWDJJbmdFSENTSy1ZUTRxakx1TWkzejFNcDNtRjVYcVpERFlDMVAxOUZ5c0pqaC13Z0Q0UXJiZGtaMmdFRXNCNkJMYXBTcm5tblRMN0J4TGRWdWViOWR3YlRrZUV0NGdfN1dhTGxrTXZzLUpmcWRZa0lhbTR2aG0xZjNpeDVvemZXeExJaXZQMEk5VmJQRE5zZGN0UXZSbEt6SnNxS1I3cl9IM2c?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-02T11:43:17Z",
+    "fecha": "2026-12-26T11:44:31.242540+00:00"
+  },
+  {
     "id": "item_1798274533_4",
     "apartado": "NASA y Espacio",
     "titulo": "La NASA te permite adoptar tu propio rincón del espacio gratis",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-23T20:20:11.135470+00:00"
-  },
-  {
-    "id": "item_1798054899_0",
-    "apartado": "Anime y mangas",
-    "titulo": "HIDIVE transmitirá el anime de Historie",
-    "resumen": "La plataforma de streaming HIDIVE emitirá la esperada adaptación al anime del manga Historie, cuyo estreno está programado para el 8 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T19:41:39.622746+00:00"
   }
 ]
