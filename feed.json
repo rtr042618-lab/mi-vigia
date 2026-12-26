@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798317357_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Navidad 2026 desde el mundo del anime, Parte IX",
+    "resumen": "Recopilación de felicitaciones e ilustraciones navideñas oficiales de franquicias como Dragon Ball, Naruto, Digimon y Mega Man. Puedes explorar toda la galería de arte directamente en el enlace.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T20:35:57.518985+00:00"
+  },
+  {
     "id": "item_1798314474_0",
     "apartado": "NASA y Espacio",
     "titulo": "La NASA permite \"adoptar\" gratis un fragmento del espacio reclamando un píxel en la Nebulosa Carina",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "2026-12-25T04:19:41Z",
     "fecha": "2026-12-24T04:24:08.376864+00:00"
-  },
-  {
-    "id": "item_1798082680_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Animadores de Jujutsu Kaisen y Chainsaw Man debaten sobre la producción de anime en la era de la IA",
-    "resumen": "Yūji Tokuno e Hisaaki Okui reflexionan sobre el impacto de la inteligencia artificial generativa y las animaciones hechas por fans antes de los estrenos oficiales.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-23/2-jujutsu-kaisen-chainsaw-man-animators-discuss-making-anime-in-generative-ai-era/.245124",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T03:24:40.738201+00:00"
   }
 ]
