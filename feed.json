@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798314474_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA permite \"adoptar\" gratis un fragmento del espacio reclamando un píxel en la Nebulosa Carina",
+    "resumen": "Participa en la campaña interactiva gratuita de la NASA para reclamar tu propio píxel en la nueva imagen de la Nebulosa Carina. Entra en el enlace de la noticia para registrar tu fragmento antes de que se agoten.",
+    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlJUZzBfNk12eFpxdWRjQVcyM2dPRFRWWjdMR1lLem1mX0RQVHc0c2ZvOWpjMmUwM2kwTE9tY1J2Z3pkd3hxVThidGJaeVMycjc2SlA5UDA1REZ1VzUyV09IVWpab05DQUJQakFtb1c0S216QzdqZ05GMzRhYko0UFQxaFBEWU5CUEFaY1NHMA?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-02T19:46:01Z",
+    "fecha": "2026-12-26T19:47:54.207704+00:00"
+  },
+  {
     "id": "item_1798312609_1",
     "apartado": "Anime y mangas",
     "titulo": "Fallece a los 80 años Hideshi Hino, célebre creador de manga de terror",
@@ -863,17 +874,6 @@
     "titulo": "Animadores de Jujutsu Kaisen y Chainsaw Man debaten sobre la producción de anime en la era de la IA",
     "resumen": "Yūji Tokuno e Hisaaki Okui reflexionan sobre el impacto de la inteligencia artificial generativa y las animaciones hechas por fans antes de los estrenos oficiales.",
     "enlace": "https://www.animenewsnetwork.com/interest/2026-12-23/2-jujutsu-kaisen-chainsaw-man-animators-discuss-making-anime-in-generative-ai-era/.245124",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T03:24:40.738201+00:00"
-  },
-  {
-    "id": "item_1798082680_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Shiki Yamori y Nana Sorano lanzan un nuevo manga de comedia romántica culinaria",
-    "resumen": "Una nueva comedia romántica sobre una amante de la gastronomía y las aplicaciones de citas se estrenará el 28 de diciembre.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
     "urgente": false,
     "cupon": "",
     "expira": "",
