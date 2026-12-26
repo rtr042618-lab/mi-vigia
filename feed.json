@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798268820_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "LEGO Creator: Regalo del adorno Tren de Jengibre (40777) y doble puntuación Insiders",
+    "resumen": "Obtén el set festivo 'Tren de Jengibre' de regalo por compras calificadas y aprovecha el doble de puntos Insiders por tiempo limitado en la tienda LEGO.",
+    "enlace": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T23:59:59Z",
+    "fecha": "2026-12-26T07:07:00.114989+00:00"
+  },
+  {
+    "id": "item_1798268820_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen Astronómica del Día (APOD): Noche estrellada de Jean-François Millet",
+    "resumen": "Disfruta de la clásica obra 'Noche estrellada' de Millet presentada en la galería de astrofotografía y arte cósmico de la NASA.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T07:07:00.114989+00:00"
+  },
+  {
     "id": "item_1798240691_1",
     "apartado": "Anime y mangas",
     "titulo": "Seven Seas licencia el manga 'A Big Rabbit Has Taken a Liking to Me?!' y 17 obras más",
@@ -852,28 +874,6 @@
     "titulo": "El anime 'Isshiki-san Wants to Know About Love' estrena su segundo tráiler",
     "resumen": "El nuevo video anticipa el tema de cierre y presenta a Makoto Yasumura como nuevo miembro del elenco de cara a su estreno.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-23T18:59:53.450435+00:00"
-  },
-  {
-    "id": "item_1798052393_2",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Evento LEGO Make & Take: Construye y llévate gratis un Mini Ferrari F80",
-    "resumen": "Las tiendas oficiales de LEGO celebrarán una actividad gratuita donde podrás armar y llevarte este miniauto hasta agotar existencias.",
-    "enlace": "https://www.thebrickfan.com/lego-mini-ferrari-f80-make-take-announced/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T18:58:04Z",
-    "fecha": "2026-12-23T18:59:53.450435+00:00"
-  },
-  {
-    "id": "item_1798052393_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Los drones lunares MoonFall de la NASA toman forma en el JPL",
-    "resumen": "Inspirados en el helicóptero Ingenuity de Marte, ingenieros avanzan en el diseño de drones destinados a explorar el Polo Sur de la Luna.",
-    "enlace": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
     "urgente": false,
     "cupon": "",
     "expira": "",
