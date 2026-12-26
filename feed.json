@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798312609_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Fallece a los 80 años Hideshi Hino, célebre creador de manga de terror",
+    "resumen": "El reconocido autor de obras emblemáticas como 'Panorama del infierno' y 'La serpiente roja' ha fallecido debido a un cáncer de páncreas.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-26T19:16:49.087723+00:00"
+  },
+  {
+    "id": "item_1798312609_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Esfera de reloj 'Nordic Sweater' con 70% de descuento",
+    "resumen": "Personaliza tu reloj inteligente con temática invernal gracias a esta oferta con un 70% de descuento disponible a través de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/nordic-sweater-watch-face",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T19:13:59Z",
+    "fecha": "2026-12-26T19:16:49.087723+00:00"
+  },
+  {
     "id": "item_1798307981_9",
     "apartado": "Anime y mangas",
     "titulo": "Felicitaciones navideñas de la industria del anime 2026 (Parte VI)",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-24T03:24:40.738201+00:00"
-  },
-  {
-    "id": "item_1798082680_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Hana Hasumi estrena la adaptación al manga de la novela 'Roze to Uso'",
-    "resumen": "Se lanzó oficialmente la adaptación al manga de la novela de Takako Midori, disponible para lectura en plataformas editoriales japonesas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T03:24:40.738201+00:00"
-  },
-  {
-    "id": "item_1798076295_3",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga de My Deer Friend Nokotan finalizará en el próximo capítulo",
-    "resumen": "La comedia surrealista iniciada en 2019, que inspiró una adaptación al anime en 2024, concluirá definitivamente en su siguiente entrega.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T01:38:15.577565+00:00"
   }
 ]
