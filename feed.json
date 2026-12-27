@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798409885_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones de Navidad 2026 de la industria del anime (Parte XI)",
+    "resumen": "Recopilación de ilustraciones especiales y mensajes navideños de franquicias como Chainsaw Man, Sonic, Street Fighter y más.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T22:18:05.815037+00:00"
+  },
+  {
+    "id": "item_1798409885_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Monument Valley 3 gratis por tiempo limitado en Epic Games Store",
+    "resumen": "Consigue gratis Monument Valley 3 dentro de la promoción de juegos diarios de Epic Games. Solo debes iniciar sesión en la tienda y reclamarlo a tu biblioteca.",
+    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZEtDSlhFVnh6OEZfQnpmN0xpMUh6Q3A1VEhLV21JQ0t6c1dMb0RlbVc5cUFaRWw3Q1NTZXVDRy0zRENxRkhPVE1kU01NYUJScnBlLS1nbDVHQ1NDSDcyQWxiRUxHdUZybi1WVWhnUi11NUU4Y3lzcGtsWEJXbTFFQjdB?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T22:16:13Z",
+    "fecha": "2026-12-27T22:18:05.815037+00:00"
+  },
+  {
     "id": "item_1798401726_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "La Epic Games Store regala su undécimo juego navideño por tiempo limitado",
@@ -852,28 +874,6 @@
     "titulo": "Reportaje especial: The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All",
     "resumen": "Análisis sobre la adaptación de la popular obra, destacando su enfoque musical y dinámica romántica.",
     "enlace": "https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T16:18:38.182095+00:00"
-  },
-  {
-    "id": "item_1798129118_5",
-    "apartado": "Anime y mangas",
-    "titulo": "Esta semana en el anime: Especial de Navidad y retrospectiva",
-    "resumen": "Columna semanal que revisa lanzamientos recientes y momentos destacados del anime bajo una temática navideña.",
-    "enlace": "https://www.animenewsnetwork.com/this-week-in-anime/2026-12-24/.245160",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T16:18:38.182095+00:00"
-  },
-  {
-    "id": "item_1798129118_4",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Los robots humanoides dan un paso atrás con las piernas",
-    "resumen": "Artículo que analiza la tendencia en robótica de sustituir piernas bípedas por ruedas para mejorar la eficiencia industrial.",
-    "enlace": "https://spectrum.ieee.org/wheeled-humanoid-robot",
     "urgente": false,
     "cupon": "",
     "expira": "",
