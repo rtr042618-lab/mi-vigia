@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798329755_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA te permite 'adoptar' gratis un píxel de la Nebulosa Carina",
+    "resumen": "Campaña participativa para reclamar tu propio píxel en la nueva imagen de la Nebulosa Carina. Regístrate en la plataforma oficial de la NASA para obtener tu certificado antes de que se agoten.",
+    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUlpKNkQwcWgzMUY4YlItN2lTMEZFaFEtVHBnRFQyR2xxN0Vpc05TSWw0YVhLS210dlpNQ3lPNFpOeE5nNHBqcklzN2dVY3lYSEpZSTJmMS1JUjh1NjhicC1UVV9RcXZUdUktZEhTNVJpTUdRbml1Y0VTYVM4SU5WQ0gtSVU4SEVUNTNrUC0wbS1NaWZnTHBwS25JX3ZvNUh5c2NaMktwQjlPTmNxU2tRVVFFS3NSZ1FyOFhuNVFtN3lkN0RCLVNpeHR3anJoQ1kwSkgyVXgyRGRMcV92elpSMjhDMk9kZ2ZKbWZia0x5UFBPdEt3ZzloYQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-02T23:56:19Z",
+    "fecha": "2026-12-27T00:02:35.289732+00:00"
+  },
+  {
+    "id": "item_1798329755_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "UNBEATABLE gratis en Epic Games Store por tiempo muy limitado",
+    "resumen": "Consigue a coste cero este aclamado juego de ritmo y aventura antes del 27 de diciembre. Solo debes iniciar sesión en Epic Games Store y reclamarlo antes del cambio de guardia.",
+    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmdxcVJxNTVPZzdjRXp4M2VVYk9PWVRiQnlyano4YWdRRm13YWJjY0U0Z2pzM0pzMFo0UWkwRTdMZnpFRzA5V3QxTUYwNnRRZmNUd25peXJwblhjNVBGTW5PTVNfX3ZiMEVxYVVqYUllNkpSZ0ROeUoyaEhTenplMnU1QkhaMVHSAYwBQVVfeXFMTmdmUUJocFNkeE5lLTFTMlFXNWFGOHBlaU1mMThrTHEwbEoxOEx2T0hTMXFBbV82eVdOWHpoV0hRamJrdGJHTkROYmx2X01lWjlUY0JydVRwNTFYOXJBWWw0WTladGptQ2YtQWdSRk1jVnFSNUw0eGt0V2pOTFBuUnlmUXF6U2VzV3doUHg?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-27T16:00:00Z",
+    "fecha": "2026-12-27T00:02:35.289732+00:00"
+  },
+  {
+    "id": "item_1798329755_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store despide el año con 7 juegos gratis y 3 regalos adicionales",
+    "resumen": "Reclama múltiples títulos y recompensas digitales gratuitas por fin de año. Accede con tu cuenta a la Epic Games Store para añadirlos a tu biblioteca para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3JaV3pxYlcwaTFVc3FPSEVQRXlMb0Y0UmNLQ056QVpHUUxJN2R6Sm1WbkV5c3lmVE1NY2ZNVE9jQTNxSUJjUkhyMjdBSTlCS1VOal9TajFieFpfa2hzdW8xVE9ISFJuZjZTejdodjVxVVFaTHYta1lSZlRqSURLN25TQnprb1RsRDV0a00yUTRiMFpna2xMNUNOQjEzWUVfTlRHbTZSNVhvUlA4WDlhcTRB?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T23:59:59Z",
+    "fecha": "2026-12-27T00:02:35.289732+00:00"
+  },
+  {
     "id": "item_1798322442_0",
     "apartado": "Anime y mangas",
     "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte X)",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-24T06:19:02.979594+00:00"
-  },
-  {
-    "id": "item_1798093143_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Rebajas de fin de año 2026 ya disponibles en la tienda oficial de LEGO",
-    "resumen": "Aprovecha descuentos especiales de fin de año en diversos sets de construcción accediendo a la sección de ofertas en la web de LEGO.",
-    "enlace": "https://www.thebrickfan.com/lego-end-of-year-2026-sale-live-on-lego-shop/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T23:59:59Z",
-    "fecha": "2026-12-24T06:19:02.979594+00:00"
-  },
-  {
-    "id": "item_1798093142_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto astronómica del día: El cúmulo estelar del Árbol de Navidad en rayos X",
-    "resumen": "La NASA comparte una espectacular captura en rayos X del cúmulo estelar NGC 2264, conocido como el Árbol de Navidad.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T06:19:02.979594+00:00"
-  },
-  {
-    "id": "item_1798086248_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'I Was Sacrificed to a Vampire, But He Spoils Me Instead!' llega a su final",
-    "resumen": "Se ha publicado la primera parte del capítulo final de la obra, marcando el desenlace definitivo de la historia.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T04:24:08.376864+00:00"
   }
 ]
