@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798401726_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "La Epic Games Store regala su undécimo juego navideño por tiempo limitado",
+    "resumen": "Epic Games ofrece gratis un nuevo título dentro de su promoción diaria de Navidad. Inicia sesión en la Epic Games Store para reclamarlo y añadirlo a tu biblioteca para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTW0yQTlBWURLN0ZWZ3BFU1h4d3BjNDBLUERHVElOb3FEY0dFUXk3YVpWNmhjbndDTEdDWDFZUkw0VjFsd0YzQV9pVzhKSlZEY2dQWGotOVo1dTA0VG5HOHBzRGVIX1lFczc5UHpZQmNaTE9qd0VsVHZkSXlHaVRKN2RoUF9GXzBOT00xNmVWcWlIWEMxaW5iRHZ3dDZWb1RNa0Z2NzlfOWlhWVpnbklXRlI3LVVjbEZnMmZwSlV3?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T19:59:56Z",
+    "fecha": "2026-12-27T20:02:06.459919+00:00"
+  },
+  {
     "id": "item_1798397748_1",
     "apartado": "Anime y mangas",
     "titulo": "El anime para televisión 'Spirit Circle' presenta nuevos miembros del elenco y el artista de su tema de cierre",
@@ -866,17 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-24T16:18:38.182095+00:00"
-  },
-  {
-    "id": "item_1798129118_3",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Oferta en set LEGO Fortnite Rave Cave (77082) en Amazon",
-    "resumen": "Descuento especial por tiempo limitado en el set oficial de LEGO Fortnite disponible directamente desde Amazon.",
-    "enlace": "https://www.thebrickfan.com/lego-fortnite-rave-cave-77082-amazon-deal-december-2026/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T16:13:09.661Z",
     "fecha": "2026-12-24T16:18:38.182095+00:00"
   }
 ]
