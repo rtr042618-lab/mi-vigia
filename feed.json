@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798397748_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime para televisión 'Spirit Circle' presenta nuevos miembros del elenco y el artista de su tema de cierre",
+    "resumen": "La producción reveló la incorporación de nuevos actores de voz al reparto y confirmó los detalles sobre el tema musical de cierre.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T18:55:48.737031+00:00"
+  },
+  {
+    "id": "item_1798397748_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Even the Student Council Has Its Holes!' tendrá videojuego para consolas desarrollado por Entergram",
+    "resumen": "Entergram anunció la producción de una adaptación para consolas de esta comedia escolar tras la emisión de su duodécimo episodio.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T18:55:48.737031+00:00"
+  },
+  {
     "id": "item_1798391766_5",
     "apartado": "Anime y mangas",
     "titulo": "El anime de televisión 'Charisma' estrena su video promocional principal",
@@ -855,28 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2026-12-31T16:13:09.661Z",
-    "fecha": "2026-12-24T16:18:38.182095+00:00"
-  },
-  {
-    "id": "item_1798129118_2",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Fortune Seller gratis por tiempo limitado en Epic Games Store",
-    "resumen": "Añade gratis Fortune Seller a tu biblioteca de Epic Games accediendo a su tienda antes de que expire la oferta del día.",
-    "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXdtMmx6ZVRmSnJreW5RcUtpVC1IRW43TFlld2duOUF1Wk9DdnhrLUNVOFhJMVlYNEJ4aU5yZmZMU0ExNTNvQ253aVdqUjE3dlNMVF9MYzU4YUNfZ25rQVR6WGo2c2Iwa0VuRFZvYTFWMEJUMkpMd0dZWFFSb1l6WG9FVzVtbFVLeS1OY9IBkgFBVV95cUxQV0hVdkRSTTd5aGdhTS05RHVBeThWVmZna2x3ZVFYTmowX0hGcE9qTTBJT0E3cThfbG4wcjBSQUhPZVNjU1Q2SXhfQmFKa0Y1QmgzOG9tWjlfRWtiNnQ0YVFlV3J0cENfYlJncVlKa2RKRVJlQk05ODUtQTFJV2JzZVJ3aXhMVDFpeTA0S3FpZzVmZw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-25T16:00:00.000Z",
-    "fecha": "2026-12-24T16:18:38.182095+00:00"
-  },
-  {
-    "id": "item_1798129118_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store: todos los juegos gratis de Navidad 2026 y cómo conseguirlos",
-    "resumen": "Guía informativa que recopila el calendario y los títulos que Epic Games regala a diario durante las fiestas navideñas.",
-    "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ0hpdVI5YV9mWmhGVS1TZllOZWRKYnhfTWF2Yk9zdTVNMllvTGc5QTRoeXVJdmh5dFc4NS10Y2NMRV93ZkxWcEpsZWlhcXZGYUFGNWdnMm5TUDdkb0JMOXdwU3pxdW1uWVI0dm42UHlrVUFjb3RLRVJaZ2I1dndmeGJYa2oxUXgtU3c?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
     "fecha": "2026-12-24T16:18:38.182095+00:00"
   }
 ]
