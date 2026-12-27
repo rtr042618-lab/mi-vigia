@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798359505_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de 3 años a Windscribe Pro VPN con 61% de descuento",
+    "resumen": "Protege tu navegación y privacidad en internet con cifrado avanzado, servidores globales y bloqueador de anuncios. Válido para nuevas cuentas adquiriendo el plan en oferta desde el enlace.",
+    "enlace": "https://sharewareonsale.com/s/windscribe-vpn-pro-plan-3-yr-subscription-57-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-03T08:15:28Z",
+    "fecha": "2026-12-27T08:18:24.693602+00:00"
+  },
+  {
+    "id": "item_1798359505_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Un MBA completo en un solo curso con Chris Haroun (86% de descuento)",
+    "resumen": "Aprende todo lo necesario sobre negocios, startups e inversiones con este curso impartido por un experto en capital de riesgo. Accede a través de SharewareOnSale para aprovechar la oferta flash por 14,99 $.",
+    "enlace": "https://sharewareonsale.com/s/an-entire-mba-in-1-course-ft-chris-haroun-14-99-92-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-03T08:15:28Z",
+    "fecha": "2026-12-27T08:18:24.693602+00:00"
+  },
+  {
     "id": "item_1798357002_0",
     "apartado": "NASA y Espacio",
     "titulo": "APOD: Meteoros Gemínidas sobre la cascada Mangyu",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-25T10:14:52Z",
     "fecha": "2026-12-24T10:15:08.189300+00:00"
-  },
-  {
-    "id": "item_1798093143_6",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Shinigami-san wa Yomei Hantoshi tendrá adaptación al anime en abril",
-    "resumen": "La obra de Kurumiya, centrada en una parca que debe encarar su propio final, dará el salto al anime la próxima primavera.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T06:19:02.979594+00:00"
-  },
-  {
-    "id": "item_1798093143_5",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime Fall in Love, You False Angels debutará en televisión en abril de 2027",
-    "resumen": "La esperada adaptación animada desvela su ventana de estreno oficial junto a un visual especial de temática navideña.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T06:19:02.979594+00:00"
   }
 ]
