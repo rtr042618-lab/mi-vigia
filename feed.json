@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798362813_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime Blue Box tendrá tercera temporada y confirma nuevos miembros del reparto",
+    "resumen": "Tras la emisión del final de su segunda temporada, la serie confirmó oficialmente su continuación con nuevas voces en el elenco.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T09:13:33.483698+00:00"
+  },
+  {
+    "id": "item_1798362813_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime Millennium Family presenta su primer tráiler y fija su estreno para abril de 2027",
+    "resumen": "La producción reveló su primer video promocional junto a detalles adicionales del elenco y el equipo técnico principal.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T09:13:33.483698+00:00"
+  },
+  {
+    "id": "item_1798362813_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Turbo Play 3.1014: Editor multimedia profesional gratis",
+    "resumen": "Consigue gratis por tiempo limitado este editor todo en uno de audio, imagen y video con aceleración por GPU descargándolo desde la web de la promoción.",
+    "enlace": "https://www.giveawayoftheday.com/turbo-play-3-1014/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T09:08:46Z",
+    "fecha": "2026-12-27T09:13:33.483698+00:00"
+  },
+  {
     "id": "item_1798359505_1",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Suscripción de 3 años a Windscribe Pro VPN con 61% de descuento",
@@ -844,39 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-24T10:15:08.189300+00:00"
-  },
-  {
-    "id": "item_1798107308_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Ghibli Park se expandirá con un área dedicada a 'Nausicaä del Valle del Viento'",
-    "resumen": "El parque temático iniciará la Fase 3 de su plan de expansión a partir de 2030 con una zona inspirada en el clásico de Hayao Miyazaki.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/ghibli-park-to-expand-with-nausicaa-of-the-valley-of-the-wind-area/.245200",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T10:15:08.189300+00:00"
-  },
-  {
-    "id": "item_1798107308_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'The Demons Are Planning Something Good' revela más elenco, equipo y estreno en abril",
-    "resumen": "Se han confirmado las incorporaciones de Hiroyuki Yoshino, Shūichirō Umeda y Hikaru Tōno al elenco principal de esta nueva producción.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/the-demons-are-planning-something-good-anime-teaser-unveils-more-cast-and-staff-april-debut/.245201",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T10:15:08.189300+00:00"
-  },
-  {
-    "id": "item_1798107308_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "SnippyText 1.0.44 para Windows gratis",
-    "resumen": "Herramienta para expandir texto y gestionar snippets que te evita escribir lo mismo repetidamente. Consíguelo gratis por tiempo limitado en Giveaway of the Day.",
-    "enlace": "https://www.giveawayoftheday.com/snippytext/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-25T10:14:52Z",
     "fecha": "2026-12-24T10:15:08.189300+00:00"
   }
 ]
