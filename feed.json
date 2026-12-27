@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798341641_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "LEGO Icons Taquilla (50029): anunciado oficialmente como nuevo regalo por compra",
+    "resumen": "Se ha desvelado el set promocional de una clásica caseta de boletos, el cual estará disponible gratis al realizar compras seleccionadas en la tienda oficial de LEGO.",
+    "enlace": "https://www.thebrickfan.com/lego-icons-ticket-booth-50029-gwp-officially-announced/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T03:20:41.493896+00:00"
+  },
+  {
+    "id": "item_1798341641_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "LEGO Creator Periquitos en rama floral (50038): anunciado oficialmente como regalo por compra",
+    "resumen": "LEGO ha presentado el nuevo set promocional de periquitos, que se ofrecerá como obsequio exclusivo por compras que alcancen el importe mínimo en su tienda.",
+    "enlace": "https://www.thebrickfan.com/lego-creator-parakeets-on-floral-branch-50038-gwp-officially-announced/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-27T03:20:41.493896+00:00"
+  },
+  {
     "id": "item_1798329755_2",
     "apartado": "NASA y Espacio",
     "titulo": "La NASA te permite 'adoptar' gratis un píxel de la Nebulosa Carina",
@@ -852,28 +874,6 @@
     "titulo": "El manga Kawaii Dōmei de Fumika Minami finalizará en dos capítulos",
     "resumen": "La historia sobre dos estudiantes unidas por el gusto hacia las cosas adorables llegará a su desenlace definitivo.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T06:19:02.979594+00:00"
-  },
-  {
-    "id": "item_1798093143_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Los cortos web de Shiritsu Para no Maru Kōkō darán el salto a la televisión",
-    "resumen": "La serie de animación web sobre estudiantes con habilidades paranormales tendrá su propia emisión televisiva.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T06:19:02.979594+00:00"
-  },
-  {
-    "id": "item_1798093143_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Ryō Koshino estrenará el nuevo manga Hazukashii Byōki de wa Arimasen",
-    "resumen": "El autor comenzará la publicación de su nueva obra a partir del próximo 27 de diciembre.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
     "urgente": false,
     "cupon": "",
     "expira": "",
