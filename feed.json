@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798429355_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga Under Ninja entra en pausa de 3 meses para preparar su arco final",
+    "resumen": "La obra de Kengo Hanazawa pausará su publicación y tiene previsto regresar el 29 de marzo para iniciar su clímax.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T03:42:34.975929+00:00"
+  },
+  {
+    "id": "item_1798429355_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones de Navidad 2026 desde el mundo del anime (Parte XV)",
+    "resumen": "Recopilación de ilustraciones y mensajes festivos compartidos por creadores y franquicias del anime como Death Note y Kuromi.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T03:42:34.975929+00:00"
+  },
+  {
+    "id": "item_1798429355_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Monument Valley 3 gratis en Epic Games Store por tiempo limitado",
+    "resumen": "Reclama gratis Monument Valley 3 en la Epic Games Store antes de que venza la oferta hoy 28 de diciembre y consérvalo para siempre en tu cuenta.",
+    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSC14d3dpdUtZcGRqM2pDQmpHYVJtTE1sX3BETWNpU3h6VVRQdUE4blBMaE1sUGQ0WXBUaXdHMDRtZ3lfS25oOEhkNTQzdFB4Z1pxempPQ3Yxa2RybHB1UHBib0dzemZJLW13dE1hZXZuZGhBUFREU1R1WHJlR3JyatIBhgFBVV95cUxOTC12eVdrd1Ywb2k3b2dheGdlaGRPTWhZdVE5R2dpSWFINDlNVkptMzVDcVh4eVdRbVNVWFFKS0l0NkF5NGw3SUEyQ3gtaEw3YjMxdjN0QW91UndVTTFEaWxWRkdTMGJEa2JUWWFpSktKYjdMc0xkWnJyWmM3Z21vQUZla01EQQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-28T16:00:00Z",
+    "fecha": "2026-12-28T03:42:34.975929+00:00"
+  },
+  {
     "id": "item_1798423070_4",
     "apartado": "Anime y mangas",
     "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XII)",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-25T06:35:20.269919+00:00"
-  },
-  {
-    "id": "item_1798173750_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime «Promise Me the Spotlight» estrena su primer video promocional",
-    "resumen": "El estudio Team TillDawn presenta el primer adelanto oficial de su nueva serie de anime protagonizada por Haruna Mikawa y Taihi Kimura. Puedes ver el video directamente a través de la noticia en línea.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/promise-me-the-spotlight-anime-streams-1st-promo-video/.245196",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T04:42:30.828653+00:00"
-  },
-  {
-    "id": "item_1798170227_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Otaku Vampire's Love Bite' suma a Kana Ichinose a su elenco",
-    "resumen": "La actriz de voz Kana Ichinose interpretará a la protagonista Hina Arukado en la próxima adaptación al anime.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-24/otaku-vampire-love-bite-anime-casts-kana-ichinose/.245210",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T03:43:47.958347+00:00"
-  },
-  {
-    "id": "item_1798161147_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Sea of Stars gratis en Epic Games Store por 24 horas",
-    "resumen": "Consigue gratis el aclamado RPG Sea of Stars para PC reclamándolo en la tienda de Epic Games antes de que venza la oferta diaria.",
-    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMnpHZmFzX1ZOVnIxdTFCcHE4Z0RjTzNRY2RMUG9OU3djMjJSemgxLTNZTU5FaXUySURzWkxvU3I3WThPSXdhVFRoRXdtV0hiZkZuWFVfaWV4VVR1TWhUX1dPRXR2Wll1V1YtYmpRS2lBUGJQdzdpN0NicmJLbmVhMlpURzRIeV9YMWVfSlBIVFgydnM1RXlCaUJfOV90ZWUwSkFSbVc0WXNReFXSAcYBQVVfeXFMTWUzTnk1THZNMTZ3bFcyMUFURnVFNzh1eWU4R0JXVGVNUzJ2TVhyUXU0Z1F5bmgtTnNqNWZlWXd5S1ZwME9aTmdTUUlvdnVaU0syZ01ObktmYThab1R4S3Q2RGVaTDhRc3ZJV1Fja3NzQVN0aDA3X0hmTUQzSk96c29ucWZHUVQ0Tk9sT3VnaXZNQmJoWGtETWxRRXFubFZrOExGVkJ1UUYwcVI1SjFucUMyUWtRb2dJQU9fNVRzbDBlVUVZYW5B?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T01:09:39Z",
-    "fecha": "2026-12-25T01:12:27.794311+00:00"
   }
 ]
