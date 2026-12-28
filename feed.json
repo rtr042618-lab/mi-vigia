@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1798423070_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XII)",
+    "resumen": "Recopilatorio con artes navideños especiales de sagas populares como Final Fantasy, Spice & Wolf y Mushoku Tensei.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T01:57:50.979060+00:00"
+  },
+  {
+    "id": "item_1798423070_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XIII)",
+    "resumen": "Galería de felicitaciones e ilustraciones festivas de estudios y franquicias como JoJo's Bizarre Adventure, Square Enix y Kojima Productions.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T01:57:50.979060+00:00"
+  },
+  {
+    "id": "item_1798423070_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de los episodios 1 al 7 del anime 'Spirit Circle'",
+    "resumen": "Crítica y análisis de los primeros compases de la adaptación al anime de Spirit Circle, el último proyecto del director Tatsuo Sato.",
+    "enlace": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T01:57:50.979060+00:00"
+  },
+  {
+    "id": "item_1798423070_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XIV)",
+    "resumen": "Colección de ilustraciones navideñas oficiales de franquicias como Mononoke, The Quintessential Quintuplets y Hell's Paradise.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T01:57:50.979060+00:00"
+  },
+  {
+    "id": "item_1798423070_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Free Game Claimer: Reclama tus juegos gratis de forma automática",
+    "resumen": "Descubre una utilidad que automatiza la obtención de juegos gratuitos en plataformas como Epic Games y Prime Gaming para no perderte ninguna oferta.",
+    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUQ3TFJuVHlJaWt1bkZTWXc0TUNKYVp1VlhlYWhoeGhzY2xzR3lDeXg4cDBtdHhFOXFSREIwOEhHdlIteThPYVQwb2NFaEVXVHJpaWRVNnZ5WHpzX2RNM0YtSXloaV9uSmgtRkNGTEItMGhLeEZJTFdaMklmdi1RVFBB?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T01:57:50.979060+00:00"
+  },
+  {
     "id": "item_1798409885_1",
     "apartado": "Anime y mangas",
     "titulo": "Felicitaciones de Navidad 2026 de la industria del anime (Parte XI)",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "2026-12-26T01:09:39Z",
     "fecha": "2026-12-25T01:12:27.794311+00:00"
-  },
-  {
-    "id": "item_1798149864_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Los animes más esperados de 2027: estrenos y nuevas temporadas",
-    "resumen": "Una recopilación con las series de animación japonesa más anticipadas y sus fechas previstas de estreno para 2027. Consulta el listado completo a través del enlace.",
-    "enlace": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jeTlUSERIZU1ROGYwMjhBTG9ySmpnS1c2bW1IMHFKSnJsNU0zak1idjNVSjB1ZnJjbjFRa1FoYmROR0YzMGRKOEdDTnFaRUl5c2hVd0p0b256MXd3eVZDWkpmd0l0dmszYndYVEIwVHg1aVdBRENhVzFKS2JpZ9IBfkFVX3lxTE14TW5oSEUxcF9UM3BJbmRPLWREZENHUVNPQ3JMVlAzeWtVZFo2R3AzR01yNWJNUE1tTkdYU1BlT21ablFSajU0TVFkREs2MUQ3MXdGbWpNMzNyQUdUT3hVa3BZdHNDS2sySzY4azdXR1YxakVIbVhRdmVTWEttZw?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T22:04:24.035329+00:00"
-  },
-  {
-    "id": "item_1798139847_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Sea of Stars gratis por tiempo limitado en Epic Games Store",
-    "resumen": "Consigue gratis el galardonado RPG retro Sea of Stars en Epic Games Store. Inicia sesión en tu cuenta y reclámalo para conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOa3BCenhDSmZKYVpaMHRLbG92OTljNl8yT01FcF9xOWg1dUJtVC12MXN5RTFzWVdOWVN0YlprOFJHQ2RYU19KTEhjdnU0ajR1NGM0OC1aWjFWVFNTc3FOeUExa21xeUs3SFotZDVIdjlobUhfaFotSFd0RlpwSFoxSUhXNjZ5aVVLREY2SUtBcUxRSUNlNW8wQk9Mb05qTlNFSlIyUjRlaGNHdGlNQkJjV2VrNkprMm8?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-25T16:00:00Z",
-    "fecha": "2026-12-24T19:17:27.215222+00:00"
-  },
-  {
-    "id": "item_1798133820_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña del manga 'A Lullaby from Hell'",
-    "resumen": "Un análisis sobre la obra de terror 'A Lullaby from Hell', advirtiendo y explorando su contenido explícito y sangriento.",
-    "enlace": "https://www.animenewsnetwork.com/review/lullabies-from-hell/manga/.243926",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T17:37:00.438337+00:00"
-  },
-  {
-    "id": "item_1798133820_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala gratis Sea of Stars solo por hoy",
-    "resumen": "Consigue gratis para PC el aclamado JRPG Sea of Stars en Epic Games Store. Inicia sesión en tu cuenta y reclámalo antes de que termine la promoción diaria.",
-    "enlace": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORG42Sk81SklOb2lXRUM3blVMV1ZBRE5BMGJrZ2UyNUFrUmgzSHN0eUJobE5GUkxQU29hRXVqeTVvVzNDaS1JWmlkTHFxR0VIbUFyUHJuWHN5cF84T3pfVWRIZEQzZnBMckNkTk9PUUdOWnVfLTdqM05YaTZqQmE1X1g1bkN4a2tSTm53cXR2Zk9CYS1PYWFIYWNSWk1KSHk5bGQ1dVdKRkF1NFNGWndudER5dm1sd0hqYXJKOVdJRG41VEl0anlITE16QkhkT2hrT1NFUU9hMXRtclQxSVHSAeMBQVVfeXFMT1FOUDhCWWhwMkxNNUE4UDZBQVU2M1ZBZmhRYW5qVkJiYTloblZOVjdveEctSkd6eTNtS0pkNDVSdWpBVk5nNmxBM2loeExPNll4NlZlZ3dpNUhEbjNIUktuaXNiN1F3eGY3UjlZNzNKNmxvbEVqLWVYQVpYWHZBdndiTW5IN2wyQi03OUhJcGZ6VHIwY3lDT21uV2J4R0hWUjdDN0dVUFpUYWpDc0kyaEZtMzItYlpnUUNsTDBUMXgtUXp3M29RaFA0SDQzNUdIR2xNT0xoWERwNmtxakVUYXBhSjA?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-25T17:35:57Z",
-    "fecha": "2026-12-24T17:37:00.438337+00:00"
-  },
-  {
-    "id": "item_1798129118_6",
-    "apartado": "Anime y mangas",
-    "titulo": "Reportaje especial: The Gyaru has Yet to Discover The Guy She Was Interested in Wasn't a Guy at All",
-    "resumen": "Análisis sobre la adaptación de la popular obra, destacando su enfoque musical y dinámica romántica.",
-    "enlace": "https://www.animenewsnetwork.com/feature/2026-12-24/the-gyaru-has-yet-to-discover-the-guy-she-was-interested-in-wasnt-a-guy-at-all/.245197",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-24T16:18:38.182095+00:00"
   }
 ]
