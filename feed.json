@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798437268_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "Cuenta regresiva hacia 2027: El número cuatro desde el espacio",
+    "resumen": "El Earth Observatory de la NASA muestra el valle del río Bear en Utah-Wyoming, cuyas curvas forman la figura del número cuatro desde el espacio.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T05:54:27.898647+00:00"
+  },
+  {
+    "id": "item_1798437268_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: Corona lunar, halo y arcos sobre Manitoba",
+    "resumen": "La NASA comparte una espectacular captura de fenómenos ópticos atmosféricos reflejados alrededor de la Luna en los cielos de Manitoba.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T05:54:27.898647+00:00"
+  },
+  {
+    "id": "item_1798437268_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "La Epic Games Store ofrece múltiples juegos gratis y regalos de fin de año",
+    "resumen": "Epic Games despide el año regalando varios videojuegos y contenidos extra. Puedes reclamarlos gratis directamente en la Epic Games Store por tiempo limitado.",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEstTi1BWi1ZUzU0YjkwY3NRTGp5bXFjMHNnbjQtRHlNTm13RDJJUnAtbDBqVks4UWg1U1lhRnVLNVJHUmh1MXJKNzN0a2c3MUdmcThJTHVIcmpwYi04QUo3WDRic2RkWGZSMGpjOXE2ZWNHOVhFLWJYNGtpZVFfbTFDRWpBd0MyWUFuanBhQ0cwdGhiSXA3SGFmUEdGZTZENHVSaDI0OXJKZGhPUDg5WDBVdDk1enlvLV9QVkdB?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-29T16:00:00Z",
+    "fecha": "2026-12-28T05:54:27.898647+00:00"
+  },
+  {
     "id": "item_1798433328_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Epic Games regala por 24 horas una aclamada aventura de puzles",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2027-01-01T08:43:56Z",
     "fecha": "2026-12-25T08:47:22.369236+00:00"
-  },
-  {
-    "id": "item_1798188442_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Christmas Elf 3.6 para Windows (Gratis)",
-    "resumen": "Decora por completo tu escritorio de Windows con motivos y efectos navideños. Consíguelo gratis desde la web de la promoción antes de que termine el día.",
-    "enlace": "https://www.giveawayoftheday.com/christmas-elf-3-6/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T08:43:56Z",
-    "fecha": "2026-12-25T08:47:22.369236+00:00"
-  },
-  {
-    "id": "item_1798185114_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Booty Royale: Never Go Down Without a Fight!' presenta su tema musical en un nuevo video",
-    "resumen": "El sitio web oficial de la adaptación al anime del manga de Rui Takatō ha revelado un adelanto en video que permite escuchar su tema musical principal.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-25/booty-royale-never-go-down-without-a-fight-anime-video-previews-theme-song/.245218",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T07:51:54.850580+00:00"
-  },
-  {
-    "id": "item_1798180520_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte I)",
-    "resumen": "Recopilación de ilustraciones y saludos navideños oficiales de franquicias populares como Bleach, Solo Leveling, Persona y Medalist.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-i/.245207",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T06:35:20.269919+00:00"
   }
 ]
