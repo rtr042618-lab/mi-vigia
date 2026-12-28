@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798450749_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La actriz de voz Ruriko Aoki anuncia su matrimonio",
+    "resumen": "La reconocida actriz de voz de Idolm@ster Cinderella Girls y Uma Musume compartió una carta dedicada a sus seguidores y colegas comunicando su matrimonio.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T09:39:08.993313+00:00"
+  },
+  {
+    "id": "item_1798450749_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "iDealshare VideoGo (Windows y Mac) gratis por tiempo limitado",
+    "resumen": "Conversor todo en uno para múltiples formatos de video y audio. Puedes descargarlo y activarlo sin costo por tiempo limitado desde Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/idealshare-videogo-6-8-2/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-29T09:33:35Z",
+    "fecha": "2026-12-28T09:39:08.993313+00:00"
+  },
+  {
     "id": "item_1798437268_2",
     "apartado": "NASA y Espacio",
     "titulo": "Cuenta regresiva hacia 2027: El número cuatro desde el espacio",
@@ -852,28 +874,6 @@
     "titulo": "Suscripción de 1 año a Shells™ Personal Cloud Computer (73% de descuento)",
     "resumen": "Ejecuta un escritorio virtual completo en la nube desde cualquier dispositivo en minutos. Disponible con un descuento del 73% por tiempo limitado.",
     "enlace": "https://sharewareonsale.com/s/shells-personal-cloud-computer-1-yr-subscription-plus-plan-73-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-01T08:43:56Z",
-    "fecha": "2026-12-25T08:47:22.369236+00:00"
-  },
-  {
-    "id": "item_1798188442_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Curso Introductorio de Desarrollo para macOS (89% de descuento)",
-    "resumen": "Aprende desarrollo para Mac creando una app del clima y un clon de Slack con proyectos guiados. Accede a la oferta con gran descuento en SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/intro-to-macos-development-90-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-01T08:43:56Z",
-    "fecha": "2026-12-25T08:47:22.369236+00:00"
-  },
-  {
-    "id": "item_1798188442_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Plan Starter de Surfshark VPN con 76% de descuento",
-    "resumen": "Navega de forma segura y accede a tus contenidos en dispositivos ilimitados con servidores optimizados. Promoción por tiempo limitado para nuevos usuarios.",
-    "enlace": "https://sharewareonsale.com/s/surfshark-vpn-2-yr-subscription-76-discount",
     "urgente": true,
     "cupon": "",
     "expira": "2027-01-01T08:43:56Z",
