@@ -1,5 +1,115 @@
 [
   {
+    "id": "item_1798491209_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña del episodio 11 de 'A Certain Dark Item'",
+    "resumen": "Crítica y análisis del undécimo episodio que profundiza en la peligrosidad y falta de empatía del personaje de Mugino.",
+    "enlace": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_8",
+    "apartado": "Anime y mangas",
+    "titulo": "La parte 2 de la temporada 3 de 'One-Punch Man' se estrenará el 9 de enero",
+    "resumen": "Se confirman las fechas y plataformas de emisión: Hulu en EE. UU., Crunchyroll y Netflix para Latinoamérica.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_7",
+    "apartado": "Anime y mangas",
+    "titulo": "OceanVeil incorporará a su catálogo el anime 'Flip Flappers'",
+    "resumen": "La aclamada serie de animación de 2016 estará disponible para transmisión en la plataforma a partir del 1 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_6",
+    "apartado": "Anime y mangas",
+    "titulo": "HIDIVE transmitirá el nuevo anime 'Tsugumi Project'",
+    "resumen": "La plataforma HIDIVE confirma los derechos de transmisión global de Tsugumi Project, con debut programado para el 7 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_5",
+    "apartado": "Anime y mangas",
+    "titulo": "La serie de acción real 'This World is Worth Fighting For' estrena tráiler",
+    "resumen": "El avance revela el tema musical interpretado por Asian Kung-fu Generation antes de su estreno oficial el 7 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_4",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "El jet con diseño de ala integrada de JetZero programa su primer vuelo para 2027",
+    "resumen": "Avanza la construcción del prototipo de fuselaje integrado que promete revolucionar la eficiencia del combustible en la aviación.",
+    "enlace": "https://spectrum.ieee.org/jetzero-blended-wing-body",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_3",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "La computación neuromórfica inspirada en el cerebro llegará al mercado en 2027",
+    "resumen": "Investigadores preparan chips con arquitecturas neuronales para su integración en dispositivos comerciales de consumo en 2027.",
+    "enlace": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "El telescopio James Webb descubre estrellas ocultas en el cúmulo NGC 602",
+    "resumen": "Nuevas observaciones infrarrojas del James Webb revelan zonas de formación estelar en la Pequeña Nube de Magallanes.",
+    "enlace": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Cómo evalúa la NASA los datos satelitales comerciales para uso científico",
+    "resumen": "El programa CSDA de la NASA aplica rigurosas evaluaciones técnicas para certificar la precisión y utilidad de la información satelital privada.",
+    "enlace": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
+    "id": "item_1798491209_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Alien: Isolation gratis en Epic Games Store por tiempo limitado",
+    "resumen": "Reclama gratis y para siempre el aclamado juego de terror y supervivencia en la Epic Games Store antes de que expire la promoción.",
+    "enlace": "https://store.epicgames.com/es-MX/p/alien-isolation",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-29T16:00:00.000Z",
+    "fecha": "2026-12-28T20:53:29.139171+00:00"
+  },
+  {
     "id": "item_1798450749_1",
     "apartado": "Anime y mangas",
     "titulo": "La actriz de voz Ruriko Aoki anuncia su matrimonio",
@@ -768,115 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-25T18:03:58.627317+00:00"
-  },
-  {
-    "id": "item_1798221838_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime, Parte II",
-    "resumen": "Celebración de la Navidad con arte especial de series populares como Frieren, My Hero Academia y Pokémon.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-ii/.245224",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T18:03:58.627317+00:00"
-  },
-  {
-    "id": "item_1798221838_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de la película de anime Shiranui",
-    "resumen": "Análisis de la cinta Shiranui, destacando su cruda y profunda representación de dinámicas familiares complejas y dolorosas.",
-    "enlace": "https://www.animenewsnetwork.com/review/shiranui/anime-movie/.244218",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T18:03:58.627317+00:00"
-  },
-  {
-    "id": "item_1798221838_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime, Parte III",
-    "resumen": "Recopilación de ilustraciones y felicitaciones oficiales navideñas de franquicias como Oshi no Ko, Detective Conan y Rent-A-Girlfriend.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-25/merry-christmas-2026-from-around-the-anime-world-part-iii/.245225",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T18:03:58.627317+00:00"
-  },
-  {
-    "id": "item_1798221838_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "DEATHLOOP gratis en Epic Games Store por tiempo limitado",
-    "resumen": "Consigue gratis DEATHLOOP, el premiado shooter de Arkane Studios, canjeándolo en Epic Games Store antes de que termine la promoción el 26 de diciembre.",
-    "enlace": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTjJuQV81dW1tMzVCOTVOZXBObzJ4bDdpUTBVOG5vcldlc2tFYkxhVWxYVFpSaGpselJuTzNMb0ZadVlzZ2tTOGhmN3JZaHo0eU1vcnE5SHpzcW0zWTctQnFpdzV2TlY2dDNPVlRPSlpsQ1pwUHRkYWFKd05pRGZvcENxZVVMQdIBiwFBVV95cUxNX0I3S2hnRjFtQU9vb3VhTXlydm9ZeVIzZ0k1TmJhT2s1cHI5V2R4NmhSTlcyMDJYZ1FsaDZkVWRNenA2cEJjSi11OUVXT2k0RDZxeGNLUndGZkZJY2o1ZnAyT2pEWmVtbHRvY2hwODA5SFZxdFRadFpYTnFaVWhRNXR3YjNYckNTb0Mw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T16:00:00Z",
-    "fecha": "2026-12-25T18:03:58.627317+00:00"
-  },
-  {
-    "id": "item_1798221838_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Celebra la Navidad con el noveno juego gratis de Epic Games Store disponible por 24 horas",
-    "resumen": "Epic Games regala un nuevo juego misterioso por Navidad durante solo 24 horas. Reclámalo gratis en la Epic Games Store para conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3pTUVByWUdOampTaXktNm9DWlc0Rkd2SE9oS1lJaVVuek0tT0J1UWhYQzhWazh6ZV8zb1kxRW5SZWlkTWROVFlBcWJRVkV4b0Z4WmtvQlFEMkFuM0FFQnYxQ3RDSUZyQU1sd1JVS0N6QWhidk10dkxTTV9yclpKMkFMUUlzSC1CemxscGtheEo2ZW1KUkZLZm9jeXQ1aEg3MWRSbjBpSFFfei1PdkhXS3Bjbzd3Rm8waTRqSFJUOA?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T16:00:00Z",
-    "fecha": "2026-12-25T18:03:58.627317+00:00"
-  },
-  {
-    "id": "item_1798216481_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Firefly Wedding' estrenará su segunda temporada en 2027",
-    "resumen": "Se confirma oficialmente la producción de la segunda temporada de la serie con el regreso del director Takahiro Kamei.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-25/firefly-wedding-anime-gets-2nd-season-in-2027/.245204",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T16:34:41.020009+00:00"
-  },
-  {
-    "id": "item_1798216481_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "[EPIC GAMES] Consigue DEATHLOOP gratis para PC",
-    "resumen": "Reclama gratis y para siempre el aclamado shooter de bucle temporal DEATHLOOP directamente desde la Epic Games Store.",
-    "enlace": "https://store.epicgames.com/es-MX/p/deathloop",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-26T16:00:00.000Z",
-    "fecha": "2026-12-25T16:34:41.020009+00:00"
-  },
-  {
-    "id": "item_1798209442_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Los animes más esperados para la temporada de invierno de 2027",
-    "resumen": "Repaso de los estrenos de anime más destacados de la temporada invernal de 2027, incluyendo producciones como Dengeki Daisy y Bless. Puedes consultar la guía completa y las series a seguir en el enlace.",
-    "enlace": "https://www.animenewsnetwork.com/seasonal/2027/winter/.244126",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T14:37:22.227363+00:00"
-  },
-  {
-    "id": "item_1798191185_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Una extensión te permite reclamar automáticamente juegos gratis de Steam, Epic Games y GOG",
-    "resumen": "Descubre una herramienta para navegadores diseñada para añadir a tus bibliotecas las promociones y títulos gratuitos de las principales tiendas de PC sin intervención manual.",
-    "enlace": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWG9EU000cXdEWGVQS0tRXzVNOFFTcE5wZFZOVWdmUUY1aW5KSTUtVnJld1BWb1hJNmh1TV9yUWZScWM1ZGZmWE5zZ2xzYllOekRkZk5uaXZmNWUyMmVxOVU5dVhSbjJhaVg0NEJpMkliSlZpbUQzbXlsYzBWcWFXYk9QcktBLVZBM19fc2ZiNWctVmU2ZzJGWGdBbmY2QXNLWG9qc1FldHE4M0p0LTBHVDlTMXUybzAzb2R1bFpzazZoZ3A5Zm9neThrMW9WVi0yYUFwRmpocndzX0wzNEpnYTZ4UEgtbHY1TndqYnNSZlEwMnVmR2JfbXM3U0pVaDhsRFR0QWlGVEVfOEdwT3BOSnJQWVNlQQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-25T09:33:05.910611+00:00"
-  },
-  {
-    "id": "item_1798188442_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Suscripción de 1 año a Shells™ Personal Cloud Computer (73% de descuento)",
-    "resumen": "Ejecuta un escritorio virtual completo en la nube desde cualquier dispositivo en minutos. Disponible con un descuento del 73% por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/shells-personal-cloud-computer-1-yr-subscription-plus-plan-73-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-01T08:43:56Z",
-    "fecha": "2026-12-25T08:47:22.369236+00:00"
   }
 ]
