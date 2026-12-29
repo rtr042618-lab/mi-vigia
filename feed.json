@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798579840_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'Toaru Anbu no Item' llega a su final",
+    "resumen": "Se anunció la conclusión de la adaptación a manga centrada en el grupo ITEM, la cual se publicaba desde octubre de 2023.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T21:30:40.965159+00:00"
+  },
+  {
+    "id": "item_1798579840_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA adjudica contrato de servicios de apoyo y análisis de programas",
+    "resumen": "La NASA seleccionó a X3M Systems para brindar soporte en análisis y control de programas espaciales bajo un nuevo contrato marco.",
+    "enlace": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T21:30:40.965159+00:00"
+  },
+  {
     "id": "item_1798577786_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Epic Games Store regala The Survivalists por tiempo limitado",
@@ -855,28 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-27T17:16:06.077075+00:00"
-  },
-  {
-    "id": "item_1798391766_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Unbeatable estuvo gratis en Epic Games Store",
-    "resumen": "Noticia sobre la promoción por tiempo limitado del juego de ritmo Unbeatable ofrecido durante la campaña navideña de Epic Games.",
-    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3VJNHZGWUZEbDA2WGNUdWtaM3dsdXhhWXN2bTZUWmQ1QzcyQ0FUZUhCa2tDaGJFMks0TnJrUmt0dW5sclh4VzJOU2Jic2dyYXhDZ2xVY2plSXZKdjFkMzQzbG9uN1l0VXZvRkc4anBEQnA1RV9hZHR1RjRXSjAwbi1fMW9VWW1nTUw4bVFPbHNYeVNhSDFv?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T17:16:06.077075+00:00"
-  },
-  {
-    "id": "item_1798391766_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "¡Consigue gratis Monument Valley 3 en Epic Games Store!",
-    "resumen": "Reclama gratis y para siempre el aclamado juego de puzles Monument Valley 3 desde la tienda de Epic Games antes de que finalice la promoción.",
-    "enlace": "https://store.epicgames.com/es-MX/p/monument-valley-3-e8f642",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T16:00:00.000Z",
     "fecha": "2026-12-27T17:16:06.077075+00:00"
   }
 ]
