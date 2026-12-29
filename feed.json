@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798503085_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Tokyopop licencia nuevos mangas BL, títulos infantiles y una edición especial de Kilala Princess",
+    "resumen": "La editorial sumará a su catálogo obras como 'Strobe in the Dark: Spotlight', 'Set My Heart on Fire' y nuevo contenido para Tokyopop Kids.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T00:11:25.156012+00:00"
+  },
+  {
+    "id": "item_1798503085_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Nintendo patenta una tecnología de compresión de datos para videojuegos basada en IA",
+    "resumen": "La compañía registra una patente que utiliza redes neuronales dedicadas para comprimir conjuntos de archivos de manera más eficiente.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T00:11:25.156012+00:00"
+  },
+  {
+    "id": "item_1798503085_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Fallece a los 86 años el actor de Hollywood Lance Henriksen",
+    "resumen": "El reconocido actor de 'Aliens', 'Terminator' y actor de voz en 'Immortal Grand Prix' falleció a los 86 años.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T00:11:25.156012+00:00"
+  },
+  {
     "id": "item_1798495847_9",
     "apartado": "Anime y mangas",
     "titulo": "El anime de Monster Strike estrena sus primeros dos episodios gratis en YouTube",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2027-01-02T08:38:29Z",
     "fecha": "2026-12-26T08:42:12.245117+00:00"
-  },
-  {
-    "id": "item_1798274532_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "HT Parental Controls gratis para Windows",
-    "resumen": "Herramienta de control parental para bloquear sitios web inapropiados y supervisar la actividad de los niños. Descárgalo y actívalo gratis desde la promoción temporal de Giveaway of the Day.",
-    "enlace": "https://www.giveawayoftheday.com/ht-parental-controls-26-10-28/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-27T08:38:29Z",
-    "fecha": "2026-12-26T08:42:12.245117+00:00"
-  },
-  {
-    "id": "item_1798274532_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Guía y herramientas para no perderte ningún juego gratis en PC",
-    "resumen": "Descubre métodos y utilidades para rastrear y enterarte a tiempo de todas las promociones de juegos gratis en plataformas como Epic Games, Steam y GOG.",
-    "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1faS1ITTVEZ0xyQ3I5NkNUd2JmRGo0OV9PTmVsQk8zNkF0VExRSVF1aGtuUEJGVWYzQ1ZnYjRLRnRDM0llOE5RRWNwdm04OXlUWWJxT1VSVnJOS3ZOMlNFMFVJcVVXVG9IQVA4NzNiRFBuWW01MldhbTBB?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-26T08:42:12.245117+00:00"
-  },
-  {
-    "id": "item_1798268820_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "LEGO Creator: Regalo del adorno Tren de Jengibre (40777) y doble puntuación Insiders",
-    "resumen": "Obtén el set festivo 'Tren de Jengibre' de regalo por compras calificadas y aprovecha el doble de puntos Insiders por tiempo limitado en la tienda LEGO.",
-    "enlace": "https://www.thebrickfan.com/lego-creator-celebration-series-gingerbread-train-ornament-40777-gwp-returns-2x-insiders-points-on-select-sets/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T23:59:59Z",
-    "fecha": "2026-12-26T07:07:00.114989+00:00"
   }
 ]
