@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798509384_2",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 2 de 'The World's Finest Assassin' confirma su fecha de estreno en un nuevo tráiler",
+    "resumen": "Crunchyroll ha revelado un nuevo adelanto promocional que fija la fecha oficial de estreno para la segunda temporada del popular anime.",
+    "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSWpSNTVXZndNdVVJc1UtMlpPT1ByRTBwM1Jwa0tRR0hUanpqQ3g2bTdDMExWc29tMWRuVHVNT0dQQTdXQmRrMkw3T1FGeXdzbFlpUzU1Tzl6Q3ZyZ05mTzM0YU44b0h5UkpMM1ZmN3RHTjA2M0ozUjZ1WW1RZUd5ZjhYdDE1YV9pTGFyUzhfd0RYeFRBbnVqVmp0SkQtQjBza0VnU0JmOXU5V1RObi16aFphZzROQ2RydjVWVXF1ZTJPNXdkYUlKQ2E3cTRxa3pSQmxtY3d5blBfVEl0Y1JHeXMzX1dPakN3SkVQUVN3SVpMbEM0dmRKRElORzhRS1ZOZFpfR0JfZVJoOWJ5Y0R4TlRxYmI2VUl6TlcyZWc2ZEtKcUpF?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T01:56:24.557043+00:00"
+  },
+  {
+    "id": "item_1798509384_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Seis mangas originales de MechaComic reciben adaptaciones en cortos de acción real para TikTok",
+    "resumen": "MechaComic adapta seis de sus mangas más populares en formato de miniseries live-action disponibles en su cuenta oficial de TikTok.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T01:56:24.557043+00:00"
+  },
+  {
+    "id": "item_1798509384_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam añade 4 nuevos juegos gratis para despedir diciembre",
+    "resumen": "Steam suma cuatro nuevos títulos gratuitos a su catálogo para jugar en solitario o en cooperativo; reclámalos directamente desde la tienda.",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWRVbEdNSk04NkQ4dUcwdldIbUJta3UxRnF2bWJyN0JpZl9mYkNDdkVMbGJIazV3aktmVm9OUVctOWFwV3N6TC1ldWxnUkJGWTlZQkRkaS1XQ2UxVVUzSklVMUlQa2E4MmlHWTZ6dVhDSEtibXI1U0ZHZmEzYlBhSXlvM293bVY5YkhlMGZ3cEsxNktYdmhteEo2REp4QVkzTjhKcEljR3lxM3BsNlNYYjhfRUNhVG1EMUN4QTZtVWxRckxjRWYyZ1pWY0lDeTBZRC02WtIB7wFBVV95cUxPRVBEUmpidVRUZXNxS3hOWXVtSFdwVGVEeGIzQXhpdk04SVo2SHk5Vmo1WERkclZSNmFQUlJRMnJKdVRsRnhLU2FobWJWcTNzeE9LRFB2aFZHT0ZkU2tYb1NzWGw3dTZuNEhEQ0ppZ24wci1Qa055NDZ6UU1mUjk5dmh0bWh3VjYwakw1aDlNUy1oREJLX0VVaGxWbVc0SmdudXh0aEtXSmZrVU1SSk5CTXRnb2xpVG5yWWJUSVR3TUlPdWdwRWM2dTlGamhOb3d4THZJRGpadFoyUFRoTGE0eVJJcGZ0ZmlMdmd3eGFkUQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-05T01:56:12Z",
+    "fecha": "2026-12-29T01:56:24.557043+00:00"
+  },
+  {
     "id": "item_1798503085_2",
     "apartado": "Anime y mangas",
     "titulo": "Tokyopop licencia nuevos mangas BL, títulos infantiles y una edición especial de Kilala Princess",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2027-01-02T11:43:17Z",
     "fecha": "2026-12-26T11:44:31.242540+00:00"
-  },
-  {
-    "id": "item_1798274533_4",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA te permite adoptar tu propio rincón del espacio gratis",
-    "resumen": "Iniciativa espacial participativa que te permite registrarte y reclamar simbólicamente un fragmento del cosmos de manera completamente gratuita.",
-    "enlace": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOcXdCczJ3UFBTdkpHTXhOMlowNU9FampYQS01bld1U1Z3bVFvcFJwMmQzTnVtVFYyRHdJX0dzbmRiWGMwaVpGTDlTT1kzbWpyWkgwdXk0TlM0UlFuMlNhelFpcWpDb1JiYWVFVS1rTXVsNVZCTTIzVS1nbGZWLTdnZEdtQVY1ejJybGI3S1d1ZzR3cGF0a1RSdzRuWUlfOVV4bUw3eUJKZnVpM2I4aTBOb1poTlhMb1FfWm9oSU9NSGFOT1J3ZFlQLUVKZUlIRWNEVkhGMzB3TE9GU1BKWENhMG9yN1lyam02UURIMVRYYnXSAfYBQVVfeXFMTUIxVnZuMWd2QXZHd1N5SzNva21mWDBFWmRJLXNyX3lXbXl0LWJGVW0yQUJkd0xnaGQzaXEwbEhmdVN6cVlkWEx1TG96cm85b0t1dUppTm0zdWNmbUUyNUpVb3J4d3pTYV9PcGJvRDBRbkxKTHBpS09UaDRFU1JPMTJBV1AwSDM1VVVCV095b1RjOEtvc2FpcWRUUXpRZ2VqZm5JQVFVckFKVHNqVHlNcHJNQV9fUFBwWkprNXItS3NsLTlDdUpSODRqNTBjWndVeTNOWGE2MGZKb05nUnZJR3RHWUdtVGphd3c2MU9VM0lFM2lnX2x3?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-02T08:38:29Z",
-    "fecha": "2026-12-26T08:42:12.245117+00:00"
-  },
-  {
-    "id": "item_1798274532_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "The A to Z Artificial Intelligence eBook Bundle con 93% de rebaja",
-    "resumen": "Lote completo de 10 libros digitales sobre desarrollo y algoritmos de IA de Packt Publishing con precio rebajado por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/the-a-to-z-artificial-intelligence-ebook-bundle-93-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-02T08:38:29Z",
-    "fecha": "2026-12-26T08:42:12.245117+00:00"
-  },
-  {
-    "id": "item_1798274532_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete de libros de Inteligencia Artificial con 93% de descuento",
-    "resumen": "Colección de 10 eBooks de Packt Publishing para aprender programación y fundamentos de IA desde cero con gran descuento en SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/aarp-3-yr-membership-offer-save-10-on-standard-annual-rate-free-gift-10-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-02T08:38:29Z",
-    "fecha": "2026-12-26T08:42:12.245117+00:00"
   }
 ]
