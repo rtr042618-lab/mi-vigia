@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798584199_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Finaliza el manga Gundam Wing 0.5 Point Half Preventer-7",
+    "resumen": "El manga de la franquicia Gundam Wing ha llegado a su desenlace y contará con un capítulo epílogo especial el próximo mes de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T22:43:18.816854+00:00"
+  },
+  {
+    "id": "item_1798584199_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Primeros adelantos de la Serie 10 del LEGO BrickLink Designer Program",
+    "resumen": "BrickLink ha comenzado a revelar los proyectos finalistas para la Serie 10 de su programa de diseñadores comunitarios de sets LEGO.",
+    "enlace": "https://www.thebrickfan.com/lego-bricklink-designer-program-series-10-teasers/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T22:43:18.816854+00:00"
+  },
+  {
+    "id": "item_1798584199_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "The Survivalists gratis en Epic Games Store hasta el 30 de diciembre",
+    "resumen": "Consigue gratis el juego de supervivencia The Survivalists para siempre. Solo debes iniciar sesión en la tienda de Epic Games y reclamarlo antes del 30 de diciembre.",
+    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWUNPLXotVGVYTUYxM1ZxQTV0cGdXSGZ0ME42VXR2ekJLVjJSR2c2X2JnTE13R0tqSkF6ejU5dW1qRnNNUlZGelQwVGl5MUhDcGtVcWdTNU9nVHYzYjVPS0dRc19KLUE4Q0tZakx3R1NVclM2OWFyREYxdFZDdEnSAYQBQVVfeXFMTjFFaTFfUDJ5YmhFd0g1TklIQnVDTlRxR1ZRaUJLN0ZFRnRLZjFKUG0wOVJQWDdhUU9zVmFxTGtZZFl2WThXMzhnaUpQUWhYbndkMkpCVWU0THNaaGJyb1Y3aHRXVTN6Q3gxY3V0dWVVZWt6OHk2VTVPZ3p0N2luV3dueUY1?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T16:00:00Z",
+    "fecha": "2026-12-29T22:43:18.816854+00:00"
+  },
+  {
     "id": "item_1798579840_1",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'Toaru Anbu no Item' llega a su final",
@@ -841,39 +874,6 @@
     "titulo": "El anime de televisión 'Charisma' estrena su video promocional principal",
     "resumen": "Se publica un nuevo avance en video de la serie Charisma, programada para debutar en televisión a principios de enero.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T17:16:06.077075+00:00"
-  },
-  {
-    "id": "item_1798391766_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de la primera temporada de la serie de imagen real 'The Remarried Empress'",
-    "resumen": "Crítica y análisis de la adaptación en acción real del aclamado webcomic de romance y drama palaciego.",
-    "enlace": "https://www.animenewsnetwork.com/review/the-remarried-empress/live-action-series-season-1/.244370",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T17:16:06.077075+00:00"
-  },
-  {
-    "id": "item_1798391766_3",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Los centros de datos recurrirán a chips analógicos para reducir su consumo energético en 2027",
-    "resumen": "Análisis sobre la transición hacia la computación analógica para optimizar drásticamente la eficiencia en cargas de inteligencia artificial.",
-    "enlace": "https://spectrum.ieee.org/analog-ai-chips",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T17:16:06.077075+00:00"
-  },
-  {
-    "id": "item_1798391766_2",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Revelado el pack de coleccionista LEGO Speed Champions F1: ya disponible en preventa",
-    "resumen": "LEGO presenta su nuevo set especial de Fórmula 1 para la línea Speed Champions, el cual ya se encuentra abierto para reservas.",
-    "enlace": "https://www.thebrickfan.com/lego-speed-champions-f1-collectors-pack-66839-revealed-pre-order-today/",
     "urgente": false,
     "cupon": "",
     "expira": "",
