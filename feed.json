@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798586143_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Chitose Yagami, autora de 'Fall in Love Like a Comic', lanzará un nuevo manga",
+    "resumen": "La mangaka estrenará su nueva obra romántica 'Kuroba Jin ni wa Koishinai?' el próximo 3 de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T23:15:43.631561+00:00"
+  },
+  {
+    "id": "item_1798586143_0",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Mentores adolescentes abren las puertas a la investigación en STEM",
+    "resumen": "Un programa educativo conecta a jóvenes estudiantes con proyectos prácticos de investigación en ciencia y tecnología.",
+    "enlace": "https://spectrum.ieee.org/teen-mentors-stem-research",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T23:15:43.631561+00:00"
+  },
+  {
     "id": "item_1798584199_2",
     "apartado": "Anime y mangas",
     "titulo": "Finaliza el manga Gundam Wing 0.5 Point Half Preventer-7",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-27T18:55:48.737031+00:00"
-  },
-  {
-    "id": "item_1798397748_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Even the Student Council Has Its Holes!' tendrá videojuego para consolas desarrollado por Entergram",
-    "resumen": "Entergram anunció la producción de una adaptación para consolas de esta comedia escolar tras la emisión de su duodécimo episodio.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/even-the-student-council-has-its-holes-anime-gets-console-game-by-entergram/.245262",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T18:55:48.737031+00:00"
-  },
-  {
-    "id": "item_1798391766_5",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime de televisión 'Charisma' estrena su video promocional principal",
-    "resumen": "Se publica un nuevo avance en video de la serie Charisma, programada para debutar en televisión a principios de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/charisma-tv-anime-streams-main-promotional-video/.245263",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T17:16:06.077075+00:00"
   }
 ]
