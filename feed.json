@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798544007_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Yū Ōhashi y Teito Yuzuriha estrenarán el manga 'Topman' el 12 de enero",
+    "resumen": "Una nueva historia de acción centrada en un legendario sicario obligado a derrocar a un gobierno corrupto.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T11:33:27.835121+00:00"
+  },
+  {
+    "id": "item_1798544007_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El anime 'Nia Liston: The Merciless Maiden' estrena avance con nuevo elenco y temas musicales",
+    "resumen": "Se revelaron nuevas incorporaciones al reparto vocal y los temas principales para la segunda parte de la serie.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T11:33:27.835121+00:00"
+  },
+  {
+    "id": "item_1798544007_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Yu Muraoka, creador de '¡Ippon! Again', lanzará un nuevo manga sobre lacrosse",
+    "resumen": "La nueva obra titulada 'Hoshikuzu Cross' debutará oficialmente el próximo 10 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T11:33:27.835121+00:00"
+  },
+  {
     "id": "item_1798541115_0",
     "apartado": "Anime y mangas",
     "titulo": "El manga de Silent Hill f sobre Fox Mask se retrasa a febrero de 2027",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "2026-12-31T23:59:59Z",
     "fecha": "2026-12-27T00:02:35.289732+00:00"
-  },
-  {
-    "id": "item_1798322442_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte X)",
-    "resumen": "Recopilación de ilustraciones festivas y saludos navideños oficiales de creadores de series como DAN DA DAN, Witch Hat Atelier y Dragon Quest.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-x/.245245",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-26T22:00:42.658249+00:00"
-  },
-  {
-    "id": "item_1798317357_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime, Parte IX",
-    "resumen": "Recopilación de felicitaciones e ilustraciones navideñas oficiales de franquicias como Dragon Ball, Naruto, Digimon y Mega Man. Puedes explorar toda la galería de arte directamente en el enlace.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-26/merry-christmas-2026-from-around-the-anime-world-part-ix/.245242",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-26T20:35:57.518985+00:00"
-  },
-  {
-    "id": "item_1798314474_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA permite \"adoptar\" gratis un fragmento del espacio reclamando un píxel en la Nebulosa Carina",
-    "resumen": "Participa en la campaña interactiva gratuita de la NASA para reclamar tu propio píxel en la nueva imagen de la Nebulosa Carina. Entra en el enlace de la noticia para registrar tu fragmento antes de que se agoten.",
-    "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQlJUZzBfNk12eFpxdWRjQVcyM2dPRFRWWjdMR1lLem1mX0RQVHc0c2ZvOWpjMmUwM2kwTE9tY1J2Z3pkd3hxVThidGJaeVMycjc2SlA5UDA1REZ1VzUyV09IVWpab05DQUJQakFtb1c0S216QzdqZ05GMzRhYko0UFQxaFBEWU5CUEFaY1NHMA?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-02T19:46:01Z",
-    "fecha": "2026-12-26T19:47:54.207704+00:00"
   }
 ]
