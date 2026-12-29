@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798541115_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga de Silent Hill f sobre Fox Mask se retrasa a febrero de 2027",
+    "resumen": "La publicación del manga de Silent Hill f, prevista inicialmente para finales de 2026, pospone su estreno oficial hasta febrero de 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T10:45:15.654264+00:00"
+  },
+  {
     "id": "item_1798538283_11",
     "apartado": "Anime y mangas",
     "titulo": "La banda fhána entrará en pausa indefinida tras abril de 2027",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "2027-01-02T19:46:01Z",
     "fecha": "2026-12-26T19:47:54.207704+00:00"
-  },
-  {
-    "id": "item_1798312609_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Fallece a los 80 años Hideshi Hino, célebre creador de manga de terror",
-    "resumen": "El reconocido autor de obras emblemáticas como 'Panorama del infierno' y 'La serpiente roja' ha fallecido debido a un cáncer de páncreas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-26T19:16:49.087723+00:00"
   }
 ]
