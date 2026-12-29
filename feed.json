@@ -1,5 +1,137 @@
 [
   {
+    "id": "item_1798575289_11",
+    "apartado": "Anime y mangas",
+    "titulo": "Gachiakuta confirma la fecha de estreno de su segunda temporada en tráiler",
+    "resumen": "Crunchyroll revela un nuevo avance promocional confirmando la fecha de emisión de los nuevos episodios de Gachiakuta.",
+    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2FJdWVfUHlzVHZwdTRXb3hVQ19vWTBCVHhZYUstM3J5WFprTEpaTVNhYnV0b2lHX1dHSG1iaWJzb2J6RFZRamhQdDhtd3BBZm11N0dFUWJxN3dsaFQ1bVl6Y2xpNGZHOUJIX0xBTmpKazhYR3FFWVJ3MW4wN01tc2g1YmFrSURKM3JnRXQ2M0c?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_10",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de los volúmenes 5 y 6 de la novela ligera Witch and Mercenary",
+    "resumen": "Revisión literaria de los últimos tomos de la serie, evaluando la evolución de los personajes en sus desafíos dentro del continente desconocido.",
+    "enlace": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Mihona Fujii anuncia la comedia romántica Pappara-legal!",
+    "resumen": "La autora de Gals! regresa con una comedia romántica ambientada en el ámbito legal que comenzará a publicarse en enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_8",
+    "apartado": "Anime y mangas",
+    "titulo": "Hideyoshico prepara el debut del nuevo manga de fantasía Seventh Sense",
+    "resumen": "Historia de fantasía en otro mundo con romance BL confirmada para iniciar su publicación a finales de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña del episodio 10 del anime Psyren",
+    "resumen": "Análisis crítico sobre la adaptación animada de Psyren y los contrastes narrativos respecto a su versión original en manga.",
+    "enlace": "https://www.animenewsnetwork.com/review/psyren/episode-10/.245335",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_6",
+    "apartado": "Anime y mangas",
+    "titulo": "Ryōma Kitada estrena el nuevo manga Yua-san wa (Kakko) Kawaii",
+    "resumen": "Nueva comedia romántica que sigue a un chico que busca verse genial ante su atractiva vecina mayor; disponible en plataformas de serialización.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/ryoma-kitada-launches-yua-san-wa-kawaii-manga/.245294",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_5",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "¿Quién controlará el espectro de radio en la Luna?",
+    "resumen": "IEEE Spectrum explora los retos y negociaciones técnicas para distribuir las frecuencias de radio en futuras misiones y bases lunares.",
+    "enlace": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_4",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Evento LEGO Make & Take: Arma y llévate gratis un loro tropical",
+    "resumen": "Participa en las tiendas LEGO participantes este 10 de enero para armar y llevarte un set de loro tropical gratis hasta agotar existencias.",
+    "enlace": "https://www.thebrickfan.com/lego-tropical-parrot-make-take-event-january-10/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-10T23:59:59.000Z",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_3",
+    "apartado": "NASA y Espacio",
+    "titulo": "Espectacular y colorida vista de Orión A captada por la NASA y la ESA",
+    "resumen": "La NASA comparte una imagen compuesta en rayos X de la gigantesca nube interestelar Orión A, una de las zonas más activas de formación estelar.",
+    "enlace": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "¡Gratis! Epic Games Store regala solo hoy un nuevo juego de supervivencia",
+    "resumen": "Consigue sin costo un título de supervivencia en Epic Games Store accediendo a su catálogo web o aplicación por tiempo muy limitado.",
+    "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTXdpX21lSS14VndGaTNJMER3eWRTMmY1c3dDMkFJRF93akZBMGhBVWZqRDhmNnpxbGQ4bTg5WXAzQUx3SnVtOTZOWGo3MTY0SG1KaEhJeGthbGRoZEZpMlBlQXJnWnQwS1pnSC1lTFlmcFk5cHR3dVBYY0MwRkdBMHN5WFI1VVQtR2xvLVBUanFNdjY5Zk9oaE0wTklPc1hNM1NpMk4tcTRmVEdGYmh1OW9TQmNmUzZzMU5hS3NRNzFzUEt2eWFrRGIxWi0wTzJKa21feHlXX2s4YlQ3dHE3ONIB5gFBVV95cUxQZzZWS0xmWGJ4WTlzMUp5YzhYQXotMU95OE1ISkF4X2RSSlgxR3NwM014ZWQxYnF1ZWMxcVBkYVNfR1FkaGlHUm5Majl5TE96YWRPZE9lVXdMLTljTndzSmpPZlFMQ2VyNWliU1BsSDBZMEZkR21ORm4xX3NETlFMUlotUXYtbUtlaHloZ3R4OElHRjhDUmc3bTFpaERlcHMySURKaXBOcGFRWklrZEV5R0RRR3pSQVN6NHQxdFpLcjIxcS1hejgzRlRPVktMbTZBYzE4cXhlcDczMTFYOG9Sb0ZxQ3lHdw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T16:00:00.000Z",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575289_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games despide 2026 regalando un nuevo juego de Navidad durante 24 horas",
+    "resumen": "Entra a la Epic Games Store para obtener gratis el decimotercer juego misterioso navideño antes de que termine el plazo de un día.",
+    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQzFSemZfMFBFbzlaWXdHLXQycWtfcFpXdWhZZUJiSG1IZnhlc1ZQc2haS2FLSV9tN1RxYUV5RjN0b3JaT1QydUlxQUxZa1RGOWJ6cEt3YnJCMHgxRkdHdjByZ2NnLU84Y3Z3OUFaeHBGTUpKd2RnTHhSNEF1QjJYSm9iYXkxaWVXcERDSVVsS1NSd2J4SFZ5US1xQTlublg4cm0yMGxGelJUNnl4UHRJOXFCTFhMekxtRTJ6VURR?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T16:00:00.000Z",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
+    "id": "item_1798575288_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "[EPIC GRATIS] The Survivalists",
+    "resumen": "Reclama gratis 'The Survivalists' para PC en la Epic Games Store antes de que expire la promoción de 24 horas.",
+    "enlace": "https://store.epicgames.com/es-MX/p/the-survivalists-a43bfc",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T16:00:00.000Z",
+    "fecha": "2026-12-29T20:14:48.533529+00:00"
+  },
+  {
     "id": "item_1798544007_2",
     "apartado": "Anime y mangas",
     "titulo": "Yū Ōhashi y Teito Yuzuriha estrenarán el manga 'Topman' el 12 de enero",
@@ -746,137 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-27T13:07:41.373212+00:00"
-  },
-  {
-    "id": "item_1798376861_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "UNBEATABLE gratis en Epic Games Store por tiempo limitado",
-    "resumen": "Consigue gratis el videojuego de ritmo y aventura UNBEATABLE añadiéndolo a tu biblioteca de Epic Games Store antes de que expire la oferta.",
-    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMGNReHE2eTItUkpwNVdqUVVJbGRfTW96blFOUTVyUmhOVVBvRnNYXzJxWXFQOXMtbWRPYXpxaXVYZHNJd2JteGRQVV9xRE9YeFJoN3NfNnZ3d09CMXlZdlc5LXFaVjY5aVB1UDU5OGd4cEVEQTRpWlo0R252TkNMOXo2d0RiVzNDZUI5X2NrRTVfVzNvNkVVUmNPT05pX0MyYmpycGlxWG9BaS1R0gHHAUFVX3lxTE1QcjNvNU1PMlZGd2dEejJjVVNwSWkxMmxtazN4TW9PT2l1Y1VCSHpweVBLMjFKaGlYX2lJZ2YyWnJSZUJhZ2oxYkVaNFFPVzhLbVpQb3F2QXAzY3RxWF9RcGxHWnVVRnRyejJRdFhXN1hCdWY4RlY3dnJ5ZklLZjNnXzJBQnhQVTlxeXBEX2NaZGFvNVB1TGNWUHZfMU9VMDhNS0JaZ1NwRzFTWXFkYXh2c0dtN1pzNW9FUDNiRXhFQk0yTkp6bmc?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T13:02:00Z",
-    "fecha": "2026-12-27T13:07:41.373212+00:00"
-  },
-  {
-    "id": "item_1798362813_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime Blue Box tendrá tercera temporada y confirma nuevos miembros del reparto",
-    "resumen": "Tras la emisión del final de su segunda temporada, la serie confirmó oficialmente su continuación con nuevas voces en el elenco.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/blue-box-anime-gets-3rd-season-confirms-2-new-cast-members/.245260",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T09:13:33.483698+00:00"
-  },
-  {
-    "id": "item_1798362813_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime Millennium Family presenta su primer tráiler y fija su estreno para abril de 2027",
-    "resumen": "La producción reveló su primer video promocional junto a detalles adicionales del elenco y el equipo técnico principal.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/millennium-family-anime-1st-promo-video-unveils-more-staff-april-2027-debut/.245250",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T09:13:33.483698+00:00"
-  },
-  {
-    "id": "item_1798362813_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Turbo Play 3.1014: Editor multimedia profesional gratis",
-    "resumen": "Consigue gratis por tiempo limitado este editor todo en uno de audio, imagen y video con aceleración por GPU descargándolo desde la web de la promoción.",
-    "enlace": "https://www.giveawayoftheday.com/turbo-play-3-1014/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T09:08:46Z",
-    "fecha": "2026-12-27T09:13:33.483698+00:00"
-  },
-  {
-    "id": "item_1798359505_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Suscripción de 3 años a Windscribe Pro VPN con 61% de descuento",
-    "resumen": "Protege tu navegación y privacidad en internet con cifrado avanzado, servidores globales y bloqueador de anuncios. Válido para nuevas cuentas adquiriendo el plan en oferta desde el enlace.",
-    "enlace": "https://sharewareonsale.com/s/windscribe-vpn-pro-plan-3-yr-subscription-57-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-03T08:15:28Z",
-    "fecha": "2026-12-27T08:18:24.693602+00:00"
-  },
-  {
-    "id": "item_1798359505_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Un MBA completo en un solo curso con Chris Haroun (86% de descuento)",
-    "resumen": "Aprende todo lo necesario sobre negocios, startups e inversiones con este curso impartido por un experto en capital de riesgo. Accede a través de SharewareOnSale para aprovechar la oferta flash por 14,99 $.",
-    "enlace": "https://sharewareonsale.com/s/an-entire-mba-in-1-course-ft-chris-haroun-14-99-92-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-03T08:15:28Z",
-    "fecha": "2026-12-27T08:18:24.693602+00:00"
-  },
-  {
-    "id": "item_1798357002_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "APOD: Meteoros Gemínidas sobre la cascada Mangyu",
-    "resumen": "La NASA destaca en su imagen astronómica del día una espectacular vista de la lluvia de meteoros Gemínidas surcando el firmamento sobre la cascada Mangyu. Puedes verla en alta resolución en su web oficial.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T07:36:42.872171+00:00"
-  },
-  {
-    "id": "item_1798341641_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "LEGO Icons Taquilla (50029): anunciado oficialmente como nuevo regalo por compra",
-    "resumen": "Se ha desvelado el set promocional de una clásica caseta de boletos, el cual estará disponible gratis al realizar compras seleccionadas en la tienda oficial de LEGO.",
-    "enlace": "https://www.thebrickfan.com/lego-icons-ticket-booth-50029-gwp-officially-announced/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T03:20:41.493896+00:00"
-  },
-  {
-    "id": "item_1798341641_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "LEGO Creator Periquitos en rama floral (50038): anunciado oficialmente como regalo por compra",
-    "resumen": "LEGO ha presentado el nuevo set promocional de periquitos, que se ofrecerá como obsequio exclusivo por compras que alcancen el importe mínimo en su tienda.",
-    "enlace": "https://www.thebrickfan.com/lego-creator-parakeets-on-floral-branch-50038-gwp-officially-announced/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T03:20:41.493896+00:00"
-  },
-  {
-    "id": "item_1798329755_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA te permite 'adoptar' gratis un píxel de la Nebulosa Carina",
-    "resumen": "Campaña participativa para reclamar tu propio píxel en la nueva imagen de la Nebulosa Carina. Regístrate en la plataforma oficial de la NASA para obtener tu certificado antes de que se agoten.",
-    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUlpKNkQwcWgzMUY4YlItN2lTMEZFaFEtVHBnRFQyR2xxN0Vpc05TSWw0YVhLS210dlpNQ3lPNFpOeE5nNHBqcklzN2dVY3lYSEpZSTJmMS1JUjh1NjhicC1UVV9RcXZUdUktZEhTNVJpTUdRbml1Y0VTYVM4SU5WQ0gtSVU4SEVUNTNrUC0wbS1NaWZnTHBwS25JX3ZvNUh5c2NaMktwQjlPTmNxU2tRVVFFS3NSZ1FyOFhuNVFtN3lkN0RCLVNpeHR3anJoQ1kwSkgyVXgyRGRMcV92elpSMjhDMk9kZ2ZKbWZia0x5UFBPdEt3ZzloYQ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-02T23:56:19Z",
-    "fecha": "2026-12-27T00:02:35.289732+00:00"
-  },
-  {
-    "id": "item_1798329755_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "UNBEATABLE gratis en Epic Games Store por tiempo muy limitado",
-    "resumen": "Consigue a coste cero este aclamado juego de ritmo y aventura antes del 27 de diciembre. Solo debes iniciar sesión en Epic Games Store y reclamarlo antes del cambio de guardia.",
-    "enlace": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmdxcVJxNTVPZzdjRXp4M2VVYk9PWVRiQnlyano4YWdRRm13YWJjY0U0Z2pzM0pzMFo0UWkwRTdMZnpFRzA5V3QxTUYwNnRRZmNUd25peXJwblhjNVBGTW5PTVNfX3ZiMEVxYVVqYUllNkpSZ0ROeUoyaEhTenplMnU1QkhaMVHSAYwBQVVfeXFMTmdmUUJocFNkeE5lLTFTMlFXNWFGOHBlaU1mMThrTHEwbEoxOEx2T0hTMXFBbV82eVdOWHpoV0hRamJrdGJHTkROYmx2X01lWjlUY0JydVRwNTFYOXJBWWw0WTladGptQ2YtQWdSRk1jVnFSNUw0eGt0V2pOTFBuUnlmUXF6U2VzV3doUHg?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-27T16:00:00Z",
-    "fecha": "2026-12-27T00:02:35.289732+00:00"
-  },
-  {
-    "id": "item_1798329755_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store despide el año con 7 juegos gratis y 3 regalos adicionales",
-    "resumen": "Reclama múltiples títulos y recompensas digitales gratuitas por fin de año. Accede con tu cuenta a la Epic Games Store para añadirlos a tu biblioteca para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb3JaV3pxYlcwaTFVc3FPSEVQRXlMb0Y0UmNLQ056QVpHUUxJN2R6Sm1WbkV5c3lmVE1NY2ZNVE9jQTNxSUJjUkhyMjdBSTlCS1VOal9TajFieFpfa2hzdW8xVE9ISFJuZjZTejdodjVxVVFaTHYta1lSZlRqSURLN25TQnprb1RsRDV0a00yUTRiMFpna2xMNUNOQjEzWUVfTlRHbTZSNVhvUlA4WDlhcTRB?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T23:59:59Z",
-    "fecha": "2026-12-27T00:02:35.289732+00:00"
   }
 ]
