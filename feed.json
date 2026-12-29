@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798577786_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala The Survivalists por tiempo limitado",
+    "resumen": "Consigue gratis el juego The Survivalists para PC en la Epic Games Store. Añádelo a tu biblioteca para conservarlo para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzZfbHVYUGJoQndjTG9uelBETXdIMUR4ZEl2RENNVDhEbk5hZHZlYktFcE5KUzBhOG12Q3IyT2xFZDV6d0dkdVJjUS1aWTB5ZXN3UXhxY0pwOUpmeTEzSTFYLTdaSEpralo4UEZJM0k3bldMMDcwVEFCRktXemhYTWROQm5BNHhPX1Q5QTY2eDZiSkk1M2NRMUpTTTQxOWVvdC04?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-30T20:55:05Z",
+    "fecha": "2026-12-29T20:56:26.235341+00:00"
+  },
+  {
     "id": "item_1798575289_11",
     "apartado": "Anime y mangas",
     "titulo": "Gachiakuta confirma la fecha de estreno de su segunda temporada en tráiler",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "2026-12-28T16:00:00.000Z",
     "fecha": "2026-12-27T17:16:06.077075+00:00"
-  },
-  {
-    "id": "item_1798376861_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "15 modelos de inteligencia artificial para generar imágenes gratis",
-    "resumen": "Recopilación de herramientas y modelos de IA generativa gratuitos disponibles en la web para crear imágenes a partir de texto.",
-    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkJNejQ5OWZRRzY5Q1A4anNUR2NuMk96eWxBMWMxRHc1NGQtbGFRNFd6Unc3UEhHYWNsRVpWRnR6UjRONGx3Sk1JVXdaR0hLRktIV2Q3TFhFTXptSG1pZ0lmTV9weEt6UkNvZUp5R3dlbVJuLU1ObEY3dlJnMkg5X9IBhgFBVV95cUxQOG05am1peFJNTm9fSXRTY0o4VkZtSVBMeFVyTGtKTFBNSlNUREl3VVgzbFV4cS12V09VMmdIUnZuZl8zaXAyUGZFdmV4Q0lTOHRFaEdVNmg1WE11aFJGRlZaZHY5WkxtNXdjdWJqX3RWVnRGTTk4QVhiZTE3VTVIb1VGTnRRQQ?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T13:07:41.373212+00:00"
   }
 ]
