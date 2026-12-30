@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1798659177_4",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga de OMORI cambia a publicación bimestral",
+    "resumen": "La adaptación al manga del popular videojuego independiente modifica su calendario de lanzamientos y pasará a publicarse cada dos meses.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T19:32:57.343819+00:00"
+  },
+  {
+    "id": "item_1798659177_3",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "11 hitos de ingeniería previstos para 2027",
+    "resumen": "Repaso de IEEE Spectrum sobre los principales avances tecnológicos, robóticos y de infraestructura esperados en el corto plazo.",
+    "enlace": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T19:32:57.343819+00:00"
+  },
+  {
+    "id": "item_1798659177_2",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Ideas de regalos de Harry Potter para el Día de Reyes",
+    "resumen": "Guía con opciones de sets LEGO, agendas temáticas, ropa y coleccionables recomendados para regalar a fanáticos de la saga.",
+    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2VJXzZrTVQyOXM0eXFqV3FNbXRDWGp1Wmh3RHNCdVRHd3ZkWThXdWRjM0JJMV82TkVROE02UUlZNmJtbk01ZFNSY2ZuSm15eHFaVDJLbnUwWVIzTkwyVnNQV3B1MDlzem1ubmRlWERMem9mbndla2JNVGRCaHp0NXdZWWNNemxOTVU5N3FzdXpGNlRGMi1NLUpKNFgzTWhiSXhUNF9tVEN2RGQ2NDZ2T0I5eDZYREpWVFE?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T19:32:57.343819+00:00"
+  },
+  {
+    "id": "item_1798659177_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Informe técnico: Tejido textil para uso en entornos con alto contenido de oxígeno",
+    "resumen": "Resultados de pruebas de inflamabilidad en telas comerciales para su aplicación segura en misiones y entornos de oxígeno enriquecido.",
+    "enlace": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T19:32:57.343819+00:00"
+  },
+  {
+    "id": "item_1798659177_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Explicación de la cuenta regresiva para la prueba de carga de tanques de Artemis III",
+    "resumen": "La NASA detalla los procedimientos previos a la misión Artemis III, donde los astronautas probarán maniobras de acoplamiento en órbita terrestre baja.",
+    "enlace": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T19:32:57.343819+00:00"
+  },
+  {
     "id": "item_1798655859_0",
     "apartado": "Anime y mangas",
     "titulo": "Mikase Hayashi, autora de March on Earth, estrenará un nuevo manga en enero",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-29T00:11:25.156012+00:00"
-  },
-  {
-    "id": "item_1798503085_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Fallece a los 86 años el actor de Hollywood Lance Henriksen",
-    "resumen": "El reconocido actor de 'Aliens', 'Terminator' y actor de voz en 'Immortal Grand Prix' falleció a los 86 años.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/hollywood-actor-lance-henriksen-dies-at-86/.245290",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T00:11:25.156012+00:00"
-  },
-  {
-    "id": "item_1798495847_9",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime de Monster Strike estrena sus primeros dos episodios gratis en YouTube",
-    "resumen": "La serie 'Mera×Death: Shinigami to Boku no Ijō na Koi' emite de forma anticipada y abierta sus dos primeros capítulos en el canal de YouTube de la franquicia.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/monster-strike-mera-death-shinigami-to-boku-no-ijo-na-koi-anime-streams-1st-2-episodes-early-on-/.245304",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Viz Media publicará en inglés la miniserie manga precuela de Frieren",
-    "resumen": "La editorial Viz anuncia el lanzamiento en formato digital en inglés de 'Frieren: Beyond Journey's End—Prelude: The Manga'.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/viz-adds-frieren-beyond-journey-end-manga-mini-series-in-english/.245183",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Retransmisión especial de tráileres de la temporada de anime de invierno 2027",
-    "resumen": "Anime News Network realiza un directo comunitario en streaming para repasar los nuevos avances de las series que se estrenarán este invierno.",
-    "enlace": "https://www.animenewsnetwork.com/watch/2026-12-28/the-winter-2027-anime-trailer-party-premieres-tonight/.245311",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_6",
-    "apartado": "Anime y mangas",
-    "titulo": "La película de The Apothecary Diaries cae al tercer puesto en la taquilla japonesa",
-    "resumen": "Actualización del rendimiento en cines japoneses, donde el largometraje de The Apothecary Diaries desciende a la tercera posición y Chiikawa se mantiene cuarta.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
   }
 ]
