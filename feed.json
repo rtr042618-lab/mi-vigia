@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798672125_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La novela ligera 'Himitsu no Seishun wa Yoru no Gakkō de' tendrá adaptación al manga",
+    "resumen": "La serie de novelas ligeras de Kazuki Amamiya recibirá una versión en manga ilustrada por Gomachi Yamada a partir del 19 de enero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T23:08:45.384715+00:00"
+  },
+  {
+    "id": "item_1798672125_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Lanzamientos de anime y manga en Norteamérica (27 de diciembre - 2 de enero)",
+    "resumen": "Listado de las nuevas publicaciones de anime y manga de la semana en Norteamérica, incluyendo obras como Ichi the Killer.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T23:08:45.384715+00:00"
+  },
+  {
     "id": "item_1798665261_1",
     "apartado": "NASA y Espacio",
     "titulo": "Premios de Honor 2026 del Centro de Ingeniería y Seguridad de la NASA",
@@ -855,28 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-29T01:56:24.557043+00:00"
-  },
-  {
-    "id": "item_1798509384_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Seis mangas originales de MechaComic reciben adaptaciones en cortos de acción real para TikTok",
-    "resumen": "MechaComic adapta seis de sus mangas más populares en formato de miniseries live-action disponibles en su cuenta oficial de TikTok.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T01:56:24.557043+00:00"
-  },
-  {
-    "id": "item_1798509384_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Steam añade 4 nuevos juegos gratis para despedir diciembre",
-    "resumen": "Steam suma cuatro nuevos títulos gratuitos a su catálogo para jugar en solitario o en cooperativo; reclámalos directamente desde la tienda.",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWRVbEdNSk04NkQ4dUcwdldIbUJta3UxRnF2bWJyN0JpZl9mYkNDdkVMbGJIazV3aktmVm9OUVctOWFwV3N6TC1ldWxnUkJGWTlZQkRkaS1XQ2UxVVUzSklVMUlQa2E4MmlHWTZ6dVhDSEtibXI1U0ZHZmEzYlBhSXlvM293bVY5YkhlMGZ3cEsxNktYdmhteEo2REp4QVkzTjhKcEljR3lxM3BsNlNYYjhfRUNhVG1EMUN4QTZtVWxRckxjRWYyZ1pWY0lDeTBZRC02WtIB7wFBVV95cUxPRVBEUmpidVRUZXNxS3hOWXVtSFdwVGVEeGIzQXhpdk04SVo2SHk5Vmo1WERkclZSNmFQUlJRMnJKdVRsRnhLU2FobWJWcTNzeE9LRFB2aFZHT0ZkU2tYb1NzWGw3dTZuNEhEQ0ppZ24wci1Qa055NDZ6UU1mUjk5dmh0bWh3VjYwakw1aDlNUy1oREJLX0VVaGxWbVc0SmdudXh0aEtXSmZrVU1SSk5CTXRnb2xpVG5yWWJUSVR3TUlPdWdwRWM2dTlGamhOb3d4THZJRGpadFoyUFRoTGE0eVJJcGZ0ZmlMdmd3eGFkUQ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-05T01:56:12Z",
     "fecha": "2026-12-29T01:56:24.557043+00:00"
   }
 ]
