@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798601879_1",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'Ō ga Neko ni Natta' de Takuma Morishige llega a su fin",
+    "resumen": "Finaliza la obra de fantasía del creador de 'Tonari no Seki-kun', la cual se publicaba desde febrero de 2025.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/takuma-morishige-o-ga-neko-ni-natta-manga-ends/.245234",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T03:37:59.425975+00:00"
+  },
+  {
+    "id": "item_1798601879_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "20 herramientas de programación para potenciar tu sitio web",
+    "resumen": "Una recopilación con veinte herramientas esenciales de desarrollo recomendadas para optimizar y potenciar la creación de tu sitio web.",
+    "enlace": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43dEkyNnJXTy02NHNuMi14LVNYd1NkeVhheEZ5dUd3TURMVm1zX0RrbmFxLTFZWmE2U191VE9IN0pqX2t4T2YybTIzZm1zdFRaRWJabWhfNWtfcmxxaEJhSUxUVzlFSFFYdzdfNElWODFQOFFLVlpzTA?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T03:37:59.425975+00:00"
+  },
+  {
     "id": "item_1798598654_2",
     "apartado": "Anime y mangas",
     "titulo": "Concluye la publicación del manga Let Me Listen to Your Heartbeat",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-28T01:57:50.979060+00:00"
-  },
-  {
-    "id": "item_1798423070_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Free Game Claimer: Reclama tus juegos gratis de forma automática",
-    "resumen": "Descubre una utilidad que automatiza la obtención de juegos gratuitos en plataformas como Epic Games y Prime Gaming para no perderte ninguna oferta.",
-    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSUQ3TFJuVHlJaWt1bkZTWXc0TUNKYVp1VlhlYWhoeGhzY2xzR3lDeXg4cDBtdHhFOXFSREIwOEhHdlIteThPYVQwb2NFaEVXVHJpaWRVNnZ5WHpzX2RNM0YtSXloaV9uSmgtRkNGTEItMGhLeEZJTFdaMklmdi1RVFBB?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T01:57:50.979060+00:00"
-  },
-  {
-    "id": "item_1798409885_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Felicitaciones de Navidad 2026 de la industria del anime (Parte XI)",
-    "resumen": "Recopilación de ilustraciones especiales y mensajes navideños de franquicias como Chainsaw Man, Sonic, Street Fighter y más.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xi/.245265",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T22:18:05.815037+00:00"
   }
 ]
