@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798638398_0",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "La IA acelera las investigaciones en fábricas de semiconductores, pero los ingenieros siguen siendo clave",
+    "resumen": "Analiza cómo la inteligencia artificial optimiza la detección de anomalías en la fabricación de chips, manteniendo al criterio humano para determinar las causas finales.",
+    "enlace": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T13:46:38.258435+00:00"
+  },
+  {
     "id": "item_1798634469_0",
     "apartado": "Juegos y Ofertas",
     "titulo": "Steam añade 4 juegos gratis para despedir diciembre de 2026",
@@ -863,17 +874,6 @@
     "titulo": "La computación neuromórfica inspirada en el cerebro llegará al mercado en 2027",
     "resumen": "Investigadores preparan chips con arquitecturas neuronales para su integración en dispositivos comerciales de consumo en 2027.",
     "enlace": "https://spectrum.ieee.org/neuromorphic-gadgets",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "El telescopio James Webb descubre estrellas ocultas en el cúmulo NGC 602",
-    "resumen": "Nuevas observaciones infrarrojas del James Webb revelan zonas de formación estelar en la Pequeña Nube de Magallanes.",
-    "enlace": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
     "urgente": false,
     "cupon": "",
     "expira": "",
