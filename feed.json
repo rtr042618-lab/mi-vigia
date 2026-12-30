@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1798626487_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'The Fed-Up Office Lady Wants to Serve the Villainess' concluirá en su octavo volumen",
+    "resumen": "Se confirma que la serie finalizará con su próximo tomo, tras haberse publicado el volumen 7 a finales de diciembre.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T10:28:07.090176+00:00"
+  },
+  {
+    "id": "item_1798626487_2",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga sobre una francotiradora soviética de la Segunda Guerra Mundial entra en su arco final",
+    "resumen": "'Dōshi Shōjo yo, Teki o Ute', obra que comenzó en julio de 2023, ha iniciado formalmente su etapa de cierre argumental.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T10:28:07.090176+00:00"
+  },
+  {
+    "id": "item_1798626487_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Akira Akatsuki finalizará el manga 'Glico With Landmines' el 8 de enero",
+    "resumen": "La adaptación al manga de la novela de Yugo Aosaki llegará a su conclusión definitiva tras publicarse desde octubre de 2024.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T10:28:07.090176+00:00"
+  },
+  {
+    "id": "item_1798626487_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El nuevo manga de Shunji Etō se estrena en WEBTOON en 9 idiomas",
+    "resumen": "La obra titulada 'The Assassin Hero's Astra Path' ya está disponible en la plataforma WEBTOON traducida a múltiples idiomas.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T10:28:07.090176+00:00"
+  },
+  {
     "id": "item_1798620341_9",
     "apartado": "Anime y mangas",
     "titulo": "Finaliza el manga 'The Saint Teacher's Witchcraft Is Progressive!'",
@@ -834,49 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Alien: Isolation gratis en Epic Games Store por tiempo limitado",
-    "resumen": "Reclama gratis y para siempre el aclamado juego de terror y supervivencia en la Epic Games Store antes de que expire la promoción.",
-    "enlace": "https://store.epicgames.com/es-MX/p/alien-isolation",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00.000Z",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798450749_1",
-    "apartado": "Anime y mangas",
-    "titulo": "La actriz de voz Ruriko Aoki anuncia su matrimonio",
-    "resumen": "La reconocida actriz de voz de Idolm@ster Cinderella Girls y Uma Musume compartió una carta dedicada a sus seguidores y colegas comunicando su matrimonio.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-28/voice-actor-ruriko-aoki-announces-marriage/.245291",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T09:39:08.993313+00:00"
-  },
-  {
-    "id": "item_1798450749_0",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "iDealshare VideoGo (Windows y Mac) gratis por tiempo limitado",
-    "resumen": "Conversor todo en uno para múltiples formatos de video y audio. Puedes descargarlo y activarlo sin costo por tiempo limitado desde Giveaway of the Day.",
-    "enlace": "https://www.giveawayoftheday.com/idealshare-videogo-6-8-2/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T09:33:35Z",
-    "fecha": "2026-12-28T09:39:08.993313+00:00"
-  },
-  {
-    "id": "item_1798437268_2",
-    "apartado": "NASA y Espacio",
-    "titulo": "Cuenta regresiva hacia 2027: El número cuatro desde el espacio",
-    "resumen": "El Earth Observatory de la NASA muestra el valle del río Bear en Utah-Wyoming, cuyas curvas forman la figura del número cuatro desde el espacio.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T05:54:27.898647+00:00"
   }
 ]
