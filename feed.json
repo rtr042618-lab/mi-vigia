@@ -1,5 +1,115 @@
 [
   {
+    "id": "item_1798620341_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Finaliza el manga 'The Saint Teacher's Witchcraft Is Progressive!'",
+    "resumen": "La obra de fantasía de Piero Karasu y Shimazu concluye su serialización y publicará su volumen recopilatorio final en febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_8",
+    "apartado": "Anime y mangas",
+    "titulo": "Los actores de voz Yuki Kaji y Ayana Taketatsu coprotagonizan un comercial de bodas",
+    "resumen": "La popular pareja de seiyuus hace su primera aparición conjunta en un anuncio publicitario de acción real en Japón.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_7",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga 'Manga Lover' de Kou Fumimura llega a su fin",
+    "resumen": "Concluye la historia centrada en la vida laboral de un editor y una aspirante a mangaka tras más de un año y medio de publicación.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_6",
+    "apartado": "NASA y Espacio",
+    "titulo": "Cuenta atrás hacia 2027: El número dos natural visto desde el espacio",
+    "resumen": "Un remolino de sedimentos en el lago Skadar traza la forma del número dos en una curiosa toma satelital de fin de año del Earth Observatory.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_5",
+    "apartado": "NASA y Espacio",
+    "titulo": "Foto astronómica del día: Las Gemínidas sobre el camino al Año Nuevo",
+    "resumen": "La NASA comparte una espectacular toma del pico de la lluvia de meteoros de las Gemínidas cruzando el cielo nocturno.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete de formación en emergencias y salud 2027 con 83% de descuento",
+    "resumen": "Más de 8 horas de capacitación en atención de emergencias y biomedicina. Inscríbete con precio rebajado directamente en la plataforma.",
+    "enlace": "https://sharewareonsale.com/s/the-2025-healthcare-emergency-services-training-bundle-83-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-06T08:44:48Z",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "SQLPro for MSSQL para macOS con 20% de descuento",
+    "resumen": "Cliente ligero para visualizar y administrar bases de datos Microsoft SQL Server en Mac. Disponible en oferta temporal con licencia de por vida.",
+    "enlace": "https://sharewareonsale.com/s/sqlpro-for-mssql-lifetime-subscription-macos-only-20-discount",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Degoo Premium: 1 TB de almacenamiento en la nube de por vida con 62% de descuento",
+    "resumen": "Servicio de copia de seguridad en la nube con cifrado y tecnología IA. Consigue la licencia de por vida con rebaja especial desde su página promocional.",
+    "enlace": "https://sharewareonsale.com/s/degoo-premium-lifetime-2tb-backup-plan-95-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-06T08:44:48Z",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "freeTunes 5 gratis para PC por tiempo limitado",
+    "resumen": "Herramienta completa para grabar música en streaming, digitalizar CDs y convertir archivos de audio. Descárgalo gratis antes de que finalice la oferta diaria.",
+    "enlace": "https://www.giveawayoftheday.com/freetunes-5/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T08:44:48Z",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
+    "id": "item_1798620341_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam revela 'Lo Mejor de 2026': la mitad de los juegos más taquilleros son gratis",
+    "resumen": "Valve publica su lista anual destacando los títulos con mayores ingresos del año, donde varios de los principales puestos son gratuitos.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlNwYkR6QmR4dHRYbjhUX05namdzcG5kTVdYSE9SMzVBaTFrLVJmejRzWTlSX3lldTdsVUtmZkR2TWptZGxxSW5Yd2dNTEJTMlVLM25qTlFSR0JQdE1LRWlxTm43MzNSSUJnQVpma0dJOTRuZkhHZkR6MTMyN2V3VjF3amtyNTFxMjQ4SGZvR2FuRWtqaEtIZ2hZdjB5TkdsazJBWHk3RU1qc1nSAbABQVVfeXFMUGh4a25KNWJQajBiQVdPcXBKOUVhc2Q1SUNZSi1SY3F6OHlZM2EtbzRad1M0aVVaUGl2LU1UQU1wMzNFT2w4MHRUR1BZWHBPZXhWZ29JN3o0bmFtRnN4TWw2NnBlY0RYX040ajBGeHVUYjNXVk9pMWNKZnAzb3otdTRHNUpPRF9KQWtXZWljRGlORW5vN1lLS1RHbDJKcEpMVzZ1M2dHNXNOUk82NWV4Vi0?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T08:45:41.214588+00:00"
+  },
+  {
     "id": "item_1798601879_1",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'Ō ga Neko ni Natta' de Takuma Morishige llega a su fin",
@@ -768,115 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-28T05:54:27.898647+00:00"
-  },
-  {
-    "id": "item_1798437268_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "APOD: Corona lunar, halo y arcos sobre Manitoba",
-    "resumen": "La NASA comparte una espectacular captura de fenómenos ópticos atmosféricos reflejados alrededor de la Luna en los cielos de Manitoba.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T05:54:27.898647+00:00"
-  },
-  {
-    "id": "item_1798437268_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "La Epic Games Store ofrece múltiples juegos gratis y regalos de fin de año",
-    "resumen": "Epic Games despide el año regalando varios videojuegos y contenidos extra. Puedes reclamarlos gratis directamente en la Epic Games Store por tiempo limitado.",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEstTi1BWi1ZUzU0YjkwY3NRTGp5bXFjMHNnbjQtRHlNTm13RDJJUnAtbDBqVks4UWg1U1lhRnVLNVJHUmh1MXJKNzN0a2c3MUdmcThJTHVIcmpwYi04QUo3WDRic2RkWGZSMGpjOXE2ZWNHOVhFLWJYNGtpZVFfbTFDRWpBd0MyWUFuanBhQ0cwdGhiSXA3SGFmUEdGZTZENHVSaDI0OXJKZGhPUDg5WDBVdDk1enlvLV9QVkdB?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00Z",
-    "fecha": "2026-12-28T05:54:27.898647+00:00"
-  },
-  {
-    "id": "item_1798433328_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games regala por 24 horas una aclamada aventura de puzles",
-    "resumen": "Epic Games Store regala por tiempo muy limitado este destacado juego de lógica con 93% de críticas positivas. Reclámalo gratis en su tienda para añadirlo a tu biblioteca para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVktSek9sOVdUUzY5Snh1OFBZTVBsOFFhRkJQeHNwRE5mbTBHSWhFSXJRMHFVZTZVTm5xRkdwdi1xemdEUlplUnk3N3Q0MkhXZ3FtTUdmLTlFbm41aUlYNzRweGU0aHZ5Q3lFZEpScWRaWGlEa0hkYTZ6LU4tT0VoWUlCcXM0S05mLS1oWC1iQk9hNDVGaTV4VEhWOWZySzE2M2tWdU1oYURvWmRrMExoZlE2NC1qSkN1M1pGOGlnZUktNTBuTmd5YS1OalUyZUhBYl9TaG9Nb094M29mYVpOT1ZvbWNKOVhYS1h5ZWRZNlZDZE5sdnBRLdIB_gFBVV95cUxOTVV2X3NnZFlQSjN4dl9QNzdRTXc3eGZ6d2thWE9ibi1FNnV4WDFBRXcyOW1RSVRUNEt3WmNxTERBVkxtZ09aRy03LUFrXzZONHJxMk94bXBvWWhKMlRyOHV3SjdwQTc4RTc3OFh3VDNYMG5qczhDdWE5YlRuQURSQTNGTnctVVVjTGktMWVUSTUzeDVGMGE2Nkl1LUNVRGxCdHFMdXdoV0pQazdacWRWZzVXRDJ4SXVxLW5aZ1F6SG16anBNa3k3aHVDSEhaZk9CcXZNa2hTTlFvWGN6UFNFUzVZZG9WYUwzSDFqTVUtLTdlVTVDZlRKYW91azV0Zw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T04:47:11Z",
-    "fecha": "2026-12-28T04:48:48.849187+00:00"
-  },
-  {
-    "id": "item_1798429355_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Under Ninja entra en pausa de 3 meses para preparar su arco final",
-    "resumen": "La obra de Kengo Hanazawa pausará su publicación y tiene previsto regresar el 29 de marzo para iniciar su clímax.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T03:42:34.975929+00:00"
-  },
-  {
-    "id": "item_1798429355_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Felicitaciones de Navidad 2026 desde el mundo del anime (Parte XV)",
-    "resumen": "Recopilación de ilustraciones y mensajes festivos compartidos por creadores y franquicias del anime como Death Note y Kuromi.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xv/.245272",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T03:42:34.975929+00:00"
-  },
-  {
-    "id": "item_1798429355_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Monument Valley 3 gratis en Epic Games Store por tiempo limitado",
-    "resumen": "Reclama gratis Monument Valley 3 en la Epic Games Store antes de que venza la oferta hoy 28 de diciembre y consérvalo para siempre en tu cuenta.",
-    "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSC14d3dpdUtZcGRqM2pDQmpHYVJtTE1sX3BETWNpU3h6VVRQdUE4blBMaE1sUGQ0WXBUaXdHMDRtZ3lfS25oOEhkNTQzdFB4Z1pxempPQ3Yxa2RybHB1UHBib0dzemZJLW13dE1hZXZuZGhBUFREU1R1WHJlR3JyatIBhgFBVV95cUxOTC12eVdrd1Ywb2k3b2dheGdlaGRPTWhZdVE5R2dpSWFINDlNVkptMzVDcVh4eVdRbVNVWFFKS0l0NkF5NGw3SUEyQ3gtaEw3YjMxdjN0QW91UndVTTFEaWxWRkdTMGJEa2JUWWFpSktKYjdMc0xkWnJyWmM3Z21vQUZla01EQQ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T16:00:00Z",
-    "fecha": "2026-12-28T03:42:34.975929+00:00"
-  },
-  {
-    "id": "item_1798423070_4",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XII)",
-    "resumen": "Recopilatorio con artes navideños especiales de sagas populares como Final Fantasy, Spice & Wolf y Mushoku Tensei.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xii/.245266",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T01:57:50.979060+00:00"
-  },
-  {
-    "id": "item_1798423070_3",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XIII)",
-    "resumen": "Galería de felicitaciones e ilustraciones festivas de estudios y franquicias como JoJo's Bizarre Adventure, Square Enix y Kojima Productions.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiii/.245268",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T01:57:50.979060+00:00"
-  },
-  {
-    "id": "item_1798423070_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de los episodios 1 al 7 del anime 'Spirit Circle'",
-    "resumen": "Crítica y análisis de los primeros compases de la adaptación al anime de Spirit Circle, el último proyecto del director Tatsuo Sato.",
-    "enlace": "https://www.animenewsnetwork.com/review/spirit-circle-episodes-1-7-anime/.245276",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T01:57:50.979060+00:00"
-  },
-  {
-    "id": "item_1798423070_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Feliz Navidad 2026 desde el mundo del anime (Parte XIV)",
-    "resumen": "Colección de ilustraciones navideñas oficiales de franquicias como Mononoke, The Quintessential Quintuplets y Hell's Paradise.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-27/merry-christmas-2026-from-around-the-anime-world-part-xiv/.245271",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T01:57:50.979060+00:00"
   }
 ]
