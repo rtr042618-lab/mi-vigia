@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798634469_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam añade 4 juegos gratis para despedir diciembre de 2026",
+    "resumen": "Descubre los cuatro nuevos títulos gratuitos disponibles en la tienda de Steam para añadir a tu biblioteca. Puedes reclamarlos directamente ingresando con tu cuenta a la plataforma.",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWRVbEdNSk04NkQ4dUcwdldIbUJta3UxRnF2bWJyN0JpZl9mYkNDdkVMbGJIazV3aktmVm9OUVctOWFwV3N6TC1ldWxnUkJGWTlZQkRkaS1XQ2UxVVUzSklVMUlQa2E4MmlHWTZ6dVhDSEtibXI1U0ZHZmEzYlBhSXlvM293bVY5YkhlMGZ3cEsxNktYdmhteEo2REp4QVkzTjhKcEljR3lxM3BsNlNYYjhfRUNhVG1EMUN4QTZtVWxRckxjRWYyZ1pWY0lDeTBZRC02Wg?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-06T12:37:00Z",
+    "fecha": "2026-12-30T12:41:09.613814+00:00"
+  },
+  {
     "id": "item_1798626487_3",
     "apartado": "Anime y mangas",
     "titulo": "El manga 'The Fed-Up Office Lady Wants to Serve the Villainess' concluirá en su octavo volumen",
@@ -863,17 +874,6 @@
     "titulo": "El telescopio James Webb descubre estrellas ocultas en el cúmulo NGC 602",
     "resumen": "Nuevas observaciones infrarrojas del James Webb revelan zonas de formación estelar en la Pequeña Nube de Magallanes.",
     "enlace": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Cómo evalúa la NASA los datos satelitales comerciales para uso científico",
-    "resumen": "El programa CSDA de la NASA aplica rigurosas evaluaciones técnicas para certificar la precisión y utilidad de la información satelital privada.",
-    "enlace": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
     "urgente": false,
     "cupon": "",
     "expira": "",
