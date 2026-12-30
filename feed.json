@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798665261_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "Premios de Honor 2026 del Centro de Ingeniería y Seguridad de la NASA",
+    "resumen": "La NASA reconoce el liderazgo técnico y la excelencia profesional en evaluaciones químicas, térmicas y de materiales a través de sus premios anuales NESC.",
+    "enlace": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T21:14:21.079162+00:00"
+  },
+  {
+    "id": "item_1798665261_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue Xbox Game Pass gratis mediante una sencilla promoción",
+    "resumen": "Aprovecha esta promoción especial para obtener acceso gratuito a Xbox Game Pass realizando unos sencillos pasos antes de que expire la oferta.",
+    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ3FwOEJwRi15NE85WWdDcmk1UFp5QzhWU3Y1R2Vjb0NSSGRBbUNFSmRNdER1bHl2RVF1NXplWlhNYnUzRjA2cENqVnN4OEhZc0FOV3BKZjJFeTA4Y3Rva3VKWldCUGlTblp5NXBOdmRtTjdGbFF2U0ZFYkc2aTFsQWtMa19vc3lneGdBUmZRbUxWWjFxR1UxekFtbnlSWDF3alI5dk0yMnQ1QkgyeUZOVjQyajd3aGdVMHJEZnJyY09KTk1Gd1BBc1VHdUlBUkpGbW5WQ1VhNFBZOW1BODJEZndxQzN2NGVpQ3Rjcjl0Zw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-06T21:09:29Z",
+    "fecha": "2026-12-30T21:14:21.079162+00:00"
+  },
+  {
     "id": "item_1798659177_4",
     "apartado": "Anime y mangas",
     "titulo": "El manga de OMORI cambia a publicación bimestral",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2027-01-05T01:56:12Z",
     "fecha": "2026-12-29T01:56:24.557043+00:00"
-  },
-  {
-    "id": "item_1798503085_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Tokyopop licencia nuevos mangas BL, títulos infantiles y una edición especial de Kilala Princess",
-    "resumen": "La editorial sumará a su catálogo obras como 'Strobe in the Dark: Spotlight', 'Set My Heart on Fire' y nuevo contenido para Tokyopop Kids.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/tokyopop-licenses-3-bl-manga-4-tokyopop-kids-titles-kilala-princess-deluxe-omnibus/.245223",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T00:11:25.156012+00:00"
-  },
-  {
-    "id": "item_1798503085_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Nintendo patenta una tecnología de compresión de datos para videojuegos basada en IA",
-    "resumen": "La compañía registra una patente que utiliza redes neuronales dedicadas para comprimir conjuntos de archivos de manera más eficiente.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/nintendo-files-patent-application-for-ai-powered-game-data-compression-technology/.245198",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T00:11:25.156012+00:00"
   }
 ]
