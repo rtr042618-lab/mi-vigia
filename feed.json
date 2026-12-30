@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798598654_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Concluye la publicación del manga Let Me Listen to Your Heartbeat",
+    "resumen": "La serie finaliza su serialización y su último tomo saldrá a la venta el 22 de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/let-me-listen-to-your-heartbeat-manga-ends/.245269",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T02:44:14.723292+00:00"
+  },
+  {
+    "id": "item_1798598654_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Los creadores de Before You Go Extinct estrenan nuevo manga",
+    "resumen": "El dúo de autores ha lanzado su nueva obra titulada Tomodachi ga Zombie ni Natta.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/before-you-go-extinct-manga-duo-launch-new-manga/.245273",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T02:44:14.723292+00:00"
+  },
+  {
+    "id": "item_1798598654_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Finaliza el manga Jūji Tonbo wa Sora o Tobanai de Chihiro Orihi y Mushihara",
+    "resumen": "La obra ha llegado a su conclusión y su volumen final se publicará el 26 de febrero.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/chihiro-orihi-mushihara-juji-tonbo-wa-sora-o-tobanai-manga-ends/.245270",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T02:44:14.723292+00:00"
+  },
+  {
     "id": "item_1798586143_1",
     "apartado": "Anime y mangas",
     "titulo": "Chitose Yagami, autora de 'Fall in Love Like a Comic', lanzará un nuevo manga",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-27T22:18:05.815037+00:00"
-  },
-  {
-    "id": "item_1798409885_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Monument Valley 3 gratis por tiempo limitado en Epic Games Store",
-    "resumen": "Consigue gratis Monument Valley 3 dentro de la promoción de juegos diarios de Epic Games. Solo debes iniciar sesión en la tienda y reclamarlo a tu biblioteca.",
-    "enlace": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZEtDSlhFVnh6OEZfQnpmN0xpMUh6Q3A1VEhLV21JQ0t6c1dMb0RlbVc5cUFaRWw3Q1NTZXVDRy0zRENxRkhPVE1kU01NYUJScnBlLS1nbDVHQ1NDSDcyQWxiRUxHdUZybi1WVWhnUi11NUU4Y3lzcGtsWEJXbTFFQjdB?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T22:16:13Z",
-    "fecha": "2026-12-27T22:18:05.815037+00:00"
-  },
-  {
-    "id": "item_1798401726_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "La Epic Games Store regala su undécimo juego navideño por tiempo limitado",
-    "resumen": "Epic Games ofrece gratis un nuevo título dentro de su promoción diaria de Navidad. Inicia sesión en la Epic Games Store para reclamarlo y añadirlo a tu biblioteca para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTW0yQTlBWURLN0ZWZ3BFU1h4d3BjNDBLUERHVElOb3FEY0dFUXk3YVpWNmhjbndDTEdDWDFZUkw0VjFsd0YzQV9pVzhKSlZEY2dQWGotOVo1dTA0VG5HOHBzRGVIX1lFczc5UHpZQmNaTE9qd0VsVHZkSXlHaVRKN2RoUF9GXzBOT00xNmVWcWlIWEMxaW5iRHZ3dDZWb1RNa0Z2NzlfOWlhWVpnbklXRlI3LVVjbEZnMmZwSlV3?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-28T19:59:56Z",
-    "fecha": "2026-12-27T20:02:06.459919+00:00"
-  },
-  {
-    "id": "item_1798397748_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime para televisión 'Spirit Circle' presenta nuevos miembros del elenco y el artista de su tema de cierre",
-    "resumen": "La producción reveló la incorporación de nuevos actores de voz al reparto y confirmó los detalles sobre el tema musical de cierre.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-27/spirit-circle-tv-anime-unveils-more-cast-ending-theme-song-artist/.245267",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-27T18:55:48.737031+00:00"
   }
 ]
