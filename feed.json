@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798655859_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Mikase Hayashi, autora de March on Earth, estrenará un nuevo manga en enero",
+    "resumen": "La obra Ao wa Megutte Haru ni Naru debutará en enero y seguirá la historia de una chica con amnesia que viaja en el tiempo a su época escolar.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T18:37:39.380625+00:00"
+  },
+  {
     "id": "item_1798653246_11",
     "apartado": "Anime y mangas",
     "titulo": "Entrevista con Atsushi Nishigori sobre la concepción artística de 'GROTESQQQUE'",
@@ -863,17 +874,6 @@
     "titulo": "La película de The Apothecary Diaries cae al tercer puesto en la taquilla japonesa",
     "resumen": "Actualización del rendimiento en cines japoneses, donde el largometraje de The Apothecary Diaries desciende a la tercera posición y Chiikawa se mantiene cuarta.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/the-apothecary-diaries-anime-film-drops-to-no.3-chiikawa-anime-film-stays-at-no.4/.245129",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA y los Acuerdos Artemisa impulsan la exploración lunar internacional",
-    "resumen": "Cerca del 40% de los países del mundo colaboran ya con la NASA bajo el marco de los Acuerdos Artemisa para una exploración espacial segura y pacífica.",
-    "enlace": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
     "urgente": false,
     "cupon": "",
     "expira": "",
