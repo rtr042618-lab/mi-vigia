@@ -1,5 +1,137 @@
 [
   {
+    "id": "item_1798653246_11",
+    "apartado": "Anime y mangas",
+    "titulo": "Entrevista con Atsushi Nishigori sobre la concepción artística de 'GROTESQQQUE'",
+    "resumen": "El director reflexiona sobre el proceso creativo, estructura y simbolismo visual detrás de su nuevo proyecto de animación.",
+    "enlace": "https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_10",
+    "apartado": "Anime y mangas",
+    "titulo": "K MANGA reporta incidente de seguridad en el servicio de terceros KARTE",
+    "resumen": "La plataforma informó la exposición de ciertos IDs de referencia y fechas de nacimiento sin comprometer contraseñas ni datos sensibles.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_9",
+    "apartado": "Anime y mangas",
+    "titulo": "Mobile Suit Gundam Battle Operation 2 cerrará sus servidores y tendrá versión offline",
+    "resumen": "Bandai Namco anuncia el cese del servicio en línea para primavera de 2027, garantizando una adaptación offline para los jugadores.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_8",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga Duel Masters GT estrena su cuarta parte: 'Girls of Traversal'",
+    "resumen": "Comienza la publicación del nuevo arco argumental de Duel Masters GT protagonizado por Techno Samurai.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de la temporada 5 del anime Rent-A-Girlfriend",
+    "resumen": "Anime News Network analiza los nuevos episodios y el desarrollo narrativo de la quinta temporada de Rent-A-Girlfriend.",
+    "enlace": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_6",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Top Tech 2027: Informe especial sobre las tecnologías del futuro",
+    "resumen": "IEEE Spectrum presenta su análisis anual sobre las principales innovaciones y tendencias tecnológicas emergentes para el 2027.",
+    "enlace": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_5",
+    "apartado": "NASA y Espacio",
+    "titulo": "Chicago nevada fotografiada desde la Estación Espacial Internacional",
+    "resumen": "La NASA comparte una impresionante vista orbital de Chicago cubierta de nieve tomada a más de 400 kilómetros de altitud.",
+    "enlace": "https://www.nasa.gov/image-article/snowy-chicago/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_4",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games despide el año regalando el soulslike Another Crab's Treasure",
+    "resumen": "Aprovecha la promoción de fin de año en Epic Games Store para descargar totalmente gratis este particular juego de acción.",
+    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRXF5b0p0cUhtRzNyYTNyZkZjVkJvNkNtZlVZSTRBclpub3MybWhNei1KUzhLR1J6VDFrSEtsQTllREpvSjBIOGxsRHRxb2h5ZkZJcEc4VGhfQ1JYbkZ1X1lzVVZ0S2o5SGs3V08zMUJkSFZoMnRqazRkcWcxQzhybW5DZ09qeDhwSDJUUlQwbjdXYVVsWVhPcjlqdmFCdndER0dTcldEWGJhS3ZKY2xPVjdHQWlwdWo2SkgzYkZQQV92Ymc2ZWJCYmRjQ1FPaFZBbEMzSE5YcWFhTDNsbng4TjZFSkRqajFISU53bmN4QTlZX1p0OTBwNXZONmtNSEo5Smc?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T17:52:17.103978+00:00",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653246_3",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue gratis el soulslike Another Crab's Treasure en Epic Games",
+    "resumen": "Los creadores de PEAK regalan su aventura submarina por tiempo limitado; entra a la tienda de Epic y añádelo a tu cuenta.",
+    "enlace": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOcE9JNXg4c3RjYm13N1FTNExaeFBfV2NwajhveC1KNkljdXpwVGVPQUIwWVlsSENILWFZWjBwX2tIY3VYamV5N0xXdzdscXVxOVc3bWtxa0Vvb3Rrem9ubmhLOUxxVWloc1pSd1d3QlljNWpFVjE4Z1JkbWZTRUk1Sng0R0lIaXM2OWl5c1Zwd1NEQnJGWnFBQWdVdmFmMUN2RmtIVml5WFM3S3ZZSU1oY2oyckNXZ0czZUt4bWZNVzltSHdScFhHX29sY0lBWW96VmFzcndxQnl3SzJBY0Y0OEQ0d1ZUUFJxRE53UFVLeWZMbjdWZE5fVV9sM1h4Z1g5a2RNZlNkN2h4WWFHTFQwLXVUM3A2TE5uRFRF0gGgAkFVX3lxTE92ci03Z1JTcXVyTGVoS0NlWXdMbFR1bHdyZU10SUYwbTJjQVVoakI1VnI1X3hLRWVVTmY5czhGMHJ6VHBJUHpCNm5xNjF0X0pOWHEtd2cwSlhrd01RMXgycWQxZUJ4ZWowLTZEU1cxaU9rUlZ1U0dpSFNqTHNrcTJVN2VCZjBISXpCT19yZEt6NVRiektSOW5pSkFZVUlIOTJIbnpaZkFFc1UxUzhVbEpnRXZkLVRKSVN3WTdvajMwTnc5ZjJVRjFIazJyUnM3Ukc4SFltMElPRGs4QkhBb0o4R3dLVC1YR1lkQ1BackkxdjR3NGgxNlQ2anFuRkpqWXNYZG1RZUlZUjU3b1Y0eW0weWxWZW5UbTRsQnJlZlkxZA?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T17:52:17.103978+00:00",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653245_2",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "¡Gratis solo hoy! Reclama Another Crab's Treasure en Epic Games Store",
+    "resumen": "Obtén gratis este colorido y aclamado soulslike antes de que termine el plazo diario de regalo en Epic Games Store.",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMkRoeXE4ZlUxNElVUlo0WEs5c1dmUk9KZlp6UXJFQzhNem5iVHZxM2NkbjJUOEV1Nnd0Ym9wYVFaR3VJSS1HakZLX1pnRGlMV0o3MDNJSzRJVW1XVmRlS1lvUEE2MENFU2dlN2c3Yks4R2RRS00waENLcXhNeF8yOEJtX1NNMFJQZXYwNVd0bE1sa3R4Y0dHLXhFZHZaVTQ1b2kzZ1lKSDZVVUZQSnVCVVY1Rnp3ZEgzSV9lSWdSQ0k3Y2RST0ZJLTl0ZVNtR3pvVmF3ddIB2gFBVV95cUxPaVhxNXdIVUxGMHZZc19JdjBSZmdRVEFSQy1PalViUkRKSE1kc2ZEcHA4M3BUNkpmd1dYR0dCcEd5R2NuLXpYbXpGTjk1NjVXbG82X2xNVDk4cEhCZUlVM05TMkFIYXJLY1k1cDRFNzcxY2d1S0NXeEJEajlFSFozeUEzbVJDZjIyb2xha2R6R29wWUtnZl9xZ21YR1diUFhiS1dhVFdUbHRNVGdwOVdfX2xYUXFYVHYtbEFsbmpnTnpLc1dJb3A0YXppMkhhejBtWGkydlpEY01uQQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T17:52:17.103978+00:00",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653245_1",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala un nuevo juego por tiempo limitado en Navidad",
+    "resumen": "Epic Games Store ofrece su penúltimo regalo navideño por 24 horas; inicia sesión en la plataforma para reclamarlo a coste cero.",
+    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEVGN2FkcTFVZVFWQXJhZURRa0Vwa3o3MG5uZlJ1X3ExeGRIYVRjS1VZX2pJUGhyaGFwRnllNGJwUXBsNUx1eHloLUZtT1kyWUxWR1c5eVNrMGpOVENzTTJJLXhNc2ZkMUVnQkZ6c2Y0MG5QTHh5SnlmVTNDbjF2ak5LcVplald2RFJUUk5mLW5wTDZYVzRpdGZPbVpnMzF6U2JZ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T17:52:17.103978+00:00",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
+    "id": "item_1798653245_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Another Crab's Treasure gratis en Epic Games Store",
+    "resumen": "Reclama gratis el soulslike subacuático Another Crab's Treasure directamente en Epic Games Store y quédatelo para siempre en tu biblioteca.",
+    "enlace": "https://store.epicgames.com/es-MX/p/another-crabs-treasure-643c46",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2026-12-31T16:00:00.000Z",
+    "fecha": "2026-12-30T17:54:05.271184+00:00"
+  },
+  {
     "id": "item_1798638398_0",
     "apartado": "Ingenieria y Robotica",
     "titulo": "La IA acelera las investigaciones en fábricas de semiconductores, pero los ingenieros siguen siendo clave",
@@ -746,137 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_4",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Consigue gratis Alien: Isolation por tiempo limitado: solo disponible hasta mañana",
-    "resumen": "Epic Games ofrece una oferta relámpago de 24 horas con Alien: Isolation a coste cero. Dirígete a la tienda oficial de Epic y canjéalo antes del cambio de juego diario.",
-    "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUG1OSnFqUzIxMmpZa3pYYVRvbHYzM1d6OVN4cmp0M0tOTlB5WjMxV2xpc0p3dU1XWjAzOFU2NW1wakVtdHA0MmZpR2daUUZpVlhGNWVxTlB4SFZaajV5YXNGVDhoYVRYVncwMW1EU2hXblhQejNiNmJfeHRYNzk3a1RnYlB0cldkbkRjZWpGazNaQTM5YWl2alk4eDByMDNOck5EalJUZ0VMOU5LbktLT1dtLXU2cjR4Nm9wd2E1dUI4Uk1yUy1RWWc2a3JxdnFMRWJwQzFrMjlFWG1UOHdQQnVrM1Yzem13dWJEUEhDWDNGRUh6Q0E?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00Z",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_3",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Alien: Isolation disponible totalmente gratis en Epic Games Store",
-    "resumen": "Añade gratis a tu catálogo este referente del terror en primera persona ambientado en el universo de Alien. Entra a Epic Games Store con tu usuario y pulsa en 'Obtener'.",
-    "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOY281aURTcjJDUkUyakRtR0YwTFZCM1lRUExoNENoak1PY1J4ZmhKUDZhWHRSbnJVUzIzdUR4cHltaDF1RVFRYVFoOTlkQ3lHQWt5REhoYlN0RU1tUEJUSURNZ3haUjlrU3RIMzRERGtnOFc5Y1A4Vm1DOHZ4UV9kWlM5UkMybFlLS2VieUthaU04UzhjN191OUJMejVLTmt3S0YwcDBvYUFMa0VEYk90UDFBT3hRNmtTeV9kVUJB?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00Z",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_2",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "¡Juego gratis para PC! Reclama Alien: Isolation en Epic Games",
-    "resumen": "Disfruta de una de las mejores experiencias de terror y ciencia ficción sin pagar un céntimo. Solo debes reclamarlo en el launcher o web de Epic Games Store mientras dure la promoción.",
-    "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMDRjejhsZGdxM2ZmQjcyU2ZDSjg0R3JNVTBDWGlETlVHN1Y1d1Nady1CRThGakRwOWplQ1dYZTB1QzM0cDc5NmlkSmg4d1Uzc0lzNzM4cDhES3RPTHlqd3h5TThTYjl3T3NZWHRHYU1hRm5VcnJIUlJncEFUQ21BWlNJM0cybTRlU1RIR0pTdjliSlRWazdPbUl1cGpNb1lDcHcxMDhHY0NPMzFwd282TlpqS05wWVlzNFNDemZGNFNjWkFoY3dBdVJRdl93RFNHUEVFSDY3d1lWaXlMVlR4TmxuNkJ1ckFxbGpGUnZyWG9Ha2VLMEI4dklLWURWcHNHMDlSazhyMnd5akHSAZACQVVfeXFMT0gzM3VFcmhHbWM1TG81ZFFEVHlFeDdPczh6QkxfV0J3U1VLR1BzUExxdnFEbWVlUXhSU3ViNEpFX00weU94a2ctVDJTbEYxTTVxSzFHU2dScjVSS3dlZTZBeU9CeVk4MFNsTU9NMWQ2eFlhNF9PcURhUlA4ZXlDYnZKcUpoTTBORVctYmo1Z3VHR1VfemQyb010OEV2bTlJdG5DWTdTdFdpekxzcFZ1OUNVRGxFMllmNnBFUjF6VHJSRE5KTGp3MTZiVE9KbGplWE1WLUVzSmc3TjdCSkEzS0NocTZkZFhHcnF1elZZcHlTOTZqN3YyR0Vhbnpmb3BmREV0N2dISEs4dVpxVWJOVUc?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00Z",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store estrena su duodécimo juego misterioso gratis de Navidad",
-    "resumen": "La campaña navideña de Epic continúa regalando un título diario para PC. Accede a tu cuenta de Epic Games Store antes de que acabe la rotación de 24 horas para añadirlo a tu biblioteca.",
-    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMl9rUllIcHpoZHdJMTFHTTlBdFptYk1VYk9hYi1NUS1xTmMyanoxWlRPTGN2a1dqVm5KaExWODNBYnZHbDBFUHVIR1JzZ1lPQ180TDd6T0dvTGU4WkVGS2VPQ1U3aXRua0d5X3QtYm5EcnpKWldJRG5YYzB6MjIyX2Fqb2dRS0tmUFZ6WXM5NUhYT1FZa1hUSFoyQ0tsUWNoOUNMUDNFNkhYeWlrbnp3WUxmTVRFWVZTU0oyODdRYw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00Z",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798495847_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Consigue gratis Alien: Isolation para PC en Epic Games Store",
-    "resumen": "Epic Games regala el aclamado survival horror Alien: Isolation por tiempo muy limitado. Inicia sesión en Epic Games Store y reclámalo a coste cero para conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUDBkR0lMOFhJWG5RQm5GX2hySmgyVjc3RDBCNnc1UnJHeVFLUTdnY2Vha3RGb1FZSG5uT2JrYXI4QTRZRW1UUk1fLTY1WmJkSE1uSU1vcy1xLWtVMWJvbmJCY0tJNEdqakd5NUFuWDExQmlLTEw3ZDI5TG5RRXFfUDd5aUpKX01ueWE1R2x5RFVnZF9WN1pBLWpaTk41WkNPWXpJWHFDa3NONGlfcDZCMll6Q0FfWkNZTm1IZF9GUTJlQ3Iwa2NBcUJvT08zUWNmaG9KZWtKQUdaVmVlT1BkVEVkak1RcWPSAewBQVVfeXFMTmNPaEFiYUUzLS1udm9mc0JNZW9WT0JSeTVCVTR5Ymk0TnNKdGwtRkp2R1puS3k4Uks1Y3ZyQ3c0UmtmSzh0RWE4b1kwQVpmMF9qbE1TaTRPeW1JUzJmLUtQV2ZGVWlKemF2VzFzVWREUDRVbE9SMzJReFNRS3A0cFRVR1NEVXJ5a0JVWnBUdjBoZE1lbXdrN1l2R0FLZ2VsR2ttVVR6X3UtVF9TYlZua1V1YU5FdHJLWnZ3Ty1fN2J6M3lqUUI5NTRyeGZ2SnVWeTJCLWVRVG5mdEdtdUJjZ3RpcnM1eW1PRmFLc0s?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-29T16:00:00Z",
-    "fecha": "2026-12-28T22:10:46.901641+00:00"
-  },
-  {
-    "id": "item_1798491209_9",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña del episodio 11 de 'A Certain Dark Item'",
-    "resumen": "Crítica y análisis del undécimo episodio que profundiza en la peligrosidad y falta de empatía del personaje de Mugino.",
-    "enlace": "https://www.animenewsnetwork.com/review/a-certain-dark-item/episode-11/.245285",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_8",
-    "apartado": "Anime y mangas",
-    "titulo": "La parte 2 de la temporada 3 de 'One-Punch Man' se estrenará el 9 de enero",
-    "resumen": "Se confirman las fechas y plataformas de emisión: Hulu en EE. UU., Crunchyroll y Netflix para Latinoamérica.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_7",
-    "apartado": "Anime y mangas",
-    "titulo": "OceanVeil incorporará a su catálogo el anime 'Flip Flappers'",
-    "resumen": "La aclamada serie de animación de 2016 estará disponible para transmisión en la plataforma a partir del 1 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_6",
-    "apartado": "Anime y mangas",
-    "titulo": "HIDIVE transmitirá el nuevo anime 'Tsugumi Project'",
-    "resumen": "La plataforma HIDIVE confirma los derechos de transmisión global de Tsugumi Project, con debut programado para el 7 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/hidive-to-stream-tsugumi-project-anime/.245306",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_5",
-    "apartado": "Anime y mangas",
-    "titulo": "La serie de acción real 'This World is Worth Fighting For' estrena tráiler",
-    "resumen": "El avance revela el tema musical interpretado por Asian Kung-fu Generation antes de su estreno oficial el 7 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/live-action-this-world-is-worth-fighting-for-series-trailer-reveals-theme-song-by-asian-kung-fu-/.245211",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_4",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "El jet con diseño de ala integrada de JetZero programa su primer vuelo para 2027",
-    "resumen": "Avanza la construcción del prototipo de fuselaje integrado que promete revolucionar la eficiencia del combustible en la aviación.",
-    "enlace": "https://spectrum.ieee.org/jetzero-blended-wing-body",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
-  },
-  {
-    "id": "item_1798491209_3",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "La computación neuromórfica inspirada en el cerebro llegará al mercado en 2027",
-    "resumen": "Investigadores preparan chips con arquitecturas neuronales para su integración en dispositivos comerciales de consumo en 2027.",
-    "enlace": "https://spectrum.ieee.org/neuromorphic-gadgets",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-28T20:53:29.139171+00:00"
   }
 ]
