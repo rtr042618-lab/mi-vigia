@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798721984_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store despide el año con 7 juegos gratis y regalos adicionales",
+    "resumen": "Reclama múltiples juegos gratis y recompensas especiales de fin de año accediendo a la Epic Games Store y añadiéndolos a tu biblioteca por tiempo limitado.",
+    "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORzJTNXFXQUtYS2pZZUlmV2ZZR3RjSDZ4Q250b1JRMmtmYWVlSk1ZUWVGTGFNQ1pVeG9wQWJKTjVpSm5rOTBtZnBUMVI5NHFUYWdLMzI5UWc0MmdOdzE4NVJzVmVHem9TRk1KWVJkOHpKZ1JSOS1wT0NFWDJMNTdBNHc1ZHpHa2FISU9tdUVzeW8xMTl2cDAtZXlfNUhaNG5USXdORC1veXFac1F0YWdjbWdrOA?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-01T12:59:31Z",
+    "fecha": "2026-12-31T12:59:44.288250+00:00"
+  },
+  {
     "id": "item_1798706216_7",
     "apartado": "Anime y mangas",
     "titulo": "Temporada de anime de invierno: Fechas y plataformas de estreno",
@@ -863,17 +874,6 @@
     "titulo": "Sony retira video no oficial de Demon Slayer generado con IA de 103 minutos",
     "resumen": "La compañía reclamó derechos de autor para dar de baja una animación generada por IA que intentaba adaptar el tramo final de la historia.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_9",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Heavenly Delusion entra en su arco argumental final",
-    "resumen": "La popular obra se encamina hacia su desenlace y regresará con nuevos episodios en febrero de 2027 tras un breve descanso.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
     "urgente": false,
     "cupon": "",
     "expira": "",
