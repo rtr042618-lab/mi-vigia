@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1798734787_5",
+    "apartado": "Anime y mangas",
+    "titulo": "El videojuego Fate/Extra Record revela su secuencia de apertura y tema musical",
+    "resumen": "Presentan el opening oficial y detalles de los cortos animados especiales basados en el universo de Fate/Extra Record.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-31/fate-extra-record-game-unveils-opening-sequence-theme-song/.245359",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T16:33:07.072389+00:00"
+  },
+  {
+    "id": "item_1798734787_4",
+    "apartado": "Anime y mangas",
+    "titulo": "La segunda temporada del anime 'Jack-of-All-Trades, Party of None' se estrenará en julio de 2027",
+    "resumen": "Se revela la primera imagen promocional y el equipo de producción para la segunda temporada del anime prevista para 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-31/jack-of-all-trades-party-of-none-anime-2nd-season-debuts-in-july-2027/.245357",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T16:33:07.072389+00:00"
+  },
+  {
+    "id": "item_1798734787_3",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Un balance anual sobre las innovaciones y el rumbo de la tecnología",
+    "resumen": "IEEE Spectrum analiza las tendencias, altibajos y proyectos tecnológicos más peculiares e innovadores del año.",
+    "enlace": "https://spectrum.ieee.org/weird-times-in-tech",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T16:33:07.072389+00:00"
+  },
+  {
+    "id": "item_1798734787_2",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Último día para obtener doble puntuación Insiders en sets seleccionados de LEGO",
+    "resumen": "Aprovecha la promoción de puntos dobles LEGO Insiders en sets seleccionados antes de que termine el día.",
+    "enlace": "https://www.thebrickfan.com/last-day-for-2x-insiders-points-on-select-sets-december-2026/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-01T16:30:05.245Z",
+    "fecha": "2026-12-31T16:33:07.072389+00:00"
+  },
+  {
+    "id": "item_1798734787_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "El cohete SLS de Artemis III inicia su traslado a la plataforma de lanzamiento",
+    "resumen": "La NASA muestra en imágenes el traslado del cohete SLS de la misión Artemis III hacia la plataforma 39B en Florida.",
+    "enlace": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T16:33:07.072389+00:00"
+  },
+  {
+    "id": "item_1798734787_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "PAYDAY 3 gratis en Epic Games Store",
+    "resumen": "Reclama gratis el juego PAYDAY 3 para PC en la Epic Games Store antes de que finalice la promoción temporal.",
+    "enlace": "https://store.epicgames.com/es-MX/p/payday-3",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T16:00:00.000Z",
+    "fecha": "2026-12-31T16:33:07.072389+00:00"
+  },
+  {
     "id": "item_1798725495_0",
     "apartado": "Anime y mangas",
     "titulo": "El anime 'Monogatari Series Off & Monster Season' estrenará el nuevo episodio 'Yoimonogatari'",
@@ -812,71 +878,5 @@
     "cupon": "",
     "expira": "2026-12-30T16:00:00.000Z",
     "fecha": "2026-12-29T20:14:48.533529+00:00"
-  },
-  {
-    "id": "item_1798575288_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "[EPIC GRATIS] The Survivalists",
-    "resumen": "Reclama gratis 'The Survivalists' para PC en la Epic Games Store antes de que expire la promoción de 24 horas.",
-    "enlace": "https://store.epicgames.com/es-MX/p/the-survivalists-a43bfc",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T16:00:00.000Z",
-    "fecha": "2026-12-29T20:14:48.533529+00:00"
-  },
-  {
-    "id": "item_1798544007_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Yū Ōhashi y Teito Yuzuriha estrenarán el manga 'Topman' el 12 de enero",
-    "resumen": "Una nueva historia de acción centrada en un legendario sicario obligado a derrocar a un gobierno corrupto.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/yu-ohashi-teito-yuzuriha-to-launch-topman-manga-on-january-12/.245327",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T11:33:27.835121+00:00"
-  },
-  {
-    "id": "item_1798544007_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El anime 'Nia Liston: The Merciless Maiden' estrena avance con nuevo elenco y temas musicales",
-    "resumen": "Se revelaron nuevas incorporaciones al reparto vocal y los temas principales para la segunda parte de la serie.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/nia-liston-the-merciless-maiden-anime-new-video-reveals-more-cast-new-theme-songs/.245329",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T11:33:27.835121+00:00"
-  },
-  {
-    "id": "item_1798544007_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Yu Muraoka, creador de '¡Ippon! Again', lanzará un nuevo manga sobre lacrosse",
-    "resumen": "La nueva obra titulada 'Hoshikuzu Cross' debutará oficialmente el próximo 10 de enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/ippon-again-creator-yu-muraoka-launches-lacrosse-manga/.245328",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T11:33:27.835121+00:00"
-  },
-  {
-    "id": "item_1798541115_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga de Silent Hill f sobre Fox Mask se retrasa a febrero de 2027",
-    "resumen": "La publicación del manga de Silent Hill f, prevista inicialmente para finales de 2026, pospone su estreno oficial hasta febrero de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/silent-hill-f-manga-about-fox-mask-delayed-to-february-2027/.245326",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T10:45:15.654264+00:00"
-  },
-  {
-    "id": "item_1798538283_11",
-    "apartado": "Anime y mangas",
-    "titulo": "La banda fhána entrará en pausa indefinida tras abril de 2027",
-    "resumen": "El grupo anunció que detendrá sus actividades artísticas después de ofrecer su último concierto programado para el 7 de abril de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
   }
 ]
