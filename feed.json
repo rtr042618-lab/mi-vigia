@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798745809_0",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Un ingeniero transforma conceptos básicos de informática en un juego de mesa familiar",
+    "resumen": "Conoce la historia de un ingeniero que diseñó un juego de mesa educativo para enseñar programación y computación a toda la familia. Disponible para leer en IEEE Spectrum.",
+    "enlace": "https://spectrum.ieee.org/computer-science-board-game",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T19:36:49.581035+00:00"
+  },
+  {
     "id": "item_1798743261_0",
     "apartado": "NASA y Espacio",
     "titulo": "Qué observar en el cielo: consejos de observación astronómica de la NASA para enero de 2027",
@@ -863,17 +874,6 @@
     "titulo": "Reseña de los volúmenes 5 y 6 de la novela ligera Witch and Mercenary",
     "resumen": "Revisión literaria de los últimos tomos de la serie, evaluando la evolución de los personajes en sus desafíos dentro del continente desconocido.",
     "enlace": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T20:14:48.533529+00:00"
-  },
-  {
-    "id": "item_1798575289_9",
-    "apartado": "Anime y mangas",
-    "titulo": "Mihona Fujii anuncia la comedia romántica Pappara-legal!",
-    "resumen": "La autora de Gals! regresa con una comedia romántica ambientada en el ámbito legal que comenzará a publicarse en enero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
     "urgente": false,
     "cupon": "",
     "expira": "",
