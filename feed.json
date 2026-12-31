@@ -1,5 +1,93 @@
 [
   {
+    "id": "item_1798706216_7",
+    "apartado": "Anime y mangas",
+    "titulo": "Temporada de anime de invierno: Fechas y plataformas de estreno",
+    "resumen": "Calendario de estrenos de las series de anime más esperadas de la temporada invernal y los servicios de streaming donde verlas.",
+    "enlace": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVXcwdjNjcGxaVGNWN3dTQi1jVTlZRnRhYmU1T0Z0TFktNVczanNmcC16cTYzRHJDZHByMzU1bFRNcEVXcXViLVljTDFCaFluUjJPM1dMMndGZ09Vc21QTUlLUEpaZnhuTU1pUWgydU9oQkRQSW1oMzlXTXYxSERBRm1hRjc1RGZPQnNRY0UzY292VmgwUDg0?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_6",
+    "apartado": "NASA y Espacio",
+    "titulo": "Cuenta regresiva hacia 2027: Nube lenticular en forma de '1'",
+    "resumen": "Fotografía satelital del Observatorio de la Tierra que muestra una peculiar formación nubosa alargada sobre la Isla Sur de Nueva Zelanda.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_5",
+    "apartado": "NASA y Espacio",
+    "titulo": "Foto Astronómica del Día de la NASA: Un año de lanzamientos",
+    "resumen": "Imagen astronómica del día que recopila y celebra los principales lanzamientos espaciales llevados a cabo a lo largo del año.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_4",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "La plataforma de Google para realizar cursos gratuitos",
+    "resumen": "Guía informativa sobre los portales formativos de Google que ofrecen cursos gratuitos en competencias digitales y tecnología para cualquier usuario.",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSUh0NExoQ0k3aWNIVUVEOUMzU3JvbzdLMFZKVG5nVFNEWHJkT2Rfems5MnpjQnhDWGk0VHFfdWJPVzd1WTJIU3ZRRG1BWVdkc2dCNDZ3YzViYVB2MWpvanBNT3BvS3NoZzloV3JJb0lCMi0wTDBvX0JvOWVLWVRsZDJPMGFGX3VQa3FQbU9sXzhYRThDbVBRVktSYzFZQQ?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_3",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Plan Premium de PDF Expert con 50% de descuento",
+    "resumen": "Editor avanzado de PDF para iPhone y iPad que permite editar, firmar y organizar documentos. Oferta flash para nuevos usuarios disponible en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/pdf-expert-premium-plan-50-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T08:36:02Z",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Paquete completo de desarrollo de juegos en Unity con 88% de descuento",
+    "resumen": "Colección de 10 cursos para aprender a crear videojuegos 3D, RPG y experiencias AR en Unity. Consíguelo en oferta por tiempo limitado en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/the-ultimate-learn-unity-game-development-bundle-88-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T08:36:02Z",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de 10 años a VPN.asia con 92% de descuento",
+    "resumen": "Servicio VPN con cifrado de nivel militar y acceso sin restricciones para nuevos usuarios. Aprovecha la rebaja temporal comprándolo a través de SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/vpn-asia-10-year-subscription-92-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-07T08:36:02Z",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
+    "id": "item_1798706216_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "iReaShare Data Wipe 2.0.32 gratis por tiempo limitado",
+    "resumen": "Herramienta para el borrado seguro y definitivo de archivos y discos en Windows. Puedes obtener la licencia gratuita descargándola desde Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/ireashare-data-wipe-2-0-32-2/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-01T08:36:02Z",
+    "fecha": "2026-12-31T08:36:56.092923+00:00"
+  },
+  {
     "id": "item_1798687275_0",
     "apartado": "Anime y mangas",
     "titulo": "Yaiba: Samurai Legend debuta en la Estación Espacial Internacional",
@@ -789,94 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_8",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga The Happiest In The World! finalizará con su próximo capítulo",
-    "resumen": "La obra terminará de forma definitiva tras completar su ciclo iniciado a comienzos de año. Revisa los detalles en el anuncio oficial.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_7",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga de Moriarty the Patriot se tomará una pausa de un número",
-    "resumen": "La publicación suspenderá temporalmente un capítulo de su serialización para regresar oficialmente el 4 de febrero de 2027.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_6",
-    "apartado": "NASA y Espacio",
-    "titulo": "Cuenta regresiva hacia 2027: El número tres en el hielo de Islandia",
-    "resumen": "El Observatorio de la Tierra de la NASA muestra cómo el glaciar Vatnajökull forma la silueta de un número 3 junto a antiguos flujos de lava.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto astronómica del día: Los anillos y lunas de Urano",
-    "resumen": "La NASA comparte una imagen detallada de Urano revelando su tenue sistema de anillos y satélites. Puedes apreciarla y leer la explicación en la web de APOD.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Curso gratuito en línea de climatización con diploma de la Universidad Politécnica de Madrid",
-    "resumen": "Formación online y abierta sobre climatización avalada por la UPM con diploma incluido. Regístrate gratis en la plataforma antes de que cierren cupos.",
-    "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5pbGQydWNFYVBlT3NnZmxETExmRTNIVXkzMDdCVUVldnk5N2Q4V3VCSmNHd09oazN3cmNj?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-05T09:57:38Z",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete completo de Introducción a la Ingeniería de Software con 88% de descuento",
-    "resumen": "Aprende programación, Node.js y electrónica con más de 24 horas de formación. Aprovecha la rebaja temporal comprando el paquete en SharewareOnSale.",
-    "enlace": "https://sharewareonsale.com/s/the-complete-introduction-to-software-engineering-bundle-95-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-05T09:57:38Z",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "TexTalky AI Text-to-Speech: Licencia de por vida con 93% de descuento",
-    "resumen": "Convierte texto a voz realista con más de 900 voces y 140 idiomas mediante IA. Adquiere el acceso permanente en oferta por tiempo limitado.",
-    "enlace": "https://sharewareonsale.com/s/textalky-ai-text-to-speech-lifetime-subscription-93-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-05T09:57:38Z",
-    "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798538283_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "MobiKin Backup Manager para Android gratis (Licencia completa)",
-    "resumen": "Software para realizar copias de seguridad y restaurar datos de dispositivos Android. Descárgalo y regístralo sin coste durante la oferta de 24 horas.",
-    "enlace": "https://www.giveawayoftheday.com/mobikin-backup-manager-for-android-3-0-15/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T09:57:38Z",
     "fecha": "2026-12-29T09:58:03.664281+00:00"
   }
 ]
