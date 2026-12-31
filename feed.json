@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798680733_0",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Ideas de regalos de Harry Potter para el Día de Reyes: LEGO, agendas y coleccionables",
+    "resumen": "Una selección de artículos y recuerdos del universo de Harry Potter ideales para regalar en Reyes, que incluye sets de LEGO, ropa y accesorios.",
+    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTDR6OXIwSmV4RmloV3haVjlXbDVwaDBnVW8waVl2X3hNYzNIVnlvQ1QyUDR3NnB1SUs0WVVBYXhyUUhjekRDYVJaNHFVbmVDaXdNaXpKZGxiTmJvLXRyb1ZZREJaNE85M0FWYkVmbTZqQmZYNi1DYlBfbXI2T2lUYjR6MWhsUzFBNFFBQXlaUndEaUwtY3NkOGppMEVCVGN6RkxybC1hd1poc3pFelg4c3F2cU0?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T01:32:13.265313+00:00"
+  },
+  {
     "id": "item_1798672125_1",
     "apartado": "Anime y mangas",
     "titulo": "La novela ligera 'Himitsu no Seishun wa Yoru no Gakkō de' tendrá adaptación al manga",
@@ -867,16 +878,5 @@
     "cupon": "",
     "expira": "2026-12-30T09:57:38Z",
     "fecha": "2026-12-29T09:58:03.664281+00:00"
-  },
-  {
-    "id": "item_1798509384_2",
-    "apartado": "Anime y mangas",
-    "titulo": "La temporada 2 de 'The World's Finest Assassin' confirma su fecha de estreno en un nuevo tráiler",
-    "resumen": "Crunchyroll ha revelado un nuevo adelanto promocional que fija la fecha oficial de estreno para la segunda temporada del popular anime.",
-    "enlace": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOSWpSNTVXZndNdVVJc1UtMlpPT1ByRTBwM1Jwa0tRR0hUanpqQ3g2bTdDMExWc29tMWRuVHVNT0dQQTdXQmRrMkw3T1FGeXdzbFlpUzU1Tzl6Q3ZyZ05mTzM0YU44b0h5UkpMM1ZmN3RHTjA2M0ozUjZ1WW1RZUd5ZjhYdDE1YV9pTGFyUzhfd0RYeFRBbnVqVmp0SkQtQjBza0VnU0JmOXU5V1RObi16aFphZzROQ2RydjVWVXF1ZTJPNXdkYUlKQ2E3cTRxa3pSQmxtY3d5blBfVEl0Y1JHeXMzX1dPakN3SkVQUVN3SVpMbEM0dmRKRElORzhRS1ZOZFpfR0JfZVJoOWJ5Y0R4TlRxYmI2VUl6TlcyZWc2ZEtKcUpF?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T01:56:24.557043+00:00"
   }
 ]
