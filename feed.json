@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798743261_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Qué observar en el cielo: consejos de observación astronómica de la NASA para enero de 2027",
+    "resumen": "Descubre los eventos celestes destacados de enero: una superluna, la lluvia de meteoros de las Cuadrántidas, Venus junto a la Luna creciente y el cometa Encke.",
+    "enlace": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2026-12-31T18:54:21.755018+00:00"
+  },
+  {
     "id": "item_1798740239_6",
     "apartado": "Anime y mangas",
     "titulo": "La banda de rock Unison Square Garden regresa con conciertos en marzo",
@@ -863,17 +874,6 @@
     "titulo": "Mihona Fujii anuncia la comedia romántica Pappara-legal!",
     "resumen": "La autora de Gals! regresa con una comedia romántica ambientada en el ámbito legal que comenzará a publicarse en enero.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/mihona-fujii-launches-new-pappara-legal-romantic-comedy-manga/.245314",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T20:14:48.533529+00:00"
-  },
-  {
-    "id": "item_1798575289_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Hideyoshico prepara el debut del nuevo manga de fantasía Seventh Sense",
-    "resumen": "Historia de fantasía en otro mundo con romance BL confirmada para iniciar su publicación a finales de febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/hideyoshico-launches-new-seventh-sense-fantasy-manga/.245313",
     "urgente": false,
     "cupon": "",
     "expira": "",
