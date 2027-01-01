@@ -1,5 +1,71 @@
 [
   {
+    "id": "item_1798787987_5",
+    "apartado": "Anime y mangas",
+    "titulo": "In Memoriam: Homenaje a las figuras del anime y manga fallecidas en 2026",
+    "resumen": "Un tributo especial que recopila y recuerda el legado de los artistas, actores y creadores que nos dejaron el pasado año. Léelo de forma gratuita en Anime News Network.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T07:19:47.880436+00:00"
+  },
+  {
+    "id": "item_1798787987_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Comiket 109 reúne a más de 410.000 asistentes a lo largo de 3 días",
+    "resumen": "La convención de cómic más grande de Japón concluye con gran éxito de asistencia tras tres intensas jornadas. Lee el reporte completo en Anime News Network.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T07:19:47.880436+00:00"
+  },
+  {
+    "id": "item_1798787987_3",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Lanzamiento de sets LEGO 2027: Más de 100 nuevos modelos disponibles",
+    "resumen": "LEGO ha puesto a la venta su catálogo de inicio de año con más de un centenar de sets novedosos. Puedes ver la lista completa en The Brick Fan.",
+    "enlace": "https://www.thebrickfan.com/lego-2027-sets-now-available-100-new-sets/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T07:19:47.880436+00:00"
+  },
+  {
+    "id": "item_1798787987_2",
+    "apartado": "NASA y Espacio",
+    "titulo": "La NASA celebra la firma de la Ley de Autorización Bipartidista de 2026",
+    "resumen": "Se ha promulgado la legislación que establece las directrices y el presupuesto de la agencia para el año fiscal 2027. Consulta el comunicado oficial en el portal de la NASA.",
+    "enlace": "https://www.nasa.gov/news-release/nasa/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T07:19:47.880436+00:00"
+  },
+  {
+    "id": "item_1798787987_1",
+    "apartado": "NASA y Espacio",
+    "titulo": "2027 y contando: La Tierra vista desde el espacio para recibir el año nuevo",
+    "resumen": "Imágenes satelitales de ciclones, formaciones rocosas y nieve recrean las cifras del nuevo año. Explora las fotografías y datos científicos en Earth Observatory.",
+    "enlace": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T07:19:47.880436+00:00"
+  },
+  {
+    "id": "item_1798787987_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "APOD: Un atlas del cielo de verano en el hemisferio sur",
+    "resumen": "La NASA comparte una espectacular panorámica del cielo nocturno austral para dar la bienvenida al año. Puedes contemplar la imagen en alta resolución en su web oficial.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T07:19:47.880436+00:00"
+  },
+  {
     "id": "item_1798776561_1",
     "apartado": "Anime y mangas",
     "titulo": "Publican los primeros 4 minutos del anime original 'LONA'",
@@ -812,71 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-30T02:44:14.723292+00:00"
-  },
-  {
-    "id": "item_1798586143_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Chitose Yagami, autora de 'Fall in Love Like a Comic', lanzará un nuevo manga",
-    "resumen": "La mangaka estrenará su nueva obra romántica 'Kuroba Jin ni wa Koishinai?' el próximo 3 de febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/fall-in-love-like-a-comic-chitose-yagami-launches-new-manga/.245274",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T23:15:43.631561+00:00"
-  },
-  {
-    "id": "item_1798586143_0",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Mentores adolescentes abren las puertas a la investigación en STEM",
-    "resumen": "Un programa educativo conecta a jóvenes estudiantes con proyectos prácticos de investigación en ciencia y tecnología.",
-    "enlace": "https://spectrum.ieee.org/teen-mentors-stem-research",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T23:15:43.631561+00:00"
-  },
-  {
-    "id": "item_1798584199_2",
-    "apartado": "Anime y mangas",
-    "titulo": "Finaliza el manga Gundam Wing 0.5 Point Half Preventer-7",
-    "resumen": "El manga de la franquicia Gundam Wing ha llegado a su desenlace y contará con un capítulo epílogo especial el próximo mes de febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/gundam-wing-0.5-point-half-preventer-7-manga-ends/.245283",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T22:43:18.816854+00:00"
-  },
-  {
-    "id": "item_1798584199_1",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Primeros adelantos de la Serie 10 del LEGO BrickLink Designer Program",
-    "resumen": "BrickLink ha comenzado a revelar los proyectos finalistas para la Serie 10 de su programa de diseñadores comunitarios de sets LEGO.",
-    "enlace": "https://www.thebrickfan.com/lego-bricklink-designer-program-series-10-teasers/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T22:43:18.816854+00:00"
-  },
-  {
-    "id": "item_1798584199_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "The Survivalists gratis en Epic Games Store hasta el 30 de diciembre",
-    "resumen": "Consigue gratis el juego de supervivencia The Survivalists para siempre. Solo debes iniciar sesión en la tienda de Epic Games y reclamarlo antes del 30 de diciembre.",
-    "enlace": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWUNPLXotVGVYTUYxM1ZxQTV0cGdXSGZ0ME42VXR2ekJLVjJSR2c2X2JnTE13R0tqSkF6ejU5dW1qRnNNUlZGelQwVGl5MUhDcGtVcWdTNU9nVHYzYjVPS0dRc19KLUE4Q0tZakx3R1NVclM2OWFyREYxdFZDdEnSAYQBQVVfeXFMTjFFaTFfUDJ5YmhFd0g1TklIQnVDTlRxR1ZRaUJLN0ZFRnRLZjFKUG0wOVJQWDdhUU9zVmFxTGtZZFl2WThXMzhnaUpQUWhYbndkMkpCVWU0THNaaGJyb1Y3aHRXVTN6Q3gxY3V0dWVVZWt6OHk2VTVPZ3p0N2luV3dueUY1?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T16:00:00Z",
-    "fecha": "2026-12-29T22:43:18.816854+00:00"
-  },
-  {
-    "id": "item_1798579840_1",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'Toaru Anbu no Item' llega a su final",
-    "resumen": "Se anunció la conclusión de la adaptación a manga centrada en el grupo ITEM, la cual se publicaba desde octubre de 2023.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/toaru-anbu-no-item-manga-ends/.245293",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T21:30:40.965159+00:00"
   }
 ]
