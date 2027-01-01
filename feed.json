@@ -1,5 +1,49 @@
 [
   {
+    "id": "item_1798810329_3",
+    "apartado": "Anime y mangas",
+    "titulo": "La parte 2 de la temporada 3 de Mushoku Tensei se estrenará en julio de 2027",
+    "resumen": "Se reveló una nueva imagen promocional anunciando la fecha oficial para el regreso de la serie animada.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-01/mushoku-tensei-jobless-reincarnation-season-3-anime-part-2-airs-in-july-2027/.245375",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T13:32:09.719917+00:00"
+  },
+  {
+    "id": "item_1798810329_2",
+    "apartado": "Anime y mangas",
+    "titulo": "The Quintessential Quintuplets celebra su 10.º aniversario con nueva imagen y videojuego en desarrollo",
+    "resumen": "La franquicia conmemora diez años y anuncia la producción del nuevo título 'Gotōbun no Hanayome: Quintet Memorial'.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-01/the-quintessential-quintuplets-franchise-reveals-10th-anniversary-visual-new-game-in-development/.245373",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T13:32:09.719917+00:00"
+  },
+  {
+    "id": "item_1798810329_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones de Año Nuevo del mundo del anime: Galería de ilustraciones especiales",
+    "resumen": "Recopilación de arte y mensajes conmemorativos de series como JoJo's Bizarre Adventure, Chainsaw Man, Digimon y más.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iv/.245377",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T13:32:09.719917+00:00"
+  },
+  {
+    "id": "item_1798810329_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Kakao Ent. escindirá su división de webtoons y novelas web para venderla a Kakao piccoma",
+    "resumen": "La compañía planea transferir su negocio bajo el nombre provisional de KakaoPage dentro de una reestructuración corporativa.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-01/kakao-ent-to-spin-off-webtoon-and-web-novel-business-sell-it-to-kakao-piccoma/.245221",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T13:32:09.719917+00:00"
+  },
+  {
     "id": "item_1798806383_0",
     "apartado": "Anime y mangas",
     "titulo": "Feliz Año Nuevo desde el mundo del anime: Conteo de ovejas, parte III",
@@ -833,50 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "Foto astronómica del día: Las Gemínidas sobre el camino al Año Nuevo",
-    "resumen": "La NASA comparte una espectacular toma del pico de la lluvia de meteoros de las Gemínidas cruzando el cielo nocturno.",
-    "enlace": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_4",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Paquete de formación en emergencias y salud 2027 con 83% de descuento",
-    "resumen": "Más de 8 horas de capacitación en atención de emergencias y biomedicina. Inscríbete con precio rebajado directamente en la plataforma.",
-    "enlace": "https://sharewareonsale.com/s/the-2025-healthcare-emergency-services-training-bundle-83-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-06T08:44:48Z",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_3",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "SQLPro for MSSQL para macOS con 20% de descuento",
-    "resumen": "Cliente ligero para visualizar y administrar bases de datos Microsoft SQL Server en Mac. Disponible en oferta temporal con licencia de por vida.",
-    "enlace": "https://sharewareonsale.com/s/sqlpro-for-mssql-lifetime-subscription-macos-only-20-discount",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_2",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "Degoo Premium: 1 TB de almacenamiento en la nube de por vida con 62% de descuento",
-    "resumen": "Servicio de copia de seguridad en la nube con cifrado y tecnología IA. Consigue la licencia de por vida con rebaja especial desde su página promocional.",
-    "enlace": "https://sharewareonsale.com/s/degoo-premium-lifetime-2tb-backup-plan-95-discount",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-06T08:44:48Z",
     "fecha": "2026-12-30T08:45:41.214588+00:00"
   }
 ]
