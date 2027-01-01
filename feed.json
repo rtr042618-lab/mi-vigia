@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798776561_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Publican los primeros 4 minutos del anime original 'LONA'",
+    "resumen": "Wit Studio compartió un adelanto exclusivo de su próxima serie original 'LONA', que debutará oficialmente en abril a través de HIDIVE.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T04:09:21.361838+00:00"
+  },
+  {
+    "id": "item_1798776561_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Seis cursos gratuitos para aprender sobre ciberseguridad",
+    "resumen": "Una recopilación de seis programas formativos sin costo para adquirir conocimientos fundamentales en seguridad informática y protección de datos.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWnllTXdDQVgxcGRXamJkZmllT1FnMUF2RndqdWZJdnAwaFJkb1FxU3ZSQVByY2VNellLQjFVWmFfQkFubFFfXzdGWi00U2lyZHdtVjU4dWdlUTB1VWM5cllzbmZoQVQ1MXJVa2pUZEdfN1pBZVJJUE5neEhoZzVIeWRUNVNoNVFxR3NTTmY3YWNISjZjSFlTTEJyQ3JOM29ROWQtTGRCLUpGd9IBxAFBVV95cUxNaHJOU0YzQjVKbEJ2bkFDYmNFN05mMmhTTkZUaGtBU3JsbEtPTHJEYXRrUHY5UU55NHZiNFdvZ1JwaUd5TkhLeWRXdDZtTnF3RXNQUkNZbDNlMU1OcURTT1lMdHlFZENkckdYUVAtRUZVdEZJWGM5eXpad0hJMkpwaHFTZlRhMEdfVnhyREJ6NkJ1MWY1LUx0X2NTX01ONnJSVGh2aGlmR09MbVdLcGV1anIyN1dWNU16LTNYTldObU1kZFR5?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T04:09:21.361838+00:00"
+  },
+  {
     "id": "item_1798766638_1",
     "apartado": "Anime y mangas",
     "titulo": "La película live-action 'City Hunter 2' se estrenará en Netflix el 10 de abril",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-29T21:30:40.965159+00:00"
-  },
-  {
-    "id": "item_1798579840_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "La NASA adjudica contrato de servicios de apoyo y análisis de programas",
-    "resumen": "La NASA seleccionó a X3M Systems para brindar soporte en análisis y control de programas espaciales bajo un nuevo contrato marco.",
-    "enlace": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T21:30:40.965159+00:00"
-  },
-  {
-    "id": "item_1798577786_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala The Survivalists por tiempo limitado",
-    "resumen": "Consigue gratis el juego The Survivalists para PC en la Epic Games Store. Añádelo a tu biblioteca para conservarlo para siempre.",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzZfbHVYUGJoQndjTG9uelBETXdIMUR4ZEl2RENNVDhEbk5hZHZlYktFcE5KUzBhOG12Q3IyT2xFZDV6d0dkdVJjUS1aWTB5ZXN3UXhxY0pwOUpmeTEzSTFYLTdaSEpralo4UEZJM0k3bldMMDcwVEFCRktXemhYTWROQm5BNHhPX1Q5QTY2eDZiSkk1M2NRMUpTTTQxOWVvdC04?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-30T20:55:05Z",
-    "fecha": "2026-12-29T20:56:26.235341+00:00"
   }
 ]
