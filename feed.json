@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798806383_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Feliz Año Nuevo desde el mundo del anime: Conteo de ovejas, parte III",
+    "resumen": "Recopilación especial de ilustraciones y saludos de Año Nuevo de franquicias populares como Ranma 1/2, Death Note y Classroom of the Elite.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-iii/.245374",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T12:26:23.127546+00:00"
+  },
+  {
     "id": "item_1798800880_5",
     "apartado": "Anime y mangas",
     "titulo": "Taquilla japonesa: La película de The Apothecary Diaries se mantiene en el top 3",
@@ -866,17 +877,6 @@
     "urgente": true,
     "cupon": "",
     "expira": "2027-01-06T08:44:48Z",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_1",
-    "apartado": "Cursos y Software Gratis",
-    "titulo": "freeTunes 5 gratis para PC por tiempo limitado",
-    "resumen": "Herramienta completa para grabar música en streaming, digitalizar CDs y convertir archivos de audio. Descárgalo gratis antes de que finalice la oferta diaria.",
-    "enlace": "https://www.giveawayoftheday.com/freetunes-5/",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T08:44:48Z",
     "fecha": "2026-12-30T08:45:41.214588+00:00"
   }
 ]
