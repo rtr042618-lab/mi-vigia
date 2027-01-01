@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798766638_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La película live-action 'City Hunter 2' se estrenará en Netflix el 10 de abril",
+    "resumen": "La secuela de acción real llegará al catálogo de Netflix con el regreso de su elenco principal bajo la dirección de Keiichirō Shiraki.",
+    "enlace": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T01:23:58.510289+00:00"
+  },
+  {
+    "id": "item_1798766638_0",
+    "apartado": "Anime y mangas",
+    "titulo": "La exidol de NMB48 Sayaka Yamamoto anuncia su matrimonio",
+    "resumen": "La cantante y exintegrante del grupo idol NMB48 compartió la noticia de su matrimonio pocas horas antes del Año Nuevo.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-31/former-nmb48-idol-sayaka-yamamoto-announces-marriage/.245358",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T01:23:58.510289+00:00"
+  },
+  {
     "id": "item_1798745809_0",
     "apartado": "Ingenieria y Robotica",
     "titulo": "Un ingeniero transforma conceptos básicos de informática en un juego de mesa familiar",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2026-12-30T20:55:05Z",
     "fecha": "2026-12-29T20:56:26.235341+00:00"
-  },
-  {
-    "id": "item_1798575289_11",
-    "apartado": "Anime y mangas",
-    "titulo": "Gachiakuta confirma la fecha de estreno de su segunda temporada en tráiler",
-    "resumen": "Crunchyroll revela un nuevo avance promocional confirmando la fecha de emisión de los nuevos episodios de Gachiakuta.",
-    "enlace": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2FJdWVfUHlzVHZwdTRXb3hVQ19vWTBCVHhZYUstM3J5WFprTEpaTVNhYnV0b2lHX1dHSG1iaWJzb2J6RFZRamhQdDhtd3BBZm11N0dFUWJxN3dsaFQ1bVl6Y2xpNGZHOUJIX0xBTmpKazhYR3FFWVJ3MW4wN01tc2g1YmFrSURKM3JnRXQ2M0c?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T20:14:48.533529+00:00"
-  },
-  {
-    "id": "item_1798575289_10",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de los volúmenes 5 y 6 de la novela ligera Witch and Mercenary",
-    "resumen": "Revisión literaria de los últimos tomos de la serie, evaluando la evolución de los personajes en sus desafíos dentro del continente desconocido.",
-    "enlace": "https://www.animenewsnetwork.com/review/witch-and-mercenary-volumes-5-6/light-novel/.244382",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-29T20:14:48.533529+00:00"
   }
 ]
