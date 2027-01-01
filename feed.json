@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1798821619_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Entrevista con el equipo de Digimon Alysion y novedades sobre White Album 2",
+    "resumen": "Reportaje especial que incluye una entrevista a los creadores de Digimon Alysion y nuevos detalles sobre la llegada de la remasterización de White Album 2.",
+    "enlace": "https://www.animenewsnetwork.com/this-week-in-games/2027-01-01/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T16:40:19.252394+00:00"
+  },
+  {
+    "id": "item_1798821619_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Disney+ adaptará tres populares webtoons coreanos a series de acción real en 2027",
+    "resumen": "Las adaptaciones en imagen real de 'Portraits of Delusion', 'Born Guilty' y 'A Man's Man' llegarán al catálogo de Disney+ durante 2027.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-01/disney-2027-korean-slate-includes-live-action-series-of-3-webtoons/.245356",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T16:40:19.252394+00:00"
+  },
+  {
+    "id": "item_1798821619_2",
+    "apartado": "Anime y mangas",
+    "titulo": "La actriz de voz Maki Kawase revela que ha contraído matrimonio",
+    "resumen": "Maki Kawase, conocida por interpretar a Junko Konno en 'Zombie Land Saga', comunicó su matrimonio mediante una carta escrita a mano.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-maki-kawase-announces-marriage/.245382",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T16:40:19.252394+00:00"
+  },
+  {
+    "id": "item_1798821619_1",
+    "apartado": "Anime y mangas",
+    "titulo": "La actriz de voz Lynn anuncia oficialmente su matrimonio",
+    "resumen": "La reconocida actriz que dio vida a Miorine en 'Gundam: The Witch From Mercury' ha compartido con sus seguidores la noticia de su matrimonio.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2027-01-01/voice-actor-lynn-announces-marriage/.245383",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T16:40:19.252394+00:00"
+  },
+  {
+    "id": "item_1798821619_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Comenzamos 2027 con 4 nuevos juegos gratis para Steam",
+    "resumen": "Descubre cuatro títulos gratuitos de disparos, simulación y puzles disponibles en Steam. Accede al enlace para añadirlos directamente a tu biblioteca.",
+    "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0h4N1JnaDNUZTRPTXRSZFhfWUpMYXdVSUx4d1gxWkdnZUdxSmhDMGRpa0Y2V0p0dFNWbWRhZmtLTlE0MUtYMzl1S0thMHVQY3pkckpsRVV6SWcwZExpdlJIcm56QlQ4QU9faXJuX29SbXFvd0J5dndidXMyNUZ6YlBWU0k4cFQ4OVFZUHFFaVhYZU1EdkladnR0cTZqSGlkb1FYc0I0RnRrZVdw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-08T16:40:07Z",
+    "fecha": "2027-01-01T16:40:19.252394+00:00"
+  },
+  {
     "id": "item_1798816810_6",
     "apartado": "Anime y mangas",
     "titulo": "La temporada 4 de Laid-Back Camp estrena nueva imagen y fija fecha para el 1 de abril",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "2026-12-31T17:52:17.103978+00:00",
     "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653245_1",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games Store regala un nuevo juego por tiempo limitado en Navidad",
-    "resumen": "Epic Games Store ofrece su penúltimo regalo navideño por 24 horas; inicia sesión en la plataforma para reclamarlo a coste cero.",
-    "enlace": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOEVGN2FkcTFVZVFWQXJhZURRa0Vwa3o3MG5uZlJ1X3ExeGRIYVRjS1VZX2pJUGhyaGFwRnllNGJwUXBsNUx1eHloLUZtT1kyWUxWR1c5eVNrMGpOVENzTTJJLXhNc2ZkMUVnQkZ6c2Y0MG5QTHh5SnlmVTNDbjF2ak5LcVplald2RFJUUk5mLW5wTDZYVzRpdGZPbVpnMzF6U2JZ?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T17:52:17.103978+00:00",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653245_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Another Crab's Treasure gratis en Epic Games Store",
-    "resumen": "Reclama gratis el soulslike subacuático Another Crab's Treasure directamente en Epic Games Store y quédatelo para siempre en tu biblioteca.",
-    "enlace": "https://store.epicgames.com/es-MX/p/another-crabs-treasure-643c46",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T16:00:00.000Z",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798638398_0",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "La IA acelera las investigaciones en fábricas de semiconductores, pero los ingenieros siguen siendo clave",
-    "resumen": "Analiza cómo la inteligencia artificial optimiza la detección de anomalías en la fabricación de chips, manteniendo al criterio humano para determinar las causas finales.",
-    "enlace": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T13:46:38.258435+00:00"
-  },
-  {
-    "id": "item_1798634469_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Steam añade 4 juegos gratis para despedir diciembre de 2026",
-    "resumen": "Descubre los cuatro nuevos títulos gratuitos disponibles en la tienda de Steam para añadir a tu biblioteca. Puedes reclamarlos directamente ingresando con tu cuenta a la plataforma.",
-    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeWRVbEdNSk04NkQ4dUcwdldIbUJta3UxRnF2bWJyN0JpZl9mYkNDdkVMbGJIazV3aktmVm9OUVctOWFwV3N6TC1ldWxnUkJGWTlZQkRkaS1XQ2UxVVUzSklVMUlQa2E4MmlHWTZ6dVhDSEtibXI1U0ZHZmEzYlBhSXlvM293bVY5YkhlMGZ3cEsxNktYdmhteEo2REp4QVkzTjhKcEljR3lxM3BsNlNYYjhfRUNhVG1EMUN4QTZtVWxRckxjRWYyZ1pWY0lDeTBZRC02Wg?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-06T12:37:00Z",
-    "fecha": "2026-12-30T12:41:09.613814+00:00"
-  },
-  {
-    "id": "item_1798626487_3",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'The Fed-Up Office Lady Wants to Serve the Villainess' concluirá en su octavo volumen",
-    "resumen": "Se confirma que la serie finalizará con su próximo tomo, tras haberse publicado el volumen 7 a finales de diciembre.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/the-fed-up-office-lady-wants-to-serve-the-villainess-manga-to-end-in-volume-8/.245340",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T10:28:07.090176+00:00"
   }
 ]
