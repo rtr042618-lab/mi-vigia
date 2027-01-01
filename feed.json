@@ -1,5 +1,82 @@
 [
   {
+    "id": "item_1798816810_6",
+    "apartado": "Anime y mangas",
+    "titulo": "La temporada 4 de Laid-Back Camp estrena nueva imagen y fija fecha para el 1 de abril",
+    "resumen": "El sitio oficial del anime revela un arte promocional renovado y confirma el inicio de emisión de su cuarta entrega.",
+    "enlace": "https://www.animenewsnetwork.com/daily-briefs/2027-01-01/laid-back-camp-season-4-updated-visual-unveils-april-1-debut/.245379",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
+    "id": "item_1798816810_5",
+    "apartado": "Anime y mangas",
+    "titulo": "Felicitaciones de Año Nuevo del mundo del anime: Especial 2027",
+    "resumen": "Compilación de artes promocionales y mensajes de celebración de creadores como CLAMP y franquicias reconocidas del anime.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2027-01-01/happy-new-year-from-around-the-anime-world-counting-sheep-part-v/.245378",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
+    "id": "item_1798816810_4",
+    "apartado": "Anime y mangas",
+    "titulo": "Guía de estrenos de anime para la temporada de invierno 2027",
+    "resumen": "Vista previa de las novedades de la temporada, incluyendo el estreno de Spirit Circle y el regreso de Shangri-La Frontier y Mashle.",
+    "enlace": "https://www.animenewsnetwork.com/preview-guide/2027/winter/.244827",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
+    "id": "item_1798816810_3",
+    "apartado": "Anime y mangas",
+    "titulo": "El webtoon 'Currency Reform' tendrá una adaptación en serie de acción real",
+    "resumen": "Anuncio de la adaptación a live-action del webtoon coreano sobre un hombre cuya vida se desmorona por una pequeña deuda.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-01/currency-reform-webtoon-gets-live-action-series/.245355",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
+    "id": "item_1798816810_2",
+    "apartado": "Anime y mangas",
+    "titulo": "Noticias de videojuegos: Pausa indefinida y entrevista sobre Digimon Alysion",
+    "resumen": "Resumen semanal con novedades sobre el remaster de White Album 2 y detalles del desarrollo de Digimon Alysion.",
+    "enlace": "https://www.animenewsnetwork.com/this-week-in-games/2026-12-31/an-ultra-hiatus-and-interview-with-the-digimon-alysion-team/.245324",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
+    "id": "item_1798816810_1",
+    "apartado": "Libros y Juguetes",
+    "titulo": "Revelado el set del 15º aniversario de LEGO Friends: La casa moderna de Olivia",
+    "resumen": "Presentación oficial del nuevo set conmemorativo que celebra los 15 años de la línea LEGO Friends.",
+    "enlace": "https://www.thebrickfan.com/lego-friends-olivias-modern-house-15th-anniversary-revealed/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
+    "id": "item_1798816810_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Consigue 19 juegos gratis en Steam, Epic Games Store, Xbox y más",
+    "resumen": "Recopilación con 19 títulos que puedes reclamar sin costo en varias plataformas por tiempo limitado accediendo a sus respectivas tiendas.",
+    "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQS3BwY0lQTEN4bWphOEdrRm5zYmJpNWxOS0FoVXJid2F0UE1TbThzWElTbGFpQUc3cFBsRm5taW5pNDdGeFl4S084d3JXajZpYl8tMWdmUXZ0MDhYdV81NUwtaEQzMjlLaEJPckxROGpGaTBZMkJZQVJrRTdFMXk4dHU2ZlEydjdCU250MUR3S1V4UXBYZUt0ejlkSkNaNmdydUF2WFpJS0VqUmJvSnZGRDBGc3V4Y2dhNUZfTnNrYw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-02T15:14:49Z",
+    "fecha": "2027-01-01T15:20:10.265071+00:00"
+  },
+  {
     "id": "item_1798810329_3",
     "apartado": "Anime y mangas",
     "titulo": "La parte 2 de la temporada 3 de Mushoku Tensei se estrenará en julio de 2027",
@@ -801,82 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-30T10:28:07.090176+00:00"
-  },
-  {
-    "id": "item_1798626487_2",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga sobre una francotiradora soviética de la Segunda Guerra Mundial entra en su arco final",
-    "resumen": "'Dōshi Shōjo yo, Teki o Ute', obra que comenzó en julio de 2023, ha iniciado formalmente su etapa de cierre argumental.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/doshi-shojo-yo-teki-o-ute-manga-about-female-ww2-soviet-sniper-enters-last-arc/.245341",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T10:28:07.090176+00:00"
-  },
-  {
-    "id": "item_1798626487_1",
-    "apartado": "Anime y mangas",
-    "titulo": "Akira Akatsuki finalizará el manga 'Glico With Landmines' el 8 de enero",
-    "resumen": "La adaptación al manga de la novela de Yugo Aosaki llegará a su conclusión definitiva tras publicarse desde octubre de 2024.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T10:28:07.090176+00:00"
-  },
-  {
-    "id": "item_1798626487_0",
-    "apartado": "Anime y mangas",
-    "titulo": "El nuevo manga de Shunji Etō se estrena en WEBTOON en 9 idiomas",
-    "resumen": "La obra titulada 'The Assassin Hero's Astra Path' ya está disponible en la plataforma WEBTOON traducida a múltiples idiomas.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T10:28:07.090176+00:00"
-  },
-  {
-    "id": "item_1798620341_9",
-    "apartado": "Anime y mangas",
-    "titulo": "Finaliza el manga 'The Saint Teacher's Witchcraft Is Progressive!'",
-    "resumen": "La obra de fantasía de Piero Karasu y Shimazu concluye su serialización y publicará su volumen recopilatorio final en febrero.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-29/piero-karasu-shimazu-the-saint-teacher-witchcraft-is-progressive-manga-ends/.245233",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_8",
-    "apartado": "Anime y mangas",
-    "titulo": "Los actores de voz Yuki Kaji y Ayana Taketatsu coprotagonizan un comercial de bodas",
-    "resumen": "La popular pareja de seiyuus hace su primera aparición conjunta en un anuncio publicitario de acción real en Japón.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-29/voice-acting-couple-yuki-kaji-ayana-taketatsu-appear-in-wedding-ad/.245203",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_7",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga 'Manga Lover' de Kou Fumimura llega a su fin",
-    "resumen": "Concluye la historia centrada en la vida laboral de un editor y una aspirante a mangaka tras más de un año y medio de publicación.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/kou-fumimura-manga-lover-manga-ends/.245232",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
-  },
-  {
-    "id": "item_1798620341_6",
-    "apartado": "NASA y Espacio",
-    "titulo": "Cuenta atrás hacia 2027: El número dos natural visto desde el espacio",
-    "resumen": "Un remolino de sedimentos en el lago Skadar traza la forma del número dos en una curiosa toma satelital de fin de año del Earth Observatory.",
-    "enlace": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T08:45:41.214588+00:00"
   }
 ]
