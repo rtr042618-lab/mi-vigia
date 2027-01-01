@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798833998_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Reseña de Blue Box: Temporada 2, Episodio 12",
+    "resumen": "Análisis del episodio 12 de la segunda temporada de Blue Box, centrado en cómo los protagonistas disfrutan de un emotivo día de San Valentín.",
+    "enlace": "https://www.animenewsnetwork.com/review/blue-box-season-2/episode-12/.245363",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-01T20:06:38.255986+00:00"
+  },
+  {
+    "id": "item_1798833998_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Epic Games Store regala 6 juegos y 3 recompensas adicionales para iniciar el 2027",
+    "resumen": "Consigue gratis 6 títulos completos y contenido extra por tiempo limitado en la Epic Games Store. Accede a la plataforma y reclámalos para añadirlos a tu biblioteca para siempre.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQmJ5MW0weEhEa21JZE9iNDcweDZ1c1dFVFFPWWcxTzJ6NkROSzRWQUd5WTFuOEJjN08yaGkzZ1hIck5UckQtM2NiM2hPMS1xdWY4ajd5TUl2Z3I0VVVqWUFyMnYwaG1VQjRkS19lbUdBcDdlY0xYaGt1S2F3SHN4NmtSdl9iOFVZV1pfWVRYbHpicVNNV3pWekt2c3V5TGxzaUFiVUNpcGU1Zw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-08T20:06:14Z",
+    "fecha": "2027-01-01T20:06:38.255986+00:00"
+  },
+  {
     "id": "item_1798826267_1",
     "apartado": "Anime y mangas",
     "titulo": "El actor de voz Junya Enoki anuncia su matrimonio con la presentadora Yuka Takezaki",
@@ -855,28 +877,6 @@
     "urgente": false,
     "cupon": "",
     "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_5",
-    "apartado": "NASA y Espacio",
-    "titulo": "Chicago nevada fotografiada desde la Estación Espacial Internacional",
-    "resumen": "La NASA comparte una impresionante vista orbital de Chicago cubierta de nieve tomada a más de 400 kilómetros de altitud.",
-    "enlace": "https://www.nasa.gov/image-article/snowy-chicago/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_4",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Epic Games despide el año regalando el soulslike Another Crab's Treasure",
-    "resumen": "Aprovecha la promoción de fin de año en Epic Games Store para descargar totalmente gratis este particular juego de acción.",
-    "enlace": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRXF5b0p0cUhtRzNyYTNyZkZjVkJvNkNtZlVZSTRBclpub3MybWhNei1KUzhLR1J6VDFrSEtsQTllREpvSjBIOGxsRHRxb2h5ZkZJcEc4VGhfQ1JYbkZ1X1lzVVZ0S2o5SGs3V08zMUJkSFZoMnRqazRkcWcxQzhybW5DZ09qeDhwSDJUUlQwbjdXYVVsWVhPcjlqdmFCdndER0dTcldEWGJhS3ZKY2xPVjdHQWlwdWo2SkgzYkZQQV92Ymc2ZWJCYmRjQ1FPaFZBbEMzSE5YcWFhTDNsbng4TjZFSkRqajFISU53bmN4QTlZX1p0OTBwNXZONmtNSEo5Smc?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2026-12-31T17:52:17.103978+00:00",
     "fecha": "2026-12-30T17:54:05.271184+00:00"
   }
 ]
