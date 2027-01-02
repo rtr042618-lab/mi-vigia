@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798892299_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El autor finlandés Enewald estrena el manga 'The White Witch Runs Beneath a Starless Sky' en Comic Zenon",
+    "resumen": "Se ha publicado el primer capítulo de esta nueva obra tanto en inglés como en japonés a través de Comic Zenon.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-02/finnish-creator-enewald-the-white-witch-runs-beneath-a-starless-sky-manga-launches-in-comic-zenon/.245353",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T12:18:19.977302+00:00"
+  },
+  {
     "id": "item_1798881582_4",
     "apartado": "Anime y mangas",
     "titulo": "El manga boys-love Walking in Your Tracks tendrá adaptación a serie de acción real",
@@ -863,17 +874,6 @@
     "titulo": "El manga de OMORI cambia a publicación bimestral",
     "resumen": "La adaptación al manga del popular videojuego independiente modifica su calendario de lanzamientos y pasará a publicarse cada dos meses.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T19:32:57.343819+00:00"
-  },
-  {
-    "id": "item_1798659177_3",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "11 hitos de ingeniería previstos para 2027",
-    "resumen": "Repaso de IEEE Spectrum sobre los principales avances tecnológicos, robóticos y de infraestructura esperados en el corto plazo.",
-    "enlace": "https://spectrum.ieee.org/engineering-milestones-in-2027",
     "urgente": false,
     "cupon": "",
     "expira": "",
