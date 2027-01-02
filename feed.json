@@ -1,5 +1,27 @@
 [
   {
+    "id": "item_1798907384_1",
+    "apartado": "Anime y mangas",
+    "titulo": "Questry adquiere la productora de anime Genco",
+    "resumen": "La empresa Questry compra la compañía de producción de anime Genco, conservando a Tarō Maki como su presidente.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-02/questry-acquires-anime-production-company-genco/.245368",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T16:29:44.041871+00:00"
+  },
+  {
+    "id": "item_1798907384_0",
+    "apartado": "Anime y mangas",
+    "titulo": "El webtoon 'Killer Peter' tendrá una serie de acción real",
+    "resumen": "Medios coreanos confirman que el actor Kang Song interpretará al protagonista en la próxima adaptación de acción real del webtoon.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-02/killer-peter-webtoon-gets-live-action-series/.245222",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T16:29:44.041871+00:00"
+  },
+  {
     "id": "item_1798903157_0",
     "apartado": "Anime y mangas",
     "titulo": "Questry adquiere la productora de anime Genco",
@@ -856,27 +878,5 @@
     "cupon": "",
     "expira": "2027-01-01T08:36:02Z",
     "fecha": "2026-12-31T08:36:56.092923+00:00"
-  },
-  {
-    "id": "item_1798687275_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Yaiba: Samurai Legend debuta en la Estación Espacial Internacional",
-    "resumen": "El creador de la serie, Gosho Aoyama, envió un mensaje de felicitación directamente desde el espacio para celebrar este hito.",
-    "enlace": "https://www.animenewsnetwork.com/interest/2026-12-30/yaiba-samurai-legend-makes-international-space-station-debut/.245350",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-31T03:21:15.223110+00:00"
-  },
-  {
-    "id": "item_1798680733_0",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Ideas de regalos de Harry Potter para el Día de Reyes: LEGO, agendas y coleccionables",
-    "resumen": "Una selección de artículos y recuerdos del universo de Harry Potter ideales para regalar en Reyes, que incluye sets de LEGO, ropa y accesorios.",
-    "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTDR6OXIwSmV4RmloV3haVjlXbDVwaDBnVW8waVl2X3hNYzNIVnlvQ1QyUDR3NnB1SUs0WVVBYXhyUUhjekRDYVJaNHFVbmVDaXdNaXpKZGxiTmJvLXRyb1ZZREJaNE85M0FWYkVmbTZqQmZYNi1DYlBfbXI2T2lUYjR6MWhsUzFBNFFBQXlaUndEaUwtY3NkOGppMEVCVGN6RkxybC1hd1poc3pFelg4c3F2cU0?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-31T01:32:13.265313+00:00"
   }
 ]
