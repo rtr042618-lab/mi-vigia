@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798867513_0",
+    "apartado": "Anime y mangas",
+    "titulo": "Los animes que llegan a Netflix en enero de 2027",
+    "resumen": "Descubre los nuevos estrenos y temporadas de anime que se incorporan al catálogo de Netflix durante este mes.",
+    "enlace": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNFVOdDd1OVFRWVdlWjdUbHp6T0xWS0pWZ1dfUUxWSk1kQTVUazc3TFlJSFVlOHZtQkpuU0NmZXNOZ1dOeVcxOVctUGNQN2dBYV9welJPTXlBbnlQSnNuWmRJRHhXRWZ4WVRJTnBSYThiOUxhOUpjbDlGNkdHYktPMnVPYzFHNjN1ZlNkVkVuUjJyd2dXUmllYUx6Q0stcFl6TERwOXJ2b2J1ekk?oc=5",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T05:25:13.416205+00:00"
+  },
+  {
     "id": "item_1798864784_0",
     "apartado": "NASA y Espacio",
     "titulo": "Envía tu nombre a Saturno en una misión espacial",
@@ -863,17 +874,6 @@
     "titulo": "K MANGA reporta incidente de seguridad en el servicio de terceros KARTE",
     "resumen": "La plataforma informó la exposición de ciertos IDs de referencia y fechas de nacimiento sin comprometer contraseñas ni datos sensibles.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_9",
-    "apartado": "Anime y mangas",
-    "titulo": "Mobile Suit Gundam Battle Operation 2 cerrará sus servidores y tendrá versión offline",
-    "resumen": "Bandai Namco anuncia el cese del servicio en línea para primavera de 2027, garantizando una adaptación offline para los jugadores.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
     "urgente": false,
     "cupon": "",
     "expira": "",
