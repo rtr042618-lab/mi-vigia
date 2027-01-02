@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798853483_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Curso gratuito de Desarrollador de Software en LinkedIn con certificación de Microsoft",
+    "resumen": "Accede gratis a la ruta de formación en desarrollo de software de LinkedIn Learning y obtén una certificación avalada por Microsoft.",
+    "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSk9PQVNWc19DMVNjMTZiR0Y3M2lhRmhNTnZOajhIR0t6ZW96UUxuSHY1R3lUSm1tYWNFa3RiWU42OFd6TzkzbF8wNUFsWFVlSFplbW0xZ2ZXN1E4TW5xOUZFZ09fNF9ZaE8zSHRuWmUzUjhKNS1lb3JkYWJiY0xyTnQxSG5zUmYzY1VJaGVkdTR1dDdIUHJDcFdsMktSVlJJUE11NXFfLVdaZXpaQjBrWENzdlhzMTRPTHAtd2FFcGtLUnZjV0VHTUdwV1g1UUVyS3JZa9IB2gFBVV95cUxQaEt2cHg2ZkhQX0EwNkJoZl85bUstbFZZcUpKYXV1Y0JWZGJxT0h0bEJfUjkyTUVUY09sS0FEVWl1RjJUSkxhanpLNV9GUHRtSDlROV9INDFPb1c3TEdWTmhNS0w4YTgyYlRINjVRazNyTlU2TUNIeGh5eFRsT3RoUUxVWk5ya2xxOUhySTIzcE1wZmhrMGRBOHdpRkc2OW9ERWVPUmFXOFp0TFlOd25xbDJsbm9qUkl5Y0tfdlFoRUhhTFFJRGJsUUJwSzJfLTMwZUM5elRkdUhXdw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-09T01:30:55Z",
+    "fecha": "2027-01-02T01:31:22.838895+00:00"
+  },
+  {
     "id": "item_1798833998_1",
     "apartado": "Anime y mangas",
     "titulo": "Reseña de Blue Box: Temporada 2, Episodio 12",
@@ -863,17 +874,6 @@
     "titulo": "Reseña de la temporada 5 del anime Rent-A-Girlfriend",
     "resumen": "Anime News Network analiza los nuevos episodios y el desarrollo narrativo de la quinta temporada de Rent-A-Girlfriend.",
     "enlace": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_6",
-    "apartado": "Ingenieria y Robotica",
-    "titulo": "Top Tech 2027: Informe especial sobre las tecnologías del futuro",
-    "resumen": "IEEE Spectrum presenta su análisis anual sobre las principales innovaciones y tendencias tecnológicas emergentes para el 2027.",
-    "enlace": "https://spectrum.ieee.org/special-reports/top-tech-2027/",
     "urgente": false,
     "cupon": "",
     "expira": "",
