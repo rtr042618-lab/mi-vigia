@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798862343_0",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "El empate del billón de dólares en inversión en I+D",
+    "resumen": "Análisis sobre la reñida competencia entre las principales economías mundiales en gasto de investigación y desarrollo tecnológico.",
+    "enlace": "https://spectrum.ieee.org/rd-spending",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T03:59:03.390548+00:00"
+  },
+  {
     "id": "item_1798853483_0",
     "apartado": "Cursos y Software Gratis",
     "titulo": "Curso gratuito de Desarrollador de Software en LinkedIn con certificación de Microsoft",
@@ -863,17 +874,6 @@
     "titulo": "El manga Duel Masters GT estrena su cuarta parte: 'Girls of Traversal'",
     "resumen": "Comienza la publicación del nuevo arco argumental de Duel Masters GT protagonizado por Techno Samurai.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_7",
-    "apartado": "Anime y mangas",
-    "titulo": "Reseña de la temporada 5 del anime Rent-A-Girlfriend",
-    "resumen": "Anime News Network analiza los nuevos episodios y el desarrollo narrativo de la quinta temporada de Rent-A-Girlfriend.",
-    "enlace": "https://www.animenewsnetwork.com/review/rent-a-girlfriend-season-5/anime-series/.244306",
     "urgente": false,
     "cupon": "",
     "expira": "",
