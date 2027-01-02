@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798864784_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Envía tu nombre a Saturno en una misión espacial",
+    "resumen": "Participa gratis registrando tu nombre para que sea enviado al planeta de los anillos como parte de una campaña conmemorativa espacial.",
+    "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTnhyUkR4d2pzX0lJSUJzM2VaMzB4S0lWSDRsODROQmZoUm12cFdvSVpZclJuNFVYMzFCZnEzOGoyVU5ScTlKVjhpbHBRaDQ0NXF3ZWRJdzB2UGktbFZGUG5vcnYxS1Ziclo1WDV5NTNySE1YNXhwdk1YNF9aVXdaaWJiSG90YjVzdFVKY0w0Q3BjazRiUnkxWDFlTkVJdw?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-09T04:38:47Z",
+    "fecha": "2027-01-02T04:39:43.899932+00:00"
+  },
+  {
     "id": "item_1798862343_0",
     "apartado": "Ingenieria y Robotica",
     "titulo": "El empate del billón de dólares en inversión en I+D",
@@ -863,17 +874,6 @@
     "titulo": "Mobile Suit Gundam Battle Operation 2 cerrará sus servidores y tendrá versión offline",
     "resumen": "Bandai Namco anuncia el cese del servicio en línea para primavera de 2027, garantizando una adaptación offline para los jugadores.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_8",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga Duel Masters GT estrena su cuarta parte: 'Girls of Traversal'",
-    "resumen": "Comienza la publicación del nuevo arco argumental de Duel Masters GT protagonizado por Techno Samurai.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
     "urgente": false,
     "cupon": "",
     "expira": "",
