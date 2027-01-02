@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798873218_0",
+    "apartado": "NASA y Espacio",
+    "titulo": "Imagen Astronómica del Día: Galaxias en el Espacio",
+    "resumen": "La NASA comparte una impresionante vista de galaxias en el cosmos como parte de su fotografía astronómica diaria. Puedes explorarla de forma gratuita visitando su portal oficial.",
+    "enlace": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T07:00:18.967167+00:00"
+  },
+  {
     "id": "item_1798867513_0",
     "apartado": "Anime y mangas",
     "titulo": "Los animes que llegan a Netflix en enero de 2027",
@@ -863,17 +874,6 @@
     "titulo": "Entrevista con Atsushi Nishigori sobre la concepción artística de 'GROTESQQQUE'",
     "resumen": "El director reflexiona sobre el proceso creativo, estructura y simbolismo visual detrás de su nuevo proyecto de animación.",
     "enlace": "https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
-  },
-  {
-    "id": "item_1798653246_10",
-    "apartado": "Anime y mangas",
-    "titulo": "K MANGA reporta incidente de seguridad en el servicio de terceros KARTE",
-    "resumen": "La plataforma informó la exposición de ciertos IDs de referencia y fechas de nacimiento sin comprometer contraseñas ni datos sensibles.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
     "urgente": false,
     "cupon": "",
     "expira": "",
