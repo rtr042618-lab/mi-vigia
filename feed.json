@@ -1,5 +1,38 @@
 [
   {
+    "id": "item_1798896102_2",
+    "apartado": "Anime y mangas",
+    "titulo": "La actriz de voz Aimi Tanaka anuncia su matrimonio",
+    "resumen": "La reconocida seiyuu de Himouto! Umaru-chan compartió con sus seguidores la noticia de su boda al iniciar el año.",
+    "enlace": "https://www.animenewsnetwork.com/interest/2027-01-02/voice-actor-aimi-tanaka-announces-marriage/.245393",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T13:21:42.462908+00:00"
+  },
+  {
+    "id": "item_1798896102_1",
+    "apartado": "Anime y mangas",
+    "titulo": "MangaGamer estrena la temporada 3 de la novela visual Rose Guns Days",
+    "resumen": "MangaGamer continúa adaptando la serie de novelas visuales con el estreno oficial de la tercera temporada en plataformas digitales.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-02/mangagamer-launches-rose-guns-days-visual-novel-season-3/.245376",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T13:21:42.462908+00:00"
+  },
+  {
+    "id": "item_1798896102_0",
+    "apartado": "Ingenieria y Robotica",
+    "titulo": "Poesía para ingenieros: El último invento del tío Jack",
+    "resumen": "Una reflexión poética y narrativa publicada por IEEE Spectrum sobre la tecnología, la inventiva y el paso del tiempo.",
+    "enlace": "https://spectrum.ieee.org/poetry-for-engineers-uncle-jacks-last-invention",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T13:21:42.462908+00:00"
+  },
+  {
     "id": "item_1798892299_0",
     "apartado": "Anime y mangas",
     "titulo": "El autor finlandés Enewald estrena el manga 'The White Witch Runs Beneath a Starless Sky' en Comic Zenon",
@@ -845,38 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-30T23:08:45.384715+00:00"
-  },
-  {
-    "id": "item_1798665261_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Premios de Honor 2026 del Centro de Ingeniería y Seguridad de la NASA",
-    "resumen": "La NASA reconoce el liderazgo técnico y la excelencia profesional en evaluaciones químicas, térmicas y de materiales a través de sus premios anuales NESC.",
-    "enlace": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T21:14:21.079162+00:00"
-  },
-  {
-    "id": "item_1798665261_0",
-    "apartado": "Juegos y Ofertas",
-    "titulo": "Consigue Xbox Game Pass gratis mediante una sencilla promoción",
-    "resumen": "Aprovecha esta promoción especial para obtener acceso gratuito a Xbox Game Pass realizando unos sencillos pasos antes de que expire la oferta.",
-    "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ3FwOEJwRi15NE85WWdDcmk1UFp5QzhWU3Y1R2Vjb0NSSGRBbUNFSmRNdER1bHl2RVF1NXplWlhNYnUzRjA2cENqVnN4OEhZc0FOV3BKZjJFeTA4Y3Rva3VKWldCUGlTblp5NXBOdmRtTjdGbFF2U0ZFYkc2aTFsQWtMa19vc3lneGdBUmZRbUxWWjFxR1UxekFtbnlSWDF3alI5dk0yMnQ1QkgyeUZOVjQyajd3aGdVMHJEZnJyY09KTk1Gd1BBc1VHdUlBUkpGbW5WQ1VhNFBZOW1BODJEZndxQzN2NGVpQ3Rjcjl0Zw?oc=5",
-    "urgente": true,
-    "cupon": "",
-    "expira": "2027-01-06T21:09:29Z",
-    "fecha": "2026-12-30T21:14:21.079162+00:00"
-  },
-  {
-    "id": "item_1798659177_4",
-    "apartado": "Anime y mangas",
-    "titulo": "El manga de OMORI cambia a publicación bimestral",
-    "resumen": "La adaptación al manga del popular videojuego independiente modifica su calendario de lanzamientos y pasará a publicarse cada dos meses.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T19:32:57.343819+00:00"
   }
 ]
