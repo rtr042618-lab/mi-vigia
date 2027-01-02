@@ -1,5 +1,60 @@
 [
   {
+    "id": "item_1798881582_4",
+    "apartado": "Anime y mangas",
+    "titulo": "El manga boys-love Walking in Your Tracks tendrá adaptación a serie de acción real",
+    "resumen": "La obra centrada en la relación entre un usuario de silla de ruedas y un cuidador novato será adaptada a formato live-action.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-02/walking-in-your-tracks-boys-love-manga-gets-live-action-series/.245388",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T09:19:42.413689+00:00"
+  },
+  {
+    "id": "item_1798881582_3",
+    "apartado": "Anime y mangas",
+    "titulo": "Crunchyroll anuncia el elenco en inglés para The Fledgling Demon Lord's Starter Shop",
+    "resumen": "Se han revelado el equipo y actores de voz para el doblaje en inglés de la serie, cuyo primer episodio ya está disponible en la plataforma.",
+    "enlace": "https://www.animenewsnetwork.com/news/2027-01-02/crunchyroll-reveals-english-dub-cast-staff-for-the-fledgling-demon-lord-starter-shop-anime/.245389",
+    "urgente": false,
+    "cupon": "",
+    "expira": "",
+    "fecha": "2027-01-02T09:19:42.413689+00:00"
+  },
+  {
+    "id": "item_1798881582_2",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Suscripción de por vida a FineCam Pro con 41% de descuento",
+    "resumen": "Convierte tu móvil o dispositivo en una cámara web avanzada con filtros cinematográficos y mejora por IA. Oferta flash disponible en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/finecam-pro-lifetime-subscription-41-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-09T09:18:31Z",
+    "fecha": "2027-01-02T09:19:42.413689+00:00"
+  },
+  {
+    "id": "item_1798881582_1",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "Ashampoo File Renamer gratis con 100% de descuento",
+    "resumen": "Herramienta para renombrar múltiples archivos por lote mediante fechas, numeración o texto personalizado. Consigue tu licencia gratuita en SharewareOnSale.",
+    "enlace": "https://sharewareonsale.com/s/free-ashampoo-file-renamer-100-discount",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-09T09:18:31Z",
+    "fecha": "2027-01-02T09:19:42.413689+00:00"
+  },
+  {
+    "id": "item_1798881582_0",
+    "apartado": "Cursos y Software Gratis",
+    "titulo": "PC Alarm Clock 5.0 gratis para PC por tiempo limitado",
+    "resumen": "Despertador inteligente para PC diseñado para iniciar el día con funciones personalizables. Descárgalo gratis por tiempo limitado desde Giveaway of the Day.",
+    "enlace": "https://www.giveawayoftheday.com/pc-alarm-clock-2/",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-03T09:18:31Z",
+    "fecha": "2027-01-02T09:19:42.413689+00:00"
+  },
+  {
     "id": "item_1798873218_0",
     "apartado": "NASA y Espacio",
     "titulo": "Imagen Astronómica del Día: Galaxias en el Espacio",
@@ -823,60 +878,5 @@
     "cupon": "",
     "expira": "",
     "fecha": "2026-12-30T19:32:57.343819+00:00"
-  },
-  {
-    "id": "item_1798659177_2",
-    "apartado": "Libros y Juguetes",
-    "titulo": "Ideas de regalos de Harry Potter para el Día de Reyes",
-    "resumen": "Guía con opciones de sets LEGO, agendas temáticas, ropa y coleccionables recomendados para regalar a fanáticos de la saga.",
-    "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM2VJXzZrTVQyOXM0eXFqV3FNbXRDWGp1Wmh3RHNCdVRHd3ZkWThXdWRjM0JJMV82TkVROE02UUlZNmJtbk01ZFNSY2ZuSm15eHFaVDJLbnUwWVIzTkwyVnNQV3B1MDlzem1ubmRlWERMem9mbndla2JNVGRCaHp0NXdZWWNNemxOTVU5N3FzdXpGNlRGMi1NLUpKNFgzTWhiSXhUNF9tVEN2RGQ2NDZ2T0I5eDZYREpWVFE?oc=5",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T19:32:57.343819+00:00"
-  },
-  {
-    "id": "item_1798659177_1",
-    "apartado": "NASA y Espacio",
-    "titulo": "Informe técnico: Tejido textil para uso en entornos con alto contenido de oxígeno",
-    "resumen": "Resultados de pruebas de inflamabilidad en telas comerciales para su aplicación segura en misiones y entornos de oxígeno enriquecido.",
-    "enlace": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T19:32:57.343819+00:00"
-  },
-  {
-    "id": "item_1798659177_0",
-    "apartado": "NASA y Espacio",
-    "titulo": "Explicación de la cuenta regresiva para la prueba de carga de tanques de Artemis III",
-    "resumen": "La NASA detalla los procedimientos previos a la misión Artemis III, donde los astronautas probarán maniobras de acoplamiento en órbita terrestre baja.",
-    "enlace": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T19:32:57.343819+00:00"
-  },
-  {
-    "id": "item_1798655859_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Mikase Hayashi, autora de March on Earth, estrenará un nuevo manga en enero",
-    "resumen": "La obra Ao wa Megutte Haru ni Naru debutará en enero y seguirá la historia de una chica con amnesia que viaja en el tiempo a su época escolar.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T18:37:39.380625+00:00"
-  },
-  {
-    "id": "item_1798653246_11",
-    "apartado": "Anime y mangas",
-    "titulo": "Entrevista con Atsushi Nishigori sobre la concepción artística de 'GROTESQQQUE'",
-    "resumen": "El director reflexiona sobre el proceso creativo, estructura y simbolismo visual detrás de su nuevo proyecto de animación.",
-    "enlace": "https://www.animenewsnetwork.com/interview/2026-12-30/director-atsushi-nishigori-on-making-something-truly-grotesqqque/.245286",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T17:54:05.271184+00:00"
   }
 ]
