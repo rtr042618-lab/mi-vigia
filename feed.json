@@ -1,5 +1,16 @@
 [
   {
+    "id": "item_1798898700_0",
+    "apartado": "Juegos y Ofertas",
+    "titulo": "Steam estrena el primer fin de semana de 2027 con 4 juegos gratis de terror, rol y supervivencia",
+    "resumen": "Steam ofrece 4 títulos sin costo por tiempo limitado para comenzar el año. Puedes añadirlos a tu biblioteca directamente desde la tienda de Steam antes de que termine la promoción de fin de semana.",
+    "enlace": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU3dKOUoyTVF4dUhwOXNvX0ZMODRjZnNTLWwyS0lDazZfVEJ0X3NHTFBBYm9YeTIxaXFWMF94dzBvaW5hU3pJR3V5TV9keVI0V1NtNzVvQjBGeFV6blNlWWttNkpEZHVzbHFUalZrWVRUazVQUXhOdENxb0JYWEpWcWlkY1hOcEg2U3M5RE12Sjk3dlRXbGdsQWZxQzJmYmpqUkhvNm9ac1NZYUNUNFFDY1N3REJsNzdWUS0xSQ?oc=5",
+    "urgente": true,
+    "cupon": "",
+    "expira": "2027-01-04T18:00:00Z",
+    "fecha": "2027-01-02T14:04:59.966089+00:00"
+  },
+  {
     "id": "item_1798896102_2",
     "apartado": "Anime y mangas",
     "titulo": "La actriz de voz Aimi Tanaka anuncia su matrimonio",
@@ -863,17 +874,6 @@
     "titulo": "La novela ligera 'Himitsu no Seishun wa Yoru no Gakkō de' tendrá adaptación al manga",
     "resumen": "La serie de novelas ligeras de Kazuki Amamiya recibirá una versión en manga ilustrada por Gomachi Yamada a partir del 19 de enero.",
     "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-    "urgente": false,
-    "cupon": "",
-    "expira": "",
-    "fecha": "2026-12-30T23:08:45.384715+00:00"
-  },
-  {
-    "id": "item_1798672125_0",
-    "apartado": "Anime y mangas",
-    "titulo": "Lanzamientos de anime y manga en Norteamérica (27 de diciembre - 2 de enero)",
-    "resumen": "Listado de las nuevas publicaciones de anime y manga de la semana en Norteamérica, incluyendo obras como Ichi the Killer.",
-    "enlace": "https://www.animenewsnetwork.com/news/2026-12-30/north-american-anime-manga-releases-december-27-january-2/.245310",
     "urgente": false,
     "cupon": "",
     "expira": "",
